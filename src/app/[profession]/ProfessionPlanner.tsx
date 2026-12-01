@@ -28,10 +28,12 @@ import foreverEnchanting from '@/data/recipes/forever/enchanting.json';
 import foreverEngineering from '@/data/recipes/forever/engineering.json';
 import foreverLeatherworking from '@/data/recipes/forever/leatherworking.json';
 import foreverTailoring from '@/data/recipes/forever/tailoring.json';
+import foreverCraftTools from '@/data/recipes/forever/craft-tools.json';
 import foreverSodSpellIds from '@/data/sod/forever-excluded-spell-ids.json';
 import type { Recipe, MaterialInfo, MaterialTreeNode, PriceMap } from '@/lib/types';
+import { craftToolSkill, craftToolTone } from '@/lib/craftTools';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, ReferenceArea, ReferenceLine, Customized  } from "recharts";
-import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, type SkillGapReason, type RecipePreference } from '@/lib/planner';
+import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
 import { auctionatorListName, auctionatorShoppingList, copyText, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
 import { getRegionIdForRealm, buildRegionSaleRateMap } from '@/lib/regionDataLoader';
@@ -76,6 +78,7 @@ const MIN_SKILL_CHANCE_COOKIE = 'wowcraft-min-skill-chance';
 const CRAFT_REAGENTS_COOKIE = 'wowcraft-craft-reagents';
 const EXTRA_PROFESSIONS_COOKIE = 'wowcraft-extra-professions';
 const HIDE_BOP_RECIPES_COOKIE = 'wowcraft-hide-bop-recipes';
+const REQUIRE_STATIONS_COOKIE = 'wowcraft-require-stations';
 const WORKING_OVERTIME_COOKIE = 'wowcraft-working-overtime';
 const SUCCESS_MARGIN_COOKIE = 'wowcraft-success-margin';
 const REALM_COOKIE = 'wowcraft-realm';
@@ -97,6 +100,17 @@ function readHideBopRecipes(): boolean {
 
 function writeHideBopRecipes(hide: boolean) {
   document.cookie = `${HIDE_BOP_RECIPES_COOKIE}=${hide ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
+}
+
+function readRequireStations(): boolean {
+  if (typeof document === 'undefined') return true;
+  const match = document.cookie.match(new RegExp(`(?:^|; )${REQUIRE_STATIONS_COOKIE}=([^;]*)`));
+  if (!match) return true;
+  return match[1] === '1';
+}
+
+function writeRequireStations(required: boolean) {
+  document.cookie = `${REQUIRE_STATIONS_COOKIE}=${required ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
 }
 
 function readWorkingOvertime(): number {
@@ -422,6 +436,8 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes,
   hideBopRecipeItems,
   onHideBopRecipeItems,
+  requireCraftingStations,
+  onRequireCraftingStations,
   workingOvertime,
   onWorkingOvertime,
   minSaleRatePercent,
@@ -448,6 +464,8 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes: (enabled: boolean) => void;
   hideBopRecipeItems: boolean;
   onHideBopRecipeItems: (enabled: boolean) => void;
+  requireCraftingStations: boolean;
+  onRequireCraftingStations: (enabled: boolean) => void;
   workingOvertime: number;
   onWorkingOvertime: (rank: number) => void;
   minSaleRatePercent: number;
@@ -513,6 +531,13 @@ function AdvancedSettingsControls({
         hint="Skip crafts learned from a Bind on Pickup recipe item."
         enabled={hideBopRecipeItems}
         onChange={onHideBopRecipeItems}
+        accentOn={accentOn}
+      />
+      <SettingsToggle
+        label="Require Placed Stations"
+        hint="Skip a craft until you can place the station it needs."
+        enabled={requireCraftingStations}
+        onChange={onRequireCraftingStations}
         accentOn={accentOn}
       />
     </SettingsSection>,
@@ -777,6 +802,37 @@ function withoutHardGoldRecipes<T extends { name?: string }>(recipes: T[]): T[] 
   return recipes.filter((recipe) => !recipe.name?.startsWith('Hard Gold'));
 }
 
+const foreverToolBySpell = foreverCraftTools as Record<string, string[]>;
+
+function withCraftTools<T extends { id: number }>(recipes: T[]): T[] {
+  return recipes.map((recipe) => {
+    const tools = foreverToolBySpell[String(recipe.id)];
+    return tools?.length ? { ...recipe, tools } : recipe;
+  });
+}
+
+function CraftToolTags({ tools }: { tools?: string[] }) {
+  if (!tools?.length) return null;
+  return (
+    <>
+      {tools.map((tool) => {
+        const level = craftToolSkill(tool);
+        const tone = craftToolTone(level);
+        const title = level > 0 ? `Requires ${tool}. Available at skill ${level}.` : `Requires ${tool}.`;
+        return (
+          <span
+            key={tool}
+            className={`inline-flex w-fit max-w-full truncate rounded px-1.5 py-0.5 text-[10px] font-semibold leading-none desktop-layout:text-xs ${tone.text} ${tone.badge}`}
+            title={title}
+          >
+            {tool}
+          </span>
+        );
+      })}
+    </>
+  );
+}
+
 // Version-keyed recipe data (vanilla/ and tbc/ directories)
 const rawDataMap: Record<string, Record<string, any[]>> = {
   Vanilla: {
@@ -799,13 +855,13 @@ const rawDataMap: Record<string, Record<string, any[]>> = {
     Tailoring: tbcTailoring as any[],
   },
   Forever: {
-    Alchemy: withoutForeverSodRecipes(foreverAlchemy as any[]),
-    Blacksmithing: withoutHardGoldRecipes(withoutForeverSodRecipes(foreverBlacksmithing as any[])),
-    Cooking: withoutForeverSodRecipes(foreverCooking as any[]),
-    Enchanting: withoutForeverSodRecipes(foreverEnchanting as any[]),
-    Engineering: withoutForeverSodRecipes(foreverEngineering as any[]),
-    Leatherworking: withoutForeverSodRecipes(foreverLeatherworking as any[]),
-    Tailoring: withoutForeverSodRecipes(foreverTailoring as any[]),
+    Alchemy: withCraftTools(withoutForeverSodRecipes(foreverAlchemy as any[])),
+    Blacksmithing: withCraftTools(withoutHardGoldRecipes(withoutForeverSodRecipes(foreverBlacksmithing as any[]))),
+    Cooking: withCraftTools(withoutForeverSodRecipes(foreverCooking as any[])),
+    Enchanting: withCraftTools(withoutForeverSodRecipes(foreverEnchanting as any[])),
+    Engineering: withCraftTools(withoutForeverSodRecipes(foreverEngineering as any[])),
+    Leatherworking: withCraftTools(withoutForeverSodRecipes(foreverLeatherworking as any[])),
+    Tailoring: withCraftTools(withoutForeverSodRecipes(foreverTailoring as any[])),
   },
 };
 
@@ -2048,6 +2104,7 @@ export default function ProfessionPlanner() {
   const [includeRecipeCost, setIncludeRecipeCost] = useState(true);
   const [includeCurrencyRecipes, setIncludeCurrencyRecipes] = useState(false);
   const [hideBopRecipeItems, setHideBopRecipeItems] = useState(true);
+  const [requireCraftingStations, setRequireCraftingStations] = useState(true);
   const [recipePreferences, setRecipePreferences] = useState<StoredRecipePreference[]>([]);
   const preferenceExpiryRef = useRef<number | null>(null);
   const [workingOvertime, setWorkingOvertime] = useState(0);
@@ -2070,6 +2127,7 @@ export default function ProfessionPlanner() {
     setCraftReagents(readCraftReagents());
     setExtraProfessions(readExtraProfessions());
     setHideBopRecipeItems(readHideBopRecipes());
+    setRequireCraftingStations(readRequireStations());
     setWorkingOvertime(readWorkingOvertime());
     setSuccessMarginPercent(readSuccessMarginPercent());
     const storedPreferences = readRecipePreferences();
@@ -2102,6 +2160,11 @@ export default function ProfessionPlanner() {
   const updateHideBopRecipes = useCallback((hide: boolean) => {
     setHideBopRecipeItems(hide);
     writeHideBopRecipes(hide);
+  }, []);
+
+  const updateRequireStations = useCallback((required: boolean) => {
+    setRequireCraftingStations(required);
+    writeRequireStations(required);
   }, []);
 
   const preferencesFor = useCallback((profession: string) => {
@@ -2171,11 +2234,12 @@ export default function ProfessionPlanner() {
     updateExtraProfessions([]);
     setIncludeCurrencyRecipes(false);
     updateHideBopRecipes(true);
+    updateRequireStations(true);
     updateWorkingOvertime(0);
     updateMinSkillChance(DEFAULT_MIN_SKILL_CHANCE_PERCENT);
     updateSuccessMargin(0);
     updateMinSaleRate(DEFAULT_MIN_SALE_RATE_PERCENT);
-  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
+  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
   const [shouldBlur, setShouldBlur] = useState(false);
   const [isBlurComplete, setIsBlurComplete] = useState(true);
   const blurTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -2730,14 +2794,15 @@ export default function ProfessionPlanner() {
       hideBopRecipeItems,
       workingOvertimeRank,
       minSkillUpChance,
-      preferencesFor(activeProfession)
+      preferencesFor(activeProfession),
+      requireCraftingStations
     );
     
     // Update preserved plan ref for next transition
     preservedPlanRef.current = newPlan;
     
     return newPlan;
-  }, [committedSkill, committedTarget, recipes, prices, selectedProfession, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, regionSaleRate, minSaleRate, minSkillUpChance, isLoadingPrices, preferencesFor]);
+  }, [committedSkill, committedTarget, recipes, prices, selectedProfession, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, regionSaleRate, minSaleRate, minSkillUpChance, isLoadingPrices, preferencesFor]);
 
   const fuse = useMemo(
     () => new Fuse(recipes, { keys: ['name'], threshold: 0.3 }),
@@ -3189,7 +3254,8 @@ const renderXTick = selected
       hideBopRecipeItems,
       workingOvertimeRank,
       minSkillUpChance,
-      preferencesFor(pendingProfession)
+      preferencesFor(pendingProfession),
+      requireCraftingStations
     );
     
     // Update preserved plan ref with the new plan BEFORE updating state
@@ -3226,7 +3292,7 @@ const renderXTick = selected
     // The plan useMemo will use preservedPlanRef.current (which we just set) when it recalculates
     pendingProfessionRef.current = null;
     setPendingProfessionCounter(0);
-  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor]);
+  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor]);
 
   // Update preserved recipe ref when selectedRecipeId changes (for normal operation)
   useEffect(() => {
@@ -3489,6 +3555,7 @@ const renderXTick = selected
           (includeCurrencyRecipes || !isCurrencyRecipe(r, materialInfo)) &&
           !isWrongFactionRecipe(r, materialInfo, selectedFaction) &&
           !(hideBopRecipeItems && isBopRecipeItem(r, materialInfo)) &&
+          !(requireCraftingStations && stationNotYetPlaceable(r, start)) &&
           (!skipLimitedStock || !(
             r.source?.type === 'item' &&
             r.source.recipeItemId &&
@@ -3525,7 +3592,7 @@ const renderXTick = selected
       
       return { step: s, candidates, start, end, best };
     });
-  }, [plan.steps, committedSkill, recipes, prices, materialInfo, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, workingOvertimeRank, selectedFaction, skipLimitedStock, blacklistedSpellIds, useMarketValue, currentProfessionRecipeIds, optimizeSubCrafting, priceSourcing, selectedProfession, regionSaleRate, minSaleRate, minSkillUpChance, successMarginPercent, preferencesFor]);
+  }, [plan.steps, committedSkill, recipes, prices, materialInfo, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, blacklistedSpellIds, useMarketValue, currentProfessionRecipeIds, optimizeSubCrafting, priceSourcing, selectedProfession, regionSaleRate, minSaleRate, minSkillUpChance, successMarginPercent, preferencesFor]);
 
   // Calculate materials and total cost based on displayed craft counts (using start/end ranges)
   // instead of planner's batch-based craft counts
@@ -3638,7 +3705,8 @@ const renderXTick = selected
         hideBopRecipeItems,
         workingOvertimeRank,
         minSkillUpChance,
-        preferencesFor(activeProfession)
+        preferencesFor(activeProfession),
+        requireCraftingStations
       );
       return planned.steps.some((step) => 'recipe' in step) && planned.finalSkill >= target && Number.isFinite(planned.totalCost);
     };
@@ -3665,7 +3733,7 @@ const renderXTick = selected
     return () => {
       cancelled = true;
     };
-  }, [pricesReady, prices, recipes, materialInfo, committedSkill, maxSkill, selectedProfession, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, regionSaleRate, minSaleRate, minSkillUpChance, preferencesFor]);
+  }, [pricesReady, prices, recipes, materialInfo, committedSkill, maxSkill, selectedProfession, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, regionSaleRate, minSaleRate, minSkillUpChance, preferencesFor]);
 
   // Open a profession at 1 → the furthest skill that still has a priced guide.
   useEffect(() => {
@@ -4039,6 +4107,8 @@ const renderXTick = selected
                             onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                             hideBopRecipeItems={hideBopRecipeItems}
                             onHideBopRecipeItems={updateHideBopRecipes}
+                            requireCraftingStations={requireCraftingStations}
+                            onRequireCraftingStations={updateRequireStations}
                             workingOvertime={workingOvertime}
                             onWorkingOvertime={updateWorkingOvertime}
                             minSaleRatePercent={minSaleRatePercent}
@@ -4092,6 +4162,8 @@ const renderXTick = selected
                                   onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                                   hideBopRecipeItems={hideBopRecipeItems}
                                   onHideBopRecipeItems={updateHideBopRecipes}
+                                  requireCraftingStations={requireCraftingStations}
+                                  onRequireCraftingStations={updateRequireStations}
                                   workingOvertime={workingOvertime}
                                   onWorkingOvertime={updateWorkingOvertime}
                                   minSaleRatePercent={minSaleRatePercent}
@@ -5042,7 +5114,10 @@ const renderXTick = selected
                                     >
                                       {best.name.length <= 35 ? best.name : `${best.name.slice(0, 33)}…`}
                                     </span>
-                                      <RecipeSourceMark recipe={best} materialInfo={materialInfo} />
+                                      <span className="flex min-w-0 flex-wrap items-center gap-1">
+                                        <RecipeSourceMark recipe={best} materialInfo={materialInfo} />
+                                        <CraftToolTags tools={best.tools} />
+                                      </span>
                                   </span>
                                   </span>
                                   <span className="shrink-0">
@@ -5142,7 +5217,10 @@ const renderXTick = selected
                                               ? alt.recipe.name
                                               : `${alt.recipe.name.slice(0, 33)}…`}
                                           </span>
-                                            <RecipeSourceMark recipe={alt.recipe} materialInfo={materialInfo} />
+                                            <span className="flex min-w-0 flex-wrap items-center gap-1">
+                                              <RecipeSourceMark recipe={alt.recipe} materialInfo={materialInfo} />
+                                              <CraftToolTags tools={alt.recipe.tools} />
+                                            </span>
                                         </span>
                                         </span>
                                         <span className="shrink-0">
@@ -5220,7 +5298,10 @@ const renderXTick = selected
                               >
                                 {r.name.length <= 40 ? r.name : `${r.name.slice(0,37)}…`}
                               </span>
-                                <RecipeSourceMark recipe={r} materialInfo={materialInfo} />
+                                <span className="flex min-w-0 flex-wrap items-center gap-1">
+                                  <RecipeSourceMark recipe={r} materialInfo={materialInfo} />
+                                  <CraftToolTags tools={r.tools} />
+                                </span>
                             </span>
                             </div>
                             <span className="shrink-0">
@@ -5397,6 +5478,16 @@ const renderXTick = selected
                     materialInfo={materialInfo}
                     wowheadBase={getWowheadBase(selectedVersion)}
                   />
+                  {selected.tools?.length ? (
+                    <p className="mt-1 text-sm font-medium desktop-layout:text-base">
+                      <span className="text-neutral-300">Requires </span>
+                      {selected.tools.map((tool, index) => (
+                        <span key={tool} className={craftToolTone(craftToolSkill(tool)).text}>
+                          {index > 0 ? ', ' : ''}{tool}
+                        </span>
+                      ))}
+                    </p>
+                  ) : null}
               </div>
               </div>
             </div>

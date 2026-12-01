@@ -3,6 +3,7 @@ import { craftCost, expectedSkillUps, costPerSkillUp, expectedCraftsBetween, get
 import type { MaterialInfo } from "./types";
 import type { RegionSaleRateMap } from "./regionDataLoader";
 import { ENCHANTING_ROD_SPELL_IDS, ENCHANTING_ROD_PRODUCT_ITEM_IDS, ENGINEERING_TOOL_SPELL_IDS, ENGINEERING_TOOL_PRODUCT_ITEM_IDS } from "./rodConstants";
+import { craftToolSkill } from "./craftTools";
 
 export { ENCHANTING_ROD_SPELL_IDS, ENCHANTING_ROD_PRODUCT_ITEM_IDS, ENGINEERING_TOOL_SPELL_IDS, ENGINEERING_TOOL_PRODUCT_ITEM_IDS };
 
@@ -60,6 +61,11 @@ function preferRecipeChoice<T extends { recipe: Recipe }>(
 /** Campfires share a cooldown, so they cannot be repeated to gain skill. */
 export function isSkillCooldownRecipe(recipe: Recipe): boolean {
   return /\bcampfire\b/i.test(recipe.name);
+}
+
+/** A craft needs a station that cannot be placed at this skill. Free stations such as an Anvil are always placeable. */
+export function stationNotYetPlaceable(recipe: Recipe, skill: number): boolean {
+  return (recipe.tools ?? []).some((tool) => craftToolSkill(tool) > skill);
 }
 
 /** Transmutes share a cooldown, so they cannot be repeated to gain skill. */
@@ -274,7 +280,8 @@ export function makeDynamicPlan(
     hideBopRecipeItems: boolean = false,
     workingOvertime: number = 0,
     minSkillUpChance: number = 0,
-    preferredRecipes?: RecipePreference[]
+    preferredRecipes?: RecipePreference[],
+    requireCraftingStations: boolean = true
 ): { steps: PlanStep[]; totalCost: number; finalSkill: number } {
     // Build recipe produces map (static data)
     const recipeProduces = buildRecipeProducesMap(materialInfo);
@@ -457,7 +464,8 @@ export function makeDynamicPlan(
                 !isRecipeObtainable(r, materialInfo) ||
                 (!includeCurrencyRecipes && isCurrencyRecipe(r, materialInfo)) ||
                 isWrongFactionRecipe(r, materialInfo, faction) ||
-                (hideBopRecipeItems && isBopRecipeItem(r, materialInfo))) {
+                (hideBopRecipeItems && isBopRecipeItem(r, materialInfo)) ||
+                (requireCraftingStations && stationNotYetPlaceable(r, currentSkill - 1))) {
                 return false;
             }
 
@@ -735,7 +743,8 @@ export function makeDynamicPlan(
                     !isRecipeObtainable(r, materialInfo) ||
                     (!includeCurrencyRecipes && isCurrencyRecipe(r, materialInfo)) ||
                     isWrongFactionRecipe(r, materialInfo, faction) ||
-                    (hideBopRecipeItems && isBopRecipeItem(r, materialInfo))) {
+                    (hideBopRecipeItems && isBopRecipeItem(r, materialInfo)) ||
+                    (requireCraftingStations && stationNotYetPlaceable(r, batchStart))) {
                     return false;
                 }
 
@@ -1281,6 +1290,7 @@ type PlanArgs = {
     hideBopRecipeItems: boolean;
     workingOvertime: number;
     minSkillUpChance: number;
+    requireCraftingStations: boolean;
 };
 
 /** Why no craft can raise this skill, or null when at least one craft can. */
@@ -1302,7 +1312,8 @@ function skillGapAt(skill: number, args: PlanArgs): SkillGapReason | null {
             isSeasonalRecipe(recipe) ||
             !isRecipeObtainable(recipe, args.materialInfo) ||
             (!args.includeCurrencyRecipes && isCurrencyRecipe(recipe, args.materialInfo)) ||
-            isWrongFactionRecipe(recipe, args.materialInfo, args.faction)) {
+            isWrongFactionRecipe(recipe, args.materialInfo, args.faction) ||
+            (args.requireCraftingStations && stationNotYetPlaceable(recipe, skill))) {
             continue;
         }
         if (args.hideBopRecipeItems && isBopRecipeItem(recipe, args.materialInfo)) {
@@ -1360,13 +1371,14 @@ export function makeSegmentedPlan(
     hideBopRecipeItems: boolean = false,
     workingOvertime: number = 0,
     minSkillUpChance: number = 0,
-    preferredRecipes?: RecipePreference[]
+    preferredRecipes?: RecipePreference[],
+    requireCraftingStations: boolean = true
 ): { steps: PlanStep[]; totalCost: number; finalSkill: number } {
     const args: PlanArgs = {
         recipes, prices, materialInfo, profession, includeRecipeCost, skipLimitedStock,
         useMarketValue, recalculateForEachLevel, optimizeSubCrafting, currentProfessionRecipeIds,
         priceSourcing, regionSaleRate, includeCurrencyRecipes, faction, minSaleRate, hideBopRecipeItems,
-        workingOvertime, minSkillUpChance,
+        workingOvertime, minSkillUpChance, requireCraftingStations,
     };
     const runs: { start: number; end: number; reason: SkillGapReason | null }[] = [];
     let cursor = skill;
@@ -1394,7 +1406,7 @@ export function makeSegmentedPlan(
             includeRecipeCost, skipLimitedStock, useMarketValue, recalculateForEachLevel,
             optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, regionSaleRate,
             includeCurrencyRecipes, faction, minSaleRate, hideBopRecipeItems, workingOvertime, minSkillUpChance,
-            preferredRecipes
+            preferredRecipes, requireCraftingStations
         );
         const connected = planned.finalSkill >= run.end && planned.steps.some((step) => 'recipe' in step);
         if (connected) {

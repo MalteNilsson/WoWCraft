@@ -44,6 +44,8 @@ export type Recipe = {
         name: string;
         quantity: number;
     };
+    /** Workstation named on the Wowhead craft page, such as Master Forge. Not the profession skill requirement. */
+    tools?: string[];
     source?: {
         type: 'trainer' | 'item' | 'free';
         // For trainer recipes

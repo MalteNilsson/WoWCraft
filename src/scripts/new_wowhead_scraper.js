@@ -255,6 +255,7 @@ let requestedVersion = null;
 let requestedSkipMaterials = false;
 let requestedMaterialsOnly = false;
 let requestedIconsOnly = false;
+let requestedTools = false;
 
 const args = process.argv.slice(2);
 for (let i = 0; i < args.length; i++) {
@@ -275,13 +276,16 @@ for (let i = 0; i < args.length; i++) {
     requestedMaterialsOnly = true;
   } else if (args[i] === '--icons-only') {
     requestedIconsOnly = true;
+  } else if (args[i] === '--tools') {
+    requestedTools = true;
   } else if (args[i] === 'help' || args[i] === '-h' || args[i] === '--help') {
-    console.log('Usage: node new_wowhead_scraper.js [--version vanilla|tbc|forever] [--profession <name>] [--skip-materials] [--materials-only] [--icons-only]');
+    console.log('Usage: node new_wowhead_scraper.js [--version vanilla|tbc|forever] [--profession <name>] [--skip-materials] [--materials-only] [--icons-only] [--tools]');
     console.log('  --version, -v   Scrape only specified version');
     console.log('  --profession, -p  Scrape only specified profession');
     console.log('  --skip-materials  Skip fetching material item pages and building materials.json');
     console.log('  --materials-only  Only build materials.json from existing recipes (requires --version)');
     console.log('  --icons-only     Only download missing material icons from existing materials.json');
+    console.log('  --tools          Read workstation requirements from spell pages into craft-tools.json');
     process.exit(0);
   }
 }
@@ -497,6 +501,67 @@ function parseRecipePageSource(html) {
   // Free: no cost, no recipe item — learned automatically at level 1
   result.type = 'free';
   return result;
+}
+
+/** Workstation lines from the craft infobox. "Requires Blacksmithing (300)" is the skill, not a tool. */
+function parseCraftTools(html) {
+  const tools = [];
+  const pattern = /\[li\]Requires ([^[\]]+?)\[\\\/li\]/g;
+  let match;
+  while ((match = pattern.exec(html))) {
+    const label = match[1].replace(/\\/g, '').trim();
+    if (!label || /^[A-Za-z][A-Za-z' ]*\(\d+\)$/.test(label)) continue;
+    if (/engineer$/i.test(label)) continue;
+    if (!tools.includes(label)) tools.push(label);
+  }
+  return tools;
+}
+
+async function scrapeCraftTools() {
+  const version = requestedVersion || 'Forever';
+  const versionDir = VERSION_TO_DIR[version];
+  const recipesDir = path.join(__dirname, '..', 'data', 'recipes', versionDir);
+  const outputPath = path.join(recipesDir, 'craft-tools.json');
+  let output = {};
+  try {
+    output = JSON.parse(await fs.readFile(outputPath, 'utf-8'));
+  } catch {
+    output = {};
+  }
+
+  const professionFiles = requestedProfession
+    ? [`${requestedProfession.toLowerCase()}.json`]
+    : (await fs.readdir(recipesDir)).filter((name) => name.endsWith('.json') && !name.endsWith('_items.json') && name !== 'craft-tools.json');
+
+  console.log(`Reading craft tools for ${version}`);
+  console.log('Professions:', professionFiles.map((name) => name.replace(/\.json$/, '')).join(', '));
+
+  for (const file of professionFiles) {
+    const recipes = JSON.parse(await fs.readFile(path.join(recipesDir, file), 'utf-8'));
+    console.log(`\n${file}: ${recipes.length} recipes`);
+    let done = 0;
+    const tasks = recipes.map((recipe) => async () => {
+      const url = recipe.url || `${ITEM_BASE_BY_DIR[versionDir]}spell=${recipe.id}`;
+      try {
+        const html = await fetchWowheadText(url);
+        const tools = parseCraftTools(html);
+        if (tools.length) output[String(recipe.id)] = tools;
+        else delete output[String(recipe.id)];
+      } catch (err) {
+        if (err instanceof WowheadBlockedError) throw err;
+        console.error(`  Error reading ${recipe.name}: ${err.message}`);
+      }
+      done++;
+      if (done % 50 === 0 || done === recipes.length) console.log(`  Read ${done}/${recipes.length}`);
+    });
+    try {
+      await runWithConcurrency(tasks);
+    } finally {
+      const sorted = Object.fromEntries(Object.entries(output).sort((a, b) => Number(a[0]) - Number(b[0])));
+      await fs.writeFile(outputPath, JSON.stringify(sorted, null, 2) + '\n');
+      console.log(`Saved ${Object.keys(sorted).length} tagged crafts → ${outputPath}`);
+    }
+  }
 }
 
 // Match the in-browser batch so a profession's pages leave in one wave.
@@ -799,6 +864,11 @@ async function main() {
       console.error('--materials-only requires --version (vanilla, tbc, or forever)');
       process.exit(1);
     }
+  }
+
+  if (requestedTools) {
+    await scrapeCraftTools();
+    return;
   }
 
   if (requestedIconsOnly) {
