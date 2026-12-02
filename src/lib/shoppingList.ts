@@ -114,6 +114,19 @@ export function tsmShoppingList(items: ShoppingListItem[]): string {
   return terms.join(';');
 }
 
+/** TSM group import: `group:<name>` followed by comma-separated `i:<id>` entries, one per unique item. Group imports carry no quantities. */
+export function tsmGroupImport(groupName: string, items: ShoppingListItem[]): string {
+  const ids = new Set<number>();
+  for (const item of items) {
+    if (Number.isFinite(item.itemId) && item.itemId > 0) ids.add(item.itemId);
+  }
+  if (!ids.size) return '';
+  // Commas separate entries and backticks separate subgroup levels, so neither can appear in the name.
+  const name = groupName.replace(/[,`\r\n]/g, ' ').replace(/\s+/g, ' ').trim();
+  const entries = Array.from(ids, (id) => `i:${id}`);
+  return (name ? [`group:${name}`, ...entries] : entries).join(',');
+}
+
 export async function copyText(text: string): Promise<boolean> {
   try {
     await navigator.clipboard.writeText(text);

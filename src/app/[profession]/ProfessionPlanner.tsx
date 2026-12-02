@@ -34,7 +34,7 @@ import type { Recipe, MaterialInfo, MaterialTreeNode, PriceMap } from '@/lib/typ
 import { craftToolSkill, craftToolTone } from '@/lib/craftTools';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, ReferenceArea, ReferenceLine, Customized  } from "recharts";
 import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
-import { auctionatorListName, auctionatorShoppingList, copyText, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
+import { auctionatorListName, auctionatorShoppingList, copyText, tsmGroupImport, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
 import { getRegionIdForRealm, buildRegionSaleRateMap } from '@/lib/regionDataLoader';
 import { ENCHANTING_ROD_SPELL_IDS, ENCHANTING_ROD_PRODUCT_ITEM_IDS, ENGINEERING_TOOL_SPELL_IDS, ENGINEERING_TOOL_PRODUCT_ITEM_IDS } from '@/lib/rodConstants';
@@ -1363,10 +1363,10 @@ function ShoppingListImport({
   realm: string;
   faction: string;
 }) {
-  const [copied, setCopied] = useState<'auctionator' | 'tsm' | 'weakaura' | 'weakaura-failed' | null>(null);
+  const [copied, setCopied] = useState<'auctionator' | 'tsm' | 'tsm-group' | 'weakaura' | 'weakaura-failed' | null>(null);
   const [encoding, setEncoding] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
-  const [manualCopy, setManualCopy] = useState<{ kind: 'auctionator' | 'tsm' | 'weakaura'; text: string } | null>(null);
+  const [manualCopy, setManualCopy] = useState<{ kind: 'auctionator' | 'tsm' | 'tsm-group' | 'weakaura'; text: string } | null>(null);
   const manualCopyRef = useRef<HTMLTextAreaElement>(null);
   const timer = useRef<number | null>(null);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -1415,7 +1415,7 @@ function ShoppingListImport({
     };
   }, [helpOpen]);
 
-  const markCopied = (kind: 'auctionator' | 'tsm' | 'weakaura' | 'weakaura-failed') => {
+  const markCopied = (kind: 'auctionator' | 'tsm' | 'tsm-group' | 'weakaura' | 'weakaura-failed') => {
     setCopied(kind);
     if (timer.current != null) window.clearTimeout(timer.current);
     timer.current = window.setTimeout(() => {
@@ -1424,7 +1424,7 @@ function ShoppingListImport({
     }, 2000);
   };
 
-  const offerManualCopy = (kind: 'auctionator' | 'tsm' | 'weakaura', text: string, copiedOk: boolean) => {
+  const offerManualCopy = (kind: 'auctionator' | 'tsm' | 'tsm-group' | 'weakaura', text: string, copiedOk: boolean) => {
     if (copiedOk && !ALWAYS_SHOW_MANUAL_COPY) {
       setManualCopy(null);
       return;
@@ -1432,7 +1432,7 @@ function ShoppingListImport({
     setManualCopy({ kind, text });
   };
 
-  const copy = async (kind: 'auctionator' | 'tsm' | 'weakaura') => {
+  const copy = async (kind: 'auctionator' | 'tsm' | 'tsm-group' | 'weakaura') => {
     if (kind === 'weakaura') {
       setEncoding(true);
       setManualCopy(null);
@@ -1459,7 +1459,9 @@ function ShoppingListImport({
     }
     const text = kind === 'auctionator'
       ? auctionatorShoppingList(profession, skill, target, items, realm)
-      : tsmShoppingList(items);
+      : kind === 'tsm-group'
+        ? tsmGroupImport(listName, items)
+        : tsmShoppingList(items);
     if (!text) return;
     const copiedOk = await copyText(text);
     if (copiedOk) markCopied(kind);
@@ -1497,29 +1499,37 @@ function ShoppingListImport({
           )}
           {encoding ? 'Copying' : copied === 'weakaura' ? 'Copied' : copied === 'weakaura-failed' ? 'Failed - Manual Import Required' : 'Recommended - Weakaura Profession Helper'}
         </button>
+        <button
+          type="button"
+          disabled={empty}
+          onClick={() => copy('auctionator')}
+          className="w-full rounded border border-[#8a6a2f] bg-[#3a2c12] px-2 py-2 text-xs font-semibold text-[#f6d98a] transition-colors hover:bg-[#4a3918] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          {copied === 'auctionator' ? 'Copied' : 'Auctionator'}
+        </button>
         <div className="grid grid-cols-2 gap-2">
-          <button
-            type="button"
-            disabled={empty}
-            onClick={() => copy('auctionator')}
-            className="rounded border border-[#8a6a2f] bg-[#3a2c12] px-2 py-2 text-xs font-semibold text-[#f6d98a] transition-colors hover:bg-[#4a3918] disabled:cursor-not-allowed disabled:opacity-40"
-          >
-            {copied === 'auctionator' ? 'Copied' : 'Auctionator'}
-          </button>
           <button
             type="button"
             disabled={empty}
             onClick={() => copy('tsm')}
             className="rounded border border-[#1f7a68] bg-[#102e2a] px-2 py-2 text-xs font-semibold text-[#9cf0e0] transition-colors hover:bg-[#164038] disabled:cursor-not-allowed disabled:opacity-40"
           >
-            {copied === 'tsm' ? 'Copied' : 'TSM'}
+            {copied === 'tsm' ? 'Copied' : 'TSM Search String'}
+          </button>
+          <button
+            type="button"
+            disabled={empty}
+            onClick={() => copy('tsm-group')}
+            className="rounded border border-[#1f7a68] bg-[#102e2a] px-2 py-2 text-xs font-semibold text-[#9cf0e0] transition-colors hover:bg-[#164038] disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            {copied === 'tsm-group' ? 'Copied' : 'TSM Group Import'}
           </button>
         </div>
         {manualCopy && (
           <div className="rounded border border-neutral-700 bg-neutral-950 p-2 shadow-lg">
             <div className="mb-1 flex items-center justify-between gap-2">
               <span className="text-[11px] font-medium text-neutral-300">
-                {manualCopy.kind === 'weakaura' ? 'Copy the WeakAura string' : manualCopy.kind === 'auctionator' ? 'Copy the Auctionator string' : 'Copy the TSM string'}
+                {manualCopy.kind === 'weakaura' ? 'Copy the WeakAura string' : manualCopy.kind === 'auctionator' ? 'Copy the Auctionator string' : manualCopy.kind === 'tsm-group' ? 'Copy the TSM group import string' : 'Copy the TSM search string'}
               </span>
               <button
                 type="button"
@@ -1556,10 +1566,15 @@ function ShoppingListImport({
               Open the auction house, go to the Shopping tab, and click Import. Paste the copied text.
               The list is saved as {listName}. Search that list. The number at the end of each line is how many to buy.
             </p>
-            <div className="mb-1 font-semibold text-[#9cf0e0]">TSM</div>
+            <div className="mb-1 font-semibold text-[#9cf0e0]">TSM Search String</div>
             <p className="mb-2">
               Open the auction house and paste the copied text into the TSM Shopping search box.
               Each <span className="text-neutral-100">i:2447/x84</span> term is one item, and the number after /x is how many to buy before that item drops out of the results.
+            </p>
+            <div className="mb-1 font-semibold text-[#9cf0e0]">TSM Group Import</div>
+            <p className="mb-2">
+              In the TSM window, open the Groups tab, click Import, and paste the copied text.
+              It creates a group named {listName} holding every item on this list, without quantities.
             </p>
             <div className="mb-1 font-semibold text-[#d7b3ff]">WeakAura</div>
             <p>
