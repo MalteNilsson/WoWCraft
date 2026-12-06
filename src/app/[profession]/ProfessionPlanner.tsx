@@ -33,6 +33,7 @@ import foreverSodSpellIds from '@/data/sod/forever-excluded-spell-ids.json';
 import type { Recipe, MaterialInfo, MaterialTreeNode, PriceMap } from '@/lib/types';
 import { craftToolSkill, craftToolTone } from '@/lib/craftTools';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, ReferenceArea, ReferenceLine, Customized  } from "recharts";
+import { isSpecializationRecipe } from '@/lib/specializations';
 import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
 import { auctionatorListName, auctionatorShoppingList, copyText, tsmGroupImport, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
@@ -79,6 +80,7 @@ const CRAFT_REAGENTS_COOKIE = 'wowcraft-craft-reagents';
 const EXTRA_PROFESSIONS_COOKIE = 'wowcraft-extra-professions';
 const HIDE_BOP_RECIPES_COOKIE = 'wowcraft-hide-bop-recipes';
 const REQUIRE_STATIONS_COOKIE = 'wowcraft-require-stations';
+const EXCLUDE_SPECIALIZATIONS_COOKIE = 'wowcraft-exclude-specializations';
 const WORKING_OVERTIME_COOKIE = 'wowcraft-working-overtime';
 const SUCCESS_MARGIN_COOKIE = 'wowcraft-success-margin';
 const REALM_COOKIE = 'wowcraft-realm';
@@ -100,6 +102,16 @@ function readHideBopRecipes(): boolean {
 
 function writeHideBopRecipes(hide: boolean) {
   document.cookie = `${HIDE_BOP_RECIPES_COOKIE}=${hide ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
+}
+
+function readExcludeSpecializations(): boolean {
+  if (typeof document === 'undefined') return false;
+  const match = document.cookie.match(new RegExp(`(?:^|; )${EXCLUDE_SPECIALIZATIONS_COOKIE}=([^;]*)`));
+  return match?.[1] === '1';
+}
+
+function writeExcludeSpecializations(exclude: boolean) {
+  document.cookie = `${EXCLUDE_SPECIALIZATIONS_COOKIE}=${exclude ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
 }
 
 function readRequireStations(): boolean {
@@ -436,6 +448,8 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes,
   hideBopRecipeItems,
   onHideBopRecipeItems,
+  excludeSpecializations,
+  onExcludeSpecializations,
   requireCraftingStations,
   onRequireCraftingStations,
   workingOvertime,
@@ -464,6 +478,8 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes: (enabled: boolean) => void;
   hideBopRecipeItems: boolean;
   onHideBopRecipeItems: (enabled: boolean) => void;
+  excludeSpecializations: boolean;
+  onExcludeSpecializations: (enabled: boolean) => void;
   requireCraftingStations: boolean;
   onRequireCraftingStations: (enabled: boolean) => void;
   workingOvertime: number;
@@ -534,6 +550,13 @@ function AdvancedSettingsControls({
         accentOn={accentOn}
       />
       <SettingsToggle
+        label="Exclude Specialization Recipes"
+        hint="Skip crafts that need a profession specialization, such as Tribal Leatherworking."
+        enabled={excludeSpecializations}
+        onChange={onExcludeSpecializations}
+        accentOn={accentOn}
+      />
+      <SettingsToggle
         label="Require Placed Stations"
         hint="Skip a craft until you can place the station it needs."
         enabled={requireCraftingStations}
@@ -596,7 +619,7 @@ function AdvancedSettingsControls({
       observer.disconnect();
       window.removeEventListener('resize', measure);
     };
-  }, [accentOn, craftReagents, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
+  }, [accentOn, craftReagents, excludeSpecializations, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
 
   const sections = renderSections();
   const left = wide ? sections.slice(0, splitAfter) : sections;
@@ -2119,6 +2142,7 @@ export default function ProfessionPlanner() {
   const [includeRecipeCost, setIncludeRecipeCost] = useState(true);
   const [includeCurrencyRecipes, setIncludeCurrencyRecipes] = useState(false);
   const [hideBopRecipeItems, setHideBopRecipeItems] = useState(true);
+  const [excludeSpecializations, setExcludeSpecializations] = useState(false);
   const [requireCraftingStations, setRequireCraftingStations] = useState(true);
   const [recipePreferences, setRecipePreferences] = useState<StoredRecipePreference[]>([]);
   const preferenceExpiryRef = useRef<number | null>(null);
@@ -2142,6 +2166,7 @@ export default function ProfessionPlanner() {
     setCraftReagents(readCraftReagents());
     setExtraProfessions(readExtraProfessions());
     setHideBopRecipeItems(readHideBopRecipes());
+    setExcludeSpecializations(readExcludeSpecializations());
     setRequireCraftingStations(readRequireStations());
     setWorkingOvertime(readWorkingOvertime());
     setSuccessMarginPercent(readSuccessMarginPercent());
@@ -2175,6 +2200,11 @@ export default function ProfessionPlanner() {
   const updateHideBopRecipes = useCallback((hide: boolean) => {
     setHideBopRecipeItems(hide);
     writeHideBopRecipes(hide);
+  }, []);
+
+  const updateExcludeSpecializations = useCallback((exclude: boolean) => {
+    setExcludeSpecializations(exclude);
+    writeExcludeSpecializations(exclude);
   }, []);
 
   const updateRequireStations = useCallback((required: boolean) => {
@@ -2249,12 +2279,13 @@ export default function ProfessionPlanner() {
     updateExtraProfessions([]);
     setIncludeCurrencyRecipes(false);
     updateHideBopRecipes(true);
+    updateExcludeSpecializations(false);
     updateRequireStations(true);
     updateWorkingOvertime(0);
     updateMinSkillChance(DEFAULT_MIN_SKILL_CHANCE_PERCENT);
     updateSuccessMargin(0);
     updateMinSaleRate(DEFAULT_MIN_SALE_RATE_PERCENT);
-  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
+  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateExcludeSpecializations, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
   const [shouldBlur, setShouldBlur] = useState(false);
   const [isBlurComplete, setIsBlurComplete] = useState(true);
   const blurTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -2698,7 +2729,9 @@ export default function ProfessionPlanner() {
     const versionData = rawDataMap[selectedVersion];
     const raw = (versionData?.[activeProfession] || []) as any[];
 
-    return raw.map((r) => {
+    const allowed = excludeSpecializations ? raw.filter((r) => !isSpecializationRecipe(activeProfession, r.id)) : raw;
+
+    return allowed.map((r) => {
       const materials: Record<string, number> = {};
       for (const [id, qty] of Object.entries(r.materials || {})) {
         if (typeof qty === 'number' && qty > 0) materials[id] = qty;
@@ -2709,7 +2742,7 @@ export default function ProfessionPlanner() {
         materials,
       } as Recipe;
     });
-  }, [selectedProfession, selectedVersion, pendingProfessionCounter]);
+  }, [selectedProfession, selectedVersion, pendingProfessionCounter, excludeSpecializations]);
 
   // Spell ids this character can craft: the open profession, plus any others they checked.
   const currentProfessionRecipeIds = useMemo(() => {
@@ -2726,11 +2759,13 @@ export default function ProfessionPlanner() {
         continue;
       }
       for (const recipe of versionRecipes[profession] ?? []) {
-        if (typeof recipe?.id === 'number') ids.add(recipe.id);
+        if (typeof recipe?.id !== 'number') continue;
+        if (excludeSpecializations && isSpecializationRecipe(profession, recipe.id)) continue;
+        ids.add(recipe.id);
       }
     }
     return ids;
-  }, [recipes, craftReagents, extraProfessions, selectedProfession, selectedVersion, materialInfo]);
+  }, [recipes, craftReagents, extraProfessions, selectedProfession, selectedVersion, materialInfo, excludeSpecializations]);
 
   // Helper to get the correct profession for a recipe's icon
   // Uses preserved profession if recipe is from preserved ref, otherwise uses active profession
@@ -3238,7 +3273,10 @@ const renderXTick = selected
     const rawPendingRecipes = (versionData?.[pendingProfession] || []) as any[];
     if (rawPendingRecipes.length === 0) return;
 
-    const pendingRecipes: Recipe[] = rawPendingRecipes.map((r) => {
+    const allowedPendingRecipes = excludeSpecializations
+      ? rawPendingRecipes.filter((r) => !isSpecializationRecipe(pendingProfession, r.id))
+      : rawPendingRecipes;
+    const pendingRecipes: Recipe[] = allowedPendingRecipes.map((r) => {
       const materials: Record<string, number> = {};
       for (const [id, qty] of Object.entries(r.materials || {})) {
         if (typeof qty === 'number' && qty > 0) materials[id] = qty;
@@ -3307,7 +3345,7 @@ const renderXTick = selected
     // The plan useMemo will use preservedPlanRef.current (which we just set) when it recalculates
     pendingProfessionRef.current = null;
     setPendingProfessionCounter(0);
-  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor]);
+  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor, excludeSpecializations]);
 
   // Update preserved recipe ref when selectedRecipeId changes (for normal operation)
   useEffect(() => {
@@ -4122,6 +4160,8 @@ const renderXTick = selected
                             onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                             hideBopRecipeItems={hideBopRecipeItems}
                             onHideBopRecipeItems={updateHideBopRecipes}
+                            excludeSpecializations={excludeSpecializations}
+                            onExcludeSpecializations={updateExcludeSpecializations}
                             requireCraftingStations={requireCraftingStations}
                             onRequireCraftingStations={updateRequireStations}
                             workingOvertime={workingOvertime}
@@ -4177,6 +4217,8 @@ const renderXTick = selected
                                   onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                                   hideBopRecipeItems={hideBopRecipeItems}
                                   onHideBopRecipeItems={updateHideBopRecipes}
+                                  excludeSpecializations={excludeSpecializations}
+                                  onExcludeSpecializations={updateExcludeSpecializations}
                                   requireCraftingStations={requireCraftingStations}
                                   onRequireCraftingStations={updateRequireStations}
                                   workingOvertime={workingOvertime}
