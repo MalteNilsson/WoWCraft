@@ -5504,7 +5504,7 @@ const renderXTick = selected
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="fixed inset-x-0 bottom-0 top-14 max-h-[85vh] desktop-layout:inset-auto desktop-layout:!left-150 desktop-layout:top-0 desktop-layout:bottom-auto desktop-layout:right-auto desktop-layout:w-[330px] desktop-layout:max-h-none desktop-layout:h-full rounded-t-xl desktop-layout:rounded shadow-lg border border-neutral-800 border-b-0 desktop-layout:border-b z-50 origin-bottom desktop-layout:origin-left bg-neutral-900/95 backdrop-blur-sm"
+              className="fixed inset-x-0 bottom-0 top-14 max-h-[85vh] desktop-layout:inset-auto desktop-layout:!left-150 desktop-layout:top-0 desktop-layout:bottom-auto desktop-layout:right-auto desktop-layout:w-[560px] desktop-layout:max-w-[calc(100vw-37.5rem)] desktop-layout:max-h-none desktop-layout:h-full rounded-t-xl desktop-layout:rounded shadow-lg border border-neutral-800 border-b-0 desktop-layout:border-b z-50 origin-bottom desktop-layout:origin-left bg-neutral-900/95 backdrop-blur-sm"
             >
               <div className="p-3 h-full flex flex-col min-h-0">
                 <div className="flex justify-between items-center mb-4 flex-shrink-0">
