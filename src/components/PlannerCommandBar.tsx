@@ -7,6 +7,7 @@ import { Range, getTrackBackground } from 'react-range';
 import { Listbox } from '@headlessui/react';
 import { skillUpChanceFloor, type SkillGapReason } from '@/lib/planner';
 import { RealmName, realmRingClass } from '@/components/RealmName';
+import { SpecializationSelect } from '@/components/SpecializationSelect';
 import { FactionIcon, factionRingClass, factionTextClass } from '@/components/FactionMark';
 
 function Chevron({ open }: { open: boolean }) {
@@ -167,6 +168,9 @@ export function PlannerCommandBar({
   profession,
   professions,
   onProfession,
+  specialization,
+  onSpecialization,
+  specializationCost,
   chartOpen,
   onToggleChart,
   skill,
@@ -206,6 +210,9 @@ export function PlannerCommandBar({
   profession: string;
   professions: string[];
   onProfession: (profession: string) => void;
+  specialization: number;
+  onSpecialization: (specialization: number) => void;
+  specializationCost: (specialization: number) => ReactNode;
   chartOpen: boolean;
   onToggleChart: () => void;
   skill: number;
@@ -265,9 +272,10 @@ export function PlannerCommandBar({
 
   return (
     <div className="flex flex-col gap-2">
+      <div className="flex items-stretch gap-1.5">
       <Listbox value={profession} onChange={onProfession}>
         {({ open }) => (
-          <div className="relative w-full">
+          <div className="relative min-w-0 flex-1">
             <Listbox.Button className={`flex w-full items-center justify-between gap-3 rounded-lg border border-white/10 bg-neutral-800/80 px-3 py-2.5 text-lg text-white transition-colors ${open ? 'bg-neutral-700' : 'hover:bg-neutral-700/70'}`}>
               <span className="flex min-w-0 items-center gap-2.5">
                 <img src={`/icons/${profession.toLowerCase()}.webp`} alt="" className="h-10 w-10 shrink-0" />
@@ -290,6 +298,8 @@ export function PlannerCommandBar({
           </div>
         )}
       </Listbox>
+      <SpecializationSelect profession={profession} value={specialization} onChange={onSpecialization} getCost={specializationCost} className="size-[62px]" />
+      </div>
 
       <div className="flex items-stretch gap-1.5">
         <Listbox value={realm} onChange={onRealm}>

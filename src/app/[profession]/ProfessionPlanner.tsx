@@ -33,7 +33,8 @@ import foreverSodSpellIds from '@/data/sod/forever-excluded-spell-ids.json';
 import type { Recipe, MaterialInfo, MaterialTreeNode, PriceMap } from '@/lib/types';
 import { craftToolSkill, craftToolTone } from '@/lib/craftTools';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, ReferenceArea, ReferenceLine, Customized  } from "recharts";
-import { isSpecializationRecipe } from '@/lib/specializations';
+import { allowsSpecializationRecipe } from '@/lib/specializations';
+import { SpecializationSelect } from '@/components/SpecializationSelect';
 import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
 import { auctionatorListName, auctionatorShoppingList, copyText, tsmGroupImport, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
@@ -80,7 +81,7 @@ const CRAFT_REAGENTS_COOKIE = 'wowcraft-craft-reagents';
 const EXTRA_PROFESSIONS_COOKIE = 'wowcraft-extra-professions';
 const HIDE_BOP_RECIPES_COOKIE = 'wowcraft-hide-bop-recipes';
 const REQUIRE_STATIONS_COOKIE = 'wowcraft-require-stations';
-const EXCLUDE_SPECIALIZATIONS_COOKIE = 'wowcraft-exclude-specializations';
+const SPECIALIZATIONS_COOKIE = 'wowcraft-specializations';
 const WORKING_OVERTIME_COOKIE = 'wowcraft-working-overtime';
 const SUCCESS_MARGIN_COOKIE = 'wowcraft-success-margin';
 const REALM_COOKIE = 'wowcraft-realm';
@@ -104,14 +105,22 @@ function writeHideBopRecipes(hide: boolean) {
   document.cookie = `${HIDE_BOP_RECIPES_COOKIE}=${hide ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
 }
 
-function readExcludeSpecializations(): boolean {
-  if (typeof document === 'undefined') return false;
-  const match = document.cookie.match(new RegExp(`(?:^|; )${EXCLUDE_SPECIALIZATIONS_COOKIE}=([^;]*)`));
-  return match?.[1] === '1';
+/** Chosen specialization id per profession, stored as `Leatherworking:10660|Engineering:20222`. */
+function readSpecializations(): Record<string, number> {
+  if (typeof document === 'undefined') return {};
+  const match = document.cookie.match(new RegExp(`(?:^|; )${SPECIALIZATIONS_COOKIE}=([^;]*)`));
+  if (!match) return {};
+  const chosen: Record<string, number> = {};
+  for (const pair of decodeURIComponent(match[1]).split('|')) {
+    const [profession, id] = pair.split(':');
+    if (profession && Number(id) > 0) chosen[profession] = Number(id);
+  }
+  return chosen;
 }
 
-function writeExcludeSpecializations(exclude: boolean) {
-  document.cookie = `${EXCLUDE_SPECIALIZATIONS_COOKIE}=${exclude ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
+function writeSpecializations(chosen: Record<string, number>) {
+  const value = Object.entries(chosen).filter(([, id]) => id > 0).map(([profession, id]) => `${profession}:${id}`).join('|');
+  document.cookie = `${SPECIALIZATIONS_COOKIE}=${encodeURIComponent(value)}; Path=/; Max-Age=31536000; SameSite=Lax`;
 }
 
 function readRequireStations(): boolean {
@@ -448,8 +457,6 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes,
   hideBopRecipeItems,
   onHideBopRecipeItems,
-  excludeSpecializations,
-  onExcludeSpecializations,
   requireCraftingStations,
   onRequireCraftingStations,
   workingOvertime,
@@ -478,8 +485,6 @@ function AdvancedSettingsControls({
   onIncludeCurrencyRecipes: (enabled: boolean) => void;
   hideBopRecipeItems: boolean;
   onHideBopRecipeItems: (enabled: boolean) => void;
-  excludeSpecializations: boolean;
-  onExcludeSpecializations: (enabled: boolean) => void;
   requireCraftingStations: boolean;
   onRequireCraftingStations: (enabled: boolean) => void;
   workingOvertime: number;
@@ -550,13 +555,6 @@ function AdvancedSettingsControls({
         accentOn={accentOn}
       />
       <SettingsToggle
-        label="Exclude Specialization Recipes"
-        hint="Skip crafts that need a profession specialization, such as Tribal Leatherworking."
-        enabled={excludeSpecializations}
-        onChange={onExcludeSpecializations}
-        accentOn={accentOn}
-      />
-      <SettingsToggle
         label="Require Placed Stations"
         hint="Skip a craft until you can place the station it needs."
         enabled={requireCraftingStations}
@@ -619,7 +617,7 @@ function AdvancedSettingsControls({
       observer.disconnect();
       window.removeEventListener('resize', measure);
     };
-  }, [accentOn, craftReagents, excludeSpecializations, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
+  }, [accentOn, craftReagents, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
 
   const sections = renderSections();
   const left = wide ? sections.slice(0, splitAfter) : sections;
@@ -831,6 +829,16 @@ function withCraftTools<T extends { id: number }>(recipes: T[]): T[] {
   return recipes.map((recipe) => {
     const tools = foreverToolBySpell[String(recipe.id)];
     return tools?.length ? { ...recipe, tools } : recipe;
+  });
+}
+
+function normalizeRecipes(raw: any[]): Recipe[] {
+  return raw.map((r) => {
+    const materials: Record<string, number> = {};
+    for (const [id, qty] of Object.entries(r.materials || {})) {
+      if (typeof qty === 'number' && qty > 0) materials[id] = qty;
+    }
+    return { ...r, quality: typeof r.quality === 'number' ? r.quality : 1, materials } as Recipe;
   });
 }
 
@@ -2142,7 +2150,11 @@ export default function ProfessionPlanner() {
   const [includeRecipeCost, setIncludeRecipeCost] = useState(true);
   const [includeCurrencyRecipes, setIncludeCurrencyRecipes] = useState(false);
   const [hideBopRecipeItems, setHideBopRecipeItems] = useState(true);
-  const [excludeSpecializations, setExcludeSpecializations] = useState(false);
+  const [specializations, setSpecializations] = useState<Record<string, number>>({});
+  const allowsRecipe = useCallback(
+    (profession: string, spellId: number) => allowsSpecializationRecipe(profession, spellId, specializations[profession] ?? 0),
+    [specializations]
+  );
   const [requireCraftingStations, setRequireCraftingStations] = useState(true);
   const [recipePreferences, setRecipePreferences] = useState<StoredRecipePreference[]>([]);
   const preferenceExpiryRef = useRef<number | null>(null);
@@ -2166,7 +2178,7 @@ export default function ProfessionPlanner() {
     setCraftReagents(readCraftReagents());
     setExtraProfessions(readExtraProfessions());
     setHideBopRecipeItems(readHideBopRecipes());
-    setExcludeSpecializations(readExcludeSpecializations());
+    setSpecializations(readSpecializations());
     setRequireCraftingStations(readRequireStations());
     setWorkingOvertime(readWorkingOvertime());
     setSuccessMarginPercent(readSuccessMarginPercent());
@@ -2202,10 +2214,11 @@ export default function ProfessionPlanner() {
     writeHideBopRecipes(hide);
   }, []);
 
-  const updateExcludeSpecializations = useCallback((exclude: boolean) => {
-    setExcludeSpecializations(exclude);
-    writeExcludeSpecializations(exclude);
-  }, []);
+  const updateSpecialization = useCallback((profession: string, specialization: number) => {
+    const next = { ...specializations, [profession]: specialization };
+    setSpecializations(next);
+    writeSpecializations(next);
+  }, [specializations]);
 
   const updateRequireStations = useCallback((required: boolean) => {
     setRequireCraftingStations(required);
@@ -2279,13 +2292,12 @@ export default function ProfessionPlanner() {
     updateExtraProfessions([]);
     setIncludeCurrencyRecipes(false);
     updateHideBopRecipes(true);
-    updateExcludeSpecializations(false);
     updateRequireStations(true);
     updateWorkingOvertime(0);
     updateMinSkillChance(DEFAULT_MIN_SKILL_CHANCE_PERCENT);
     updateSuccessMargin(0);
     updateMinSaleRate(DEFAULT_MIN_SALE_RATE_PERCENT);
-  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateExcludeSpecializations, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
+  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
   const [shouldBlur, setShouldBlur] = useState(false);
   const [isBlurComplete, setIsBlurComplete] = useState(true);
   const blurTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -2729,24 +2741,14 @@ export default function ProfessionPlanner() {
     const versionData = rawDataMap[selectedVersion];
     const raw = (versionData?.[activeProfession] || []) as any[];
 
-    const allowed = excludeSpecializations ? raw.filter((r) => !isSpecializationRecipe(activeProfession, r.id)) : raw;
+    const allowed = raw.filter((r) => allowsRecipe(activeProfession, r.id));
 
-    return allowed.map((r) => {
-      const materials: Record<string, number> = {};
-      for (const [id, qty] of Object.entries(r.materials || {})) {
-        if (typeof qty === 'number' && qty > 0) materials[id] = qty;
-      }
-      return {
-        ...r,
-        quality: typeof r.quality === 'number' ? r.quality : 1,
-        materials,
-      } as Recipe;
-    });
-  }, [selectedProfession, selectedVersion, pendingProfessionCounter, excludeSpecializations]);
+    return normalizeRecipes(allowed);
+  }, [selectedProfession, selectedVersion, pendingProfessionCounter, allowsRecipe]);
 
   // Spell ids this character can craft: the open profession, plus any others they checked.
-  const currentProfessionRecipeIds = useMemo(() => {
-    const ids = new Set(recipes.map(r => r.id));
+  const craftableIds = useCallback((ownRecipes: Recipe[]) => {
+    const ids = new Set(ownRecipes.map(r => r.id));
     if (!craftReagents) return ids;
     const versionRecipes = rawDataMap[selectedVersion] ?? {};
     for (const profession of extraProfessions) {
@@ -2760,12 +2762,13 @@ export default function ProfessionPlanner() {
       }
       for (const recipe of versionRecipes[profession] ?? []) {
         if (typeof recipe?.id !== 'number') continue;
-        if (excludeSpecializations && isSpecializationRecipe(profession, recipe.id)) continue;
+        if (!allowsRecipe(profession, recipe.id)) continue;
         ids.add(recipe.id);
       }
     }
     return ids;
-  }, [recipes, craftReagents, extraProfessions, selectedProfession, selectedVersion, materialInfo, excludeSpecializations]);
+  }, [craftReagents, extraProfessions, selectedProfession, selectedVersion, materialInfo, allowsRecipe]);
+  const currentProfessionRecipeIds = useMemo(() => craftableIds(recipes), [craftableIds, recipes]);
 
   // Helper to get the correct profession for a recipe's icon
   // Uses preserved profession if recipe is from preserved ref, otherwise uses active profession
@@ -3273,16 +3276,8 @@ const renderXTick = selected
     const rawPendingRecipes = (versionData?.[pendingProfession] || []) as any[];
     if (rawPendingRecipes.length === 0) return;
 
-    const allowedPendingRecipes = excludeSpecializations
-      ? rawPendingRecipes.filter((r) => !isSpecializationRecipe(pendingProfession, r.id))
-      : rawPendingRecipes;
-    const pendingRecipes: Recipe[] = allowedPendingRecipes.map((r) => {
-      const materials: Record<string, number> = {};
-      for (const [id, qty] of Object.entries(r.materials || {})) {
-        if (typeof qty === 'number' && qty > 0) materials[id] = qty;
-      }
-      return { ...r, quality: typeof r.quality === 'number' ? r.quality : 1, materials } as Recipe;
-    });
+    const allowedPendingRecipes = rawPendingRecipes.filter((r) => allowsRecipe(pendingProfession, r.id));
+    const pendingRecipes = normalizeRecipes(allowedPendingRecipes);
     
     // Calculate plan for pending profession BEFORE updating state
     // This ensures we have the recipe selected before the re-render
@@ -3345,7 +3340,7 @@ const renderXTick = selected
     // The plan useMemo will use preservedPlanRef.current (which we just set) when it recalculates
     pendingProfessionRef.current = null;
     setPendingProfessionCounter(0);
-  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor, excludeSpecializations]);
+  }, [isLoadingPrices, prices, committedSkill, committedTarget, selectedVersion, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, minSaleRate, minSkillUpChance, preferencesFor, allowsRecipe]);
 
   // Update preserved recipe ref when selectedRecipeId changes (for normal operation)
   useEffect(() => {
@@ -3647,13 +3642,33 @@ const renderXTick = selected
     });
   }, [plan.steps, committedSkill, recipes, prices, materialInfo, includeRecipeCost, includeCurrencyRecipes, hideBopRecipeItems, requireCraftingStations, workingOvertimeRank, selectedFaction, skipLimitedStock, blacklistedSpellIds, useMarketValue, currentProfessionRecipeIds, optimizeSubCrafting, priceSourcing, selectedProfession, regionSaleRate, minSaleRate, minSkillUpChance, successMarginPercent, preferencesFor]);
 
+  // Route total from the displayed craft counts, including recipe costs and profession ranks.
+  const routeCost = useCallback((steps: ReturnType<typeof makeSegmentedPlan>['steps'], startSkill: number, craftable: Set<number>) => {
+    let total = 0;
+    for (let i = 0; i < steps.length; i++) {
+      const s = steps[i];
+      if ('recipe' in s) {
+        const start = i === 0 ? startSkill : steps[i - 1].endSkill;
+        const crafts = expectedCraftsBetween(start, s.endSkill, s.recipe.difficulty, workingOvertimeRank, successMarginPercent);
+        const materialCost = calculateCraftCost(s.recipe, prices, materialInfo, false, false, useMarketValue, optimizeSubCrafting, craftable, priceSourcing, selectedProfession) * crafts;
+        const recipeSeenEarlier = steps.slice(0, i).some(prev => 'recipe' in prev && prev.recipe.id === s.recipe.id);
+        const recipeCost = includeRecipeCost && s.recipe.source && !recipeSeenEarlier
+          ? calculateCraftCost(s.recipe, prices, materialInfo, true, true, useMarketValue, optimizeSubCrafting, craftable, priceSourcing, selectedProfession)
+          : 0;
+        total += materialCost + recipeCost;
+      } else if ('upgradeName' in s) {
+        total += s.cost;
+      }
+    }
+    return total;
+  }, [prices, materialInfo, includeRecipeCost, useMarketValue, optimizeSubCrafting, priceSourcing, selectedProfession, workingOvertimeRank, successMarginPercent]);
+
   // Calculate materials and total cost based on displayed craft counts (using start/end ranges)
   // instead of planner's batch-based craft counts
   const { displayedMaterialTotals, displayedTotalCost } = useMemo(() => {
     const materialTotals: Record<number, number> = {};
     const materialOrder: number[] = [];
     const purchasedRecipes = new Set<number>();
-    let totalCost = 0;
     const addMaterial = (itemId: number, quantity: number) => {
       if (!Number.isFinite(itemId) || itemId <= 0 || !Number.isFinite(quantity) || quantity <= 0) return;
       if (materialTotals[itemId] == null) materialOrder.push(itemId);
@@ -3673,14 +3688,6 @@ const renderXTick = selected
           successMarginPercent,
         );
         
-        // Calculate cost for this step based on displayed crafts
-        const materialCostPerCraft = calculateCraftCost(s.recipe, prices, materialInfo, false, false, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, selectedProfession);
-        const displayedMaterialCost = materialCostPerCraft * displayedCrafts;
-        const recipeSeenEarlier = plan.steps.slice(0, i).some(prev => 'recipe' in prev && prev.recipe.id === s.recipe.id);
-        const displayedRecipeCost = includeRecipeCost && s.recipe.source && !recipeSeenEarlier ?
-          calculateCraftCost(s.recipe, prices, materialInfo, true, true, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, priceSourcing, selectedProfession) : 0;
-        totalCost += displayedMaterialCost + displayedRecipeCost;
-
         // Calculate materials needed (exclude rod products for rod recipes - made in previous step)
         for (const [itemId, quantity] of Object.entries(s.recipe.materials)) {
           const numItemId = Number(itemId);
@@ -3699,8 +3706,6 @@ const renderXTick = selected
           const purchase = recipePurchase(s.recipe);
           if (purchase) addMaterial(purchase.itemId, purchase.quantity);
         }
-      } else if ('upgradeName' in s) {
-        totalCost += s.cost;
       }
     }
     
@@ -3717,9 +3722,31 @@ const renderXTick = selected
           copper: materialUnitCost(id, prices, materialInfo, useMarketValue),
         };
       }),
-      displayedTotalCost: totalCost
+      displayedTotalCost: routeCost(plan.steps, committedSkill, currentProfessionRecipeIds)
     };
-  }, [plan.steps, committedSkill, materialInfo, prices, includeRecipeCost, useMarketValue, currentProfessionRecipeIds, optimizeSubCrafting, priceSourcing, selectedProfession, workingOvertimeRank, successMarginPercent]);
+  }, [plan.steps, committedSkill, materialInfo, prices, includeRecipeCost, useMarketValue, currentProfessionRecipeIds, optimizeSubCrafting, priceSourcing, selectedProfession, workingOvertimeRank, successMarginPercent, routeCost]);
+
+  // Total of the current route as it would be with another specialization chosen, for the picker.
+  const specializationCost = useCallback((specialization: number) => {
+    if (isLoadingPrices || Object.keys(prices).length === 0) return null;
+    const raw = (rawDataMap[selectedVersion]?.[selectedProfession] || []) as any[];
+    const options = normalizeRecipes(raw.filter((r) => allowsSpecializationRecipe(selectedProfession, r.id, specialization)));
+    const ids = craftableIds(options);
+    const planned = makeSegmentedPlan(
+      committedSkill, committedTarget, options, prices, materialInfo, selectedProfession, includeRecipeCost,
+      skipLimitedStock, useMarketValue, false, optimizeSubCrafting, ids, priceSourcing,
+      priceSourcing === 'auction-house' ? (regionSaleRate ?? undefined) : undefined,
+      includeCurrencyRecipes, selectedFaction, minSaleRate, hideBopRecipeItems, workingOvertimeRank,
+      minSkillUpChance, preferencesFor(selectedProfession), requireCraftingStations
+    );
+    const complete = !planned.steps.some((step) => 'gap' in step);
+    return (
+      <span className="flex items-center gap-1">
+        {!complete && <span className="text-amber-300" title="Part of this skill range has no route, so it is not in the total.">*</span>}
+        <CostBox copper={routeCost(planned.steps, committedSkill, ids)} trim />
+      </span>
+    );
+  }, [isLoadingPrices, prices, selectedVersion, selectedProfession, craftableIds, committedSkill, committedTarget, materialInfo, includeRecipeCost, skipLimitedStock, useMarketValue, optimizeSubCrafting, priceSourcing, regionSaleRate, includeCurrencyRecipes, selectedFaction, minSaleRate, hideBopRecipeItems, workingOvertimeRank, minSkillUpChance, preferencesFor, requireCraftingStations, routeCost]);
 
   const pricesReady = !isLoadingPrices && pricesSettled;
   const [guideSkillLimit, setGuideSkillLimit] = useState<number | null>(null);
@@ -4160,8 +4187,6 @@ const renderXTick = selected
                             onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                             hideBopRecipeItems={hideBopRecipeItems}
                             onHideBopRecipeItems={updateHideBopRecipes}
-                            excludeSpecializations={excludeSpecializations}
-                            onExcludeSpecializations={updateExcludeSpecializations}
                             requireCraftingStations={requireCraftingStations}
                             onRequireCraftingStations={updateRequireStations}
                             workingOvertime={workingOvertime}
@@ -4217,8 +4242,6 @@ const renderXTick = selected
                                   onIncludeCurrencyRecipes={setIncludeCurrencyRecipes}
                                   hideBopRecipeItems={hideBopRecipeItems}
                                   onHideBopRecipeItems={updateHideBopRecipes}
-                                  excludeSpecializations={excludeSpecializations}
-                                  onExcludeSpecializations={updateExcludeSpecializations}
                                   requireCraftingStations={requireCraftingStations}
                                   onRequireCraftingStations={updateRequireStations}
                                   workingOvertime={workingOvertime}
@@ -4360,6 +4383,9 @@ const renderXTick = selected
                 profession={selectedProfession}
                 professions={availableProfessions}
                 onProfession={handleProfessionChange}
+                specialization={specializations[selectedProfession] ?? 0}
+                onSpecialization={(id) => updateSpecialization(selectedProfession, id)}
+                specializationCost={specializationCost}
                 chartOpen={costChartOpen}
                 onToggleChart={() => setCostChartOpen((open) => !open)}
                 skill={skill}
@@ -4533,6 +4559,13 @@ const renderXTick = selected
                   )}
                 </Listbox>
               </div>
+              <SpecializationSelect
+                profession={selectedProfession}
+                value={specializations[selectedProfession] ?? 0}
+                onChange={(id) => updateSpecialization(selectedProfession, id)}
+                getCost={specializationCost}
+                className={compactHeader ? 'size-9' : 'size-[46px] desktop-layout:size-[54px]'}
+              />
               <button
                 type="button"
                 onClick={() => setCostChartOpen((open) => !open)}
