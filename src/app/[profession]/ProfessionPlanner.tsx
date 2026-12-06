@@ -34,8 +34,10 @@ import type { Recipe, MaterialInfo, MaterialTreeNode, PriceMap } from '@/lib/typ
 import { craftToolSkill, craftToolTone } from '@/lib/craftTools';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer, ReferenceArea, ReferenceLine, Customized  } from "recharts";
 import { allowsSpecializationRecipe } from '@/lib/specializations';
+import { TrainerGuide } from '@/components/TrainerGuide';
+import type { TrainerRank } from '@/lib/trainers';
 import { SpecializationSelect } from '@/components/SpecializationSelect';
-import { makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
+import { cookingRankItems, makeDynamicPlan, makeSegmentedPlan, blacklistedSpellIds, isSkillCooldownRecipe, isTransmuteRecipe, isSeasonalRecipe, MaterialRequirement, isBelowMinSaleRate, skillUpChanceFloor, stationNotYetPlaceable, type SkillGapReason, type RecipePreference } from '@/lib/planner';
 import { auctionatorListName, auctionatorShoppingList, copyText, tsmGroupImport, tsmShoppingList, type GuideStep, type ShoppingListItem } from '@/lib/shoppingList';
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
 import { getRegionIdForRealm, buildRegionSaleRateMap } from '@/lib/regionDataLoader';
@@ -2107,6 +2109,8 @@ export default function ProfessionPlanner() {
   const [isAdvancedSettingsOpen, setIsAdvancedSettingsOpen] = useState(false);
   const [costChartOpen, setCostChartOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(true);
+  // Rank whose trainers replace the recipe details, opened from a training card in the guide.
+  const [trainerView, setTrainerView] = useState<{ rank: TrainerRank; skill: number } | null>(null);
   const [drawerDragX, setDrawerDragX] = useState<number | null>(null);
   const drawerDragStartRef = useRef<{ x: number; startOpen: boolean } | null>(null);
   const drawerDragXRef = useRef<number>(0);
@@ -2142,6 +2146,10 @@ export default function ProfessionPlanner() {
     recentUserChangeTimestampRef.current = Date.now();
     setPriceSourcing('auction-house');
   }, []);
+
+  useEffect(() => {
+    setTrainerView(null);
+  }, [selectedProfession, selectedVersion]);
 
   // Add isSliding state to track active slider interaction
   const [isSliding, setIsSliding] = useState(false);
@@ -3048,6 +3056,7 @@ export default function ProfessionPlanner() {
     
     // Update the selected recipe in the main window
     setSelectedRecipeId(recipeId);
+    setTrainerView(null);
     
     // Update skill range
     setRngLow(start);
@@ -3669,6 +3678,7 @@ const renderXTick = selected
     const materialTotals: Record<number, number> = {};
     const materialOrder: number[] = [];
     const purchasedRecipes = new Set<number>();
+    const boughtNames: Record<number, string> = {};
     const addMaterial = (itemId: number, quantity: number) => {
       if (!Number.isFinite(itemId) || itemId <= 0 || !Number.isFinite(quantity) || quantity <= 0) return;
       if (materialTotals[itemId] == null) materialOrder.push(itemId);
@@ -3706,16 +3716,22 @@ const renderXTick = selected
           const purchase = recipePurchase(s.recipe);
           if (purchase) addMaterial(purchase.itemId, purchase.quantity);
         }
+      } else if ('upgradeName' in s && s.buys) {
+        // Ranks with no trainer are bought from the auction house: the Expert Cookbook, or the Clamlette Surprise items.
+        for (const item of s.buys) {
+          addMaterial(item.itemId, item.quantity);
+          boughtNames[item.itemId] = item.name;
+        }
       }
     }
-    
+
     return {
       displayedMaterialTotals: materialOrder.map((id) => {
         const source = materialBuySource(id, prices, materialInfo, useMarketValue);
         return {
           itemId: id,
           quantity: materialTotals[id],
-          name: materialInfo[id]?.name || `Item ${id}`,
+          name: materialInfo[id]?.name || boughtNames[id] || `Item ${id}`,
           icon: materialInfo[id]?.icon,
           quality: materialInfo[id]?.quality ?? 1,
           source: source ?? undefined,
@@ -5118,10 +5134,26 @@ const renderXTick = selected
                             );
                           }
                           if ('upgradeName' in s) {
+                            const rank = s.upgradeName.split(' ')[0] as TrainerRank;
+                            const showing = trainerView?.rank === rank;
+                            const openTrainers = () => {
+                              setTrainerView({ rank, skill: s.skill });
+                              setSidebarOpen(false);
+                            };
                             return (
                               <div
                                 key={`upgrade-${s.upgradeName}-${s.skill}-${committedSkill}`}
-                                className="relative flex items-center gap-1 border-b border-white/[0.04] bg-[#e3b056]/10 px-2 py-2 w-full min-h-[43px] desktop-layout:min-h-[60px]"
+                                role="button"
+                                tabIndex={0}
+                                aria-pressed={showing}
+                                title={`Show ${s.upgradeName} trainers`}
+                                onClick={openTrainers}
+                                onKeyDown={(event) => {
+                                  if (event.key !== 'Enter' && event.key !== ' ') return;
+                                  event.preventDefault();
+                                  openTrainers();
+                                }}
+                                className={`relative flex cursor-pointer items-center gap-1 border-b border-white/[0.04] px-2 py-2 w-full min-h-[43px] desktop-layout:min-h-[60px] transition-colors hover:bg-[#e3b056]/20 ${showing ? 'bg-[#e3b056]/25' : 'bg-[#e3b056]/10'}`}
                               >
                                 <span className="absolute left-0 top-0 bottom-0 w-1 bg-[#e3b056]" />
                                 <span aria-hidden="true" className="flex w-6 shrink-0 items-center justify-center text-[18px] leading-none text-[#e3b056] desktop-layout:w-8 desktop-layout:text-[22px]">★</span>
@@ -5348,6 +5380,7 @@ const renderXTick = selected
                             onClick={() => {
                               const step = firstRecipeStep(r);
                               setSelectedRecipeId(r.id);
+                              setTrainerView(null);
                               setRngLow(step.low);
                               setRngHigh(step.high);
                               setSidebarOpen(false);
@@ -5534,7 +5567,21 @@ const renderXTick = selected
         {/* Main panel - z-0 so left-edge drag zone (z-45) stays interactable; sliders use z-20 within their containers */}
         <main className="relative z-0 flex flex-col flex-1 h-full overflow-y-auto focus:outline-none desktop-layout:order-last bg-transparent [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-neutral-600/40 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:transition-colors [&::-webkit-scrollbar-thumb]:duration-300 hover:[&::-webkit-scrollbar-thumb]:bg-neutral-600/60 motion-safe:transition-[scrollbar-color] motion-safe:duration-300 scrollbar-thin scrollbar-thumb-neutral-600/40 hover:scrollbar-thumb-neutral-600/60">
         <PriceAgeNotice realm={selectedRealm} faction={selectedFaction} variant="banner" />
-        {!selected ? (
+        {trainerView ? (
+          <TrainerGuide
+            key={`${selectedProfession}-${trainerView.rank}-${selectedFaction}`}
+            needs={cookingRankItems(selectedProfession, trainerView.rank).map((item) => ({
+              ...item,
+              unit: materialUnitCost(item.itemId, prices, materialInfo, useMarketValue),
+            }))}
+            profession={selectedProfession}
+            rank={trainerView.rank}
+            skill={trainerView.skill}
+            faction={selectedFaction}
+            game={selectedVersion === 'Forever' ? 'forever' : 'tbc'}
+            onClose={() => setTrainerView(null)}
+          />
+        ) : !selected ? (
           <div className="flex flex-1 flex-col items-center justify-center px-6 py-16 text-center">
             <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e3b056]">Recipe details</p>
             <p className="mt-3 text-xl font-semibold tracking-tight text-white">Choose a craft from the guide</p>

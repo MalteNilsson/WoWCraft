@@ -187,6 +187,8 @@ export type PlanStep =
         skill: number;
         /** Trainer cost in copper. */
         cost: number;
+        /** Items bought from the auction house to learn the rank, when it has no trainer. */
+        buys?: { itemId: number; name: string; quantity: number }[];
         note?:      string;
     }
     | {
@@ -1417,7 +1419,7 @@ export function makeSegmentedPlan(
         }
     }
 
-    return { steps: withProfessionRanks(steps, skill, profession), totalCost, finalSkill: target };
+    return { steps: withProfessionRanks(steps, skill, profession, (rank) => cookingRankPurchase(profession, rank, prices, useMarketValue)), totalCost, finalSkill: target };
 }
 
 const PROFESSION_RANKS = [
@@ -1426,8 +1428,42 @@ const PROFESSION_RANKS = [
     { skill: 225, name: 'Artisan', cost: 50000 },
 ] as const;
 
+/**
+ * Cooking has no trainers past Journeyman. Expert comes from the Expert Cookbook and Artisan from the
+ * Clamlette Surprise quest, so both are priced at what those items cost on the auction house.
+ */
+const COOKING_RANK_ITEMS: Record<string, { itemId: number; name: string; quantity: number }[]> = {
+    Expert: [{ itemId: 16072, name: 'Expert Cookbook', quantity: 1 }],
+    Artisan: [
+        { itemId: 12207, name: 'Giant Egg', quantity: 12 },
+        { itemId: 7974, name: 'Zesty Clam Meat', quantity: 10 },
+        { itemId: 8932, name: 'Alterac Swiss', quantity: 20 },
+    ],
+};
+
+/** Items bought from the auction house to learn a Cooking rank, or none for other ranks and professions. */
+export function cookingRankItems(profession: string, rank: string): { itemId: number; name: string; quantity: number }[] {
+    return profession === 'Cooking' ? COOKING_RANK_ITEMS[rank] ?? [] : [];
+}
+
+function cookingRankPurchase(profession: string, rank: string, prices: PriceMap, useMarketValue: boolean) {
+    const buys = profession === 'Cooking' ? COOKING_RANK_ITEMS[rank] : undefined;
+    if (!buys) return null;
+    const unit = (itemId: number) => {
+        const entry = prices[itemId];
+        const price = useMarketValue ? (entry?.marketValue ?? entry?.minBuyout) : (entry?.minBuyout ?? entry?.marketValue);
+        return price && price > 0 ? price : 0;
+    };
+    return { buys, cost: buys.reduce((sum, item) => sum + unit(item.itemId) * item.quantity, 0) };
+}
+
 /** Puts each trainer rank at its skill, splitting a craft or gap that runs through it. */
-function withProfessionRanks(steps: PlanStep[], startSkill: number, profession: string): PlanStep[] {
+function withProfessionRanks(
+    steps: PlanStep[],
+    startSkill: number,
+    profession: string,
+    purchase: (rank: string) => { buys: { itemId: number; name: string; quantity: number }[]; cost: number } | null = () => null
+): PlanStep[] {
     const result: PlanStep[] = [];
     let cursor = startSkill;
     for (const step of steps) {
@@ -1445,11 +1481,13 @@ function withProfessionRanks(steps: PlanStep[], startSkill: number, profession: 
                 result.push(piece);
                 keptRecipeCost = false;
             }
+            const bought = purchase(rank.name);
             result.push({
                 upgradeName: `${rank.name} ${profession}`,
                 endSkill: rank.skill,
                 skill: rank.skill,
-                cost: rank.cost,
+                cost: bought ? bought.cost : rank.cost,
+                ...(bought && { buys: bought.buys }),
             });
             pieceStart = rank.skill;
         }
