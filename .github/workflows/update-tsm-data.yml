@@ -34,7 +34,7 @@ jobs:
             -H "Authorization: Bearer $GH_TOKEN" \
             -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/update-tsm-data.yml/runs?per_page=20" \
-            | jq --argjson id "${{ github.run_id }}" '[.workflow_runs[] | select(.id != $id) | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "pending")] | length')
+            | jq --argjson id "${{ github.run_id }}" '[.workflow_runs[] | select(.id != $id) | select((.created_at | fromdateiso8601) > (now - 10800)) | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "pending")] | length')
           if [ "$count" != "0" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Another price update is already queued or running."
@@ -117,7 +117,7 @@ jobs:
             -H "Authorization: Bearer $GH_TOKEN" \
             -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/update-tsm-data.yml/runs?per_page=20" \
-            | jq --argjson id "${{ github.run_id }}" '[.workflow_runs[] | select(.id != $id) | select(.status == "queued" or .status == "waiting" or .status == "pending" or .status == "in_progress")] | length')
+            | jq --argjson id "${{ github.run_id }}" '[.workflow_runs[] | select(.id != $id) | select((.created_at | fromdateiso8601) > (now - 10800)) | select(.status == "queued" or .status == "waiting" or .status == "pending" or .status == "in_progress")] | length')
           if [ "$queued" != "0" ]; then
             echo "A fetch is already queued, so this run will not start another."
             exit 0
