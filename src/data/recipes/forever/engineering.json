@@ -55,7 +55,7 @@
     "name": "Crafted Light Shot",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
+      "orange": 1,
       "yellow": 30,
       "green": 45,
       "gray": 60
@@ -64,7 +64,7 @@
       "2840": 1,
       "4357": 1
     },
-    "minSkill": 0,
+    "minSkill": 1,
     "icon": "inv_ammo_bullet_02",
     "url": "https://www.wowhead.com/forever/spell=3920",
     "produces": {
@@ -4097,7 +4097,7 @@
     "name": "Dimensional Ripper - Everlook",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
+      "orange": 260,
       "yellow": 285,
       "green": 295,
       "gray": 305
@@ -4109,7 +4109,7 @@
       "10586": 1,
       "18631": 1
     },
-    "minSkill": 0,
+    "minSkill": 260,
     "icon": "inv_misc_enggizmos_07",
     "url": "https://www.wowhead.com/forever/spell=23486",
     "produces": {
@@ -4126,7 +4126,7 @@
     "name": "Ultrasafe Transporter - Gadgetzan",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
+      "orange": 260,
       "yellow": 285,
       "green": 295,
       "gray": 305
@@ -4139,7 +4139,7 @@
       "9060": 1,
       "18631": 2
     },
-    "minSkill": 0,
+    "minSkill": 260,
     "icon": "inv_misc_enggizmos_12",
     "url": "https://www.wowhead.com/forever/spell=23489",
     "produces": {
@@ -5295,7 +5295,7 @@
       "gray": 30
     },
     "materials": {
-      "2570": 1,
+      "2589": 1,
       "249409": 1
     },
     "minSkill": 25,
@@ -5351,7 +5351,7 @@
       "gray": 65
     },
     "materials": {
-      "2570": 1,
+      "2589": 1,
       "2840": 1,
       "4357": 2,
       "4359": 1,
@@ -6198,7 +6198,7 @@
     },
     "materials": {
       "3860": 1,
-      "12359": 3,
+      "12359": 2,
       "248822": 1,
       "249410": 2,
       "249426": 1,
@@ -6290,7 +6290,7 @@
       "gray": 340
     },
     "materials": {
-      "12359": 8,
+      "12359": 6,
       "249429": 8,
       "249431": 2,
       "249726": 2
@@ -6351,11 +6351,9 @@
       "gray": 340
     },
     "materials": {
-      "7082": 6,
-      "16204": 6,
-      "248820": 2,
-      "248823": 4,
-      "251290": 2
+      "15992": 2,
+      "15994": 2,
+      "16204": 2
     },
     "minSkill": 300,
     "icon": "inv_misc_enggizmos_04",
@@ -6813,7 +6811,7 @@
       "gray": 210
     },
     "materials": {
-      "4339": 4,
+      "4339": 2,
       "4389": 1,
       "5507": 1
     },
@@ -6929,7 +6927,7 @@
       "gray": 300
     },
     "materials": {
-      "12655": 2,
+      "12359": 1,
       "14047": 2,
       "15992": 3,
       "18631": 1

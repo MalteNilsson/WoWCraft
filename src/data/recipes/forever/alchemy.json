@@ -2576,7 +2576,7 @@
     "name": "Alchemist's Stone",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 275,
       "yellow": 315,
       "green": 322,
       "gray": 330
@@ -2590,7 +2590,7 @@
       "12803": 8,
       "13468": 4
     },
-    "minSkill": 300,
+    "minSkill": 275,
     "icon": "inv_misc_orb_02",
     "url": "https://www.wowhead.com/forever/spell=17632",
     "produces": {
@@ -3193,7 +3193,7 @@
     "name": "Major Discolored Healing Potion",
     "quality": 1,
     "difficulty": {
-      "orange": 250,
+      "orange": 270,
       "yellow": 290,
       "green": 310,
       "gray": 330
@@ -3203,7 +3203,7 @@
       "8925": 1,
       "13466": 1
     },
-    "minSkill": 250,
+    "minSkill": 270,
     "icon": "inv_potion_40",
     "url": "https://www.wowhead.com/forever/spell=1231583",
     "produces": {
@@ -3251,7 +3251,7 @@
     "name": "Lesser Discolored Healing Potion",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
+      "orange": 55,
       "yellow": 85,
       "green": 105,
       "gray": 125
@@ -3261,7 +3261,7 @@
       "2450": 1,
       "3371": 1
     },
-    "minSkill": 0,
+    "minSkill": 55,
     "icon": "inv_potion_36",
     "url": "https://www.wowhead.com/forever/spell=1244645",
     "produces": {
@@ -3279,7 +3279,7 @@
     "name": "Discolored Healing Potion",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
+      "orange": 110,
       "yellow": 135,
       "green": 155,
       "gray": 175
@@ -3289,7 +3289,7 @@
       "2453": 1,
       "3372": 1
     },
-    "minSkill": 0,
+    "minSkill": 110,
     "icon": "inv_potion_37",
     "url": "https://www.wowhead.com/forever/spell=1244646",
     "produces": {
@@ -3307,7 +3307,7 @@
     "name": "Greater Discolored Healing Potion",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
+      "orange": 155,
       "yellow": 175,
       "green": 195,
       "gray": 215
@@ -3317,7 +3317,7 @@
       "3356": 1,
       "3372": 1
     },
-    "minSkill": 0,
+    "minSkill": 155,
     "icon": "inv_potion_38",
     "url": "https://www.wowhead.com/forever/spell=1244647",
     "produces": {
@@ -3335,7 +3335,7 @@
     "name": "Superior Discolored Healing Potion",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
+      "orange": 215,
       "yellow": 230,
       "green": 250,
       "gray": 270
@@ -3345,7 +3345,7 @@
       "8838": 1,
       "8925": 1
     },
-    "minSkill": 0,
+    "minSkill": 215,
     "icon": "inv_potion_39",
     "url": "https://www.wowhead.com/forever/spell=1244648",
     "produces": {

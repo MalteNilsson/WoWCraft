@@ -2415,15 +2415,15 @@
     "name": "Basic Campfire",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
-      "yellow": 0,
-      "green": 0,
-      "gray": 20
+      "orange": 1,
+      "yellow": 1,
+      "green": 3,
+      "gray": 5
     },
     "materials": {
       "4470": 1
     },
-    "minSkill": 0,
+    "minSkill": 1,
     "icon": "inv_camelot_camping_welcomingcampfire",
     "url": "https://www.wowhead.com/forever/spell=1229737",
     "produces": {
@@ -3397,8 +3397,8 @@
       "gray": 45
     },
     "materials": {
-      "6889": 2,
-      "10284": 1
+      "2678": 1,
+      "6889": 1
     },
     "minSkill": 25,
     "icon": "inv_misc_food_cooked_fishcake",
@@ -3426,7 +3426,7 @@
     },
     "materials": {
       "2675": 1,
-      "10284": 1
+      "2678": 1
     },
     "minSkill": 35,
     "icon": "inv_misc_claw_deepcrab_purple",

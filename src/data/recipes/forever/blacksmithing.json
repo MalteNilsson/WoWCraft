@@ -185,7 +185,7 @@
     "name": "Runed Copper Breastplate",
     "quality": 2,
     "difficulty": {
-      "orange": 80,
+      "orange": 55,
       "yellow": 95,
       "green": 115,
       "gray": 135
@@ -195,7 +195,7 @@
       "2840": 12,
       "3470": 2
     },
-    "minSkill": 80,
+    "minSkill": 55,
     "icon": "inv_chest_plate03",
     "url": "https://www.wowhead.com/forever/spell=2667",
     "produces": {
@@ -293,7 +293,7 @@
     "name": "Silvered Bronze Breastplate",
     "quality": 2,
     "difficulty": {
-      "orange": 130,
+      "orange": 105,
       "yellow": 135,
       "green": 150,
       "gray": 165
@@ -304,7 +304,7 @@
       "2842": 2,
       "3478": 2
     },
-    "minSkill": 130,
+    "minSkill": 105,
     "icon": "inv_chest_chain_09",
     "url": "https://www.wowhead.com/forever/spell=2673",
     "produces": {
@@ -713,7 +713,7 @@
     "name": "Deadly Bronze Poniard",
     "quality": 2,
     "difficulty": {
-      "orange": 125,
+      "orange": 100,
       "yellow": 130,
       "green": 145,
       "gray": 160
@@ -726,7 +726,7 @@
       "3466": 1,
       "3478": 2
     },
-    "minSkill": 125,
+    "minSkill": 100,
     "icon": "inv_weapon_shortblade_05",
     "url": "https://www.wowhead.com/forever/spell=3295",
     "produces": {
@@ -776,7 +776,7 @@
     "name": "Mighty Iron Hammer",
     "quality": 2,
     "difficulty": {
-      "orange": 145,
+      "orange": 120,
       "yellow": 150,
       "green": 165,
       "gray": 180
@@ -789,7 +789,7 @@
       "3478": 2,
       "3575": 6
     },
-    "minSkill": 145,
+    "minSkill": 120,
     "icon": "inv_hammer_04",
     "url": "https://www.wowhead.com/forever/spell=3297",
     "produces": {
@@ -975,8 +975,8 @@
     "difficulty": {
       "orange": 50,
       "yellow": 50,
-      "green": 62,
-      "gray": 75
+      "green": 70,
+      "gray": 90
     },
     "materials": {
       "2836": 2
@@ -1027,7 +1027,7 @@
     "name": "Silvered Bronze Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 125,
+      "orange": 100,
       "yellow": 130,
       "green": 145,
       "gray": 160
@@ -1037,7 +1037,7 @@
       "2842": 2,
       "3478": 2
     },
-    "minSkill": 125,
+    "minSkill": 100,
     "icon": "inv_shoulder_09",
     "url": "https://www.wowhead.com/forever/spell=3330",
     "produces": {
@@ -1112,7 +1112,7 @@
     "name": "Green Iron Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 145,
+      "orange": 120,
       "yellow": 150,
       "green": 165,
       "gray": 180
@@ -1123,7 +1123,7 @@
       "3478": 2,
       "3575": 4
     },
-    "minSkill": 145,
+    "minSkill": 120,
     "icon": "inv_boots_01",
     "url": "https://www.wowhead.com/forever/spell=3334",
     "produces": {
@@ -1142,7 +1142,7 @@
     "name": "Green Iron Gauntlets",
     "quality": 2,
     "difficulty": {
-      "orange": 150,
+      "orange": 125,
       "yellow": 155,
       "green": 170,
       "gray": 185
@@ -1153,7 +1153,7 @@
       "3575": 4,
       "5498": 2
     },
-    "minSkill": 150,
+    "minSkill": 125,
     "icon": "inv_gauntlets_05",
     "url": "https://www.wowhead.com/forever/spell=3336",
     "produces": {
@@ -1228,7 +1228,7 @@
     "name": "Hardened Iron Shortsword",
     "quality": 2,
     "difficulty": {
-      "orange": 160,
+      "orange": 135,
       "yellow": 160,
       "green": 172,
       "gray": 185
@@ -1240,7 +1240,7 @@
       "3575": 6,
       "4234": 3
     },
-    "minSkill": 160,
+    "minSkill": 135,
     "icon": "inv_sword_20",
     "url": "https://www.wowhead.com/forever/spell=3492",
     "produces": {
@@ -1259,7 +1259,7 @@
     "name": "Jade Serpentblade",
     "quality": 2,
     "difficulty": {
-      "orange": 175,
+      "orange": 150,
       "yellow": 175,
       "green": 187,
       "gray": 200
@@ -1271,7 +1271,7 @@
       "3575": 8,
       "4234": 3
     },
-    "minSkill": 175,
+    "minSkill": 150,
     "icon": "inv_sword_36",
     "url": "https://www.wowhead.com/forever/spell=3493",
     "produces": {
@@ -1290,7 +1290,7 @@
     "name": "Solid Iron Maul",
     "quality": 2,
     "difficulty": {
-      "orange": 155,
+      "orange": 130,
       "yellow": 155,
       "green": 167,
       "gray": 180
@@ -1302,7 +1302,7 @@
       "3575": 8,
       "4234": 2
     },
-    "minSkill": 155,
+    "minSkill": 130,
     "icon": "inv_hammer_07",
     "url": "https://www.wowhead.com/forever/spell=3494",
     "produces": {
@@ -1321,7 +1321,7 @@
     "name": "Golden Iron Destroyer",
     "quality": 2,
     "difficulty": {
-      "orange": 170,
+      "orange": 145,
       "yellow": 170,
       "green": 182,
       "gray": 195
@@ -1334,7 +1334,7 @@
       "3577": 4,
       "4234": 2
     },
-    "minSkill": 170,
+    "minSkill": 145,
     "icon": "inv_hammer_04",
     "url": "https://www.wowhead.com/forever/spell=3495",
     "produces": {
@@ -1353,7 +1353,7 @@
     "name": "Moonsteel Broadsword",
     "quality": 2,
     "difficulty": {
-      "orange": 180,
+      "orange": 155,
       "yellow": 180,
       "green": 192,
       "gray": 205
@@ -1365,7 +1365,7 @@
       "3859": 8,
       "4234": 3
     },
-    "minSkill": 180,
+    "minSkill": 155,
     "icon": "inv_sword_25",
     "url": "https://www.wowhead.com/forever/spell=3496",
     "produces": {
@@ -1384,7 +1384,7 @@
     "name": "Frost Tiger Blade",
     "quality": 2,
     "difficulty": {
-      "orange": 200,
+      "orange": 175,
       "yellow": 200,
       "green": 212,
       "gray": 225
@@ -1397,7 +1397,7 @@
       "3859": 8,
       "4234": 4
     },
-    "minSkill": 200,
+    "minSkill": 175,
     "icon": "inv_sword_05",
     "url": "https://www.wowhead.com/forever/spell=3497",
     "produces": {
@@ -1416,7 +1416,7 @@
     "name": "Massive Iron Axe",
     "quality": 2,
     "difficulty": {
-      "orange": 185,
+      "orange": 160,
       "yellow": 185,
       "green": 197,
       "gray": 210
@@ -1428,7 +1428,7 @@
       "3577": 4,
       "4234": 2
     },
-    "minSkill": 185,
+    "minSkill": 160,
     "icon": "inv_throwingaxe_05",
     "url": "https://www.wowhead.com/forever/spell=3498",
     "produces": {
@@ -1447,7 +1447,7 @@
     "name": "Shadow Crescent Axe",
     "quality": 2,
     "difficulty": {
-      "orange": 200,
+      "orange": 175,
       "yellow": 200,
       "green": 212,
       "gray": 225
@@ -1460,7 +1460,7 @@
       "3864": 2,
       "4234": 3
     },
-    "minSkill": 200,
+    "minSkill": 175,
     "icon": "inv_axe_17",
     "url": "https://www.wowhead.com/forever/spell=3500",
     "produces": {
@@ -1534,7 +1534,7 @@
     "name": "Golden Scale Coif",
     "quality": 2,
     "difficulty": {
-      "orange": 190,
+      "orange": 165,
       "yellow": 190,
       "green": 202,
       "gray": 215
@@ -1544,7 +1544,7 @@
       "3577": 2,
       "3859": 8
     },
-    "minSkill": 190,
+    "minSkill": 165,
     "icon": "inv_helmet_36",
     "url": "https://www.wowhead.com/forever/spell=3503",
     "produces": {
@@ -1563,7 +1563,7 @@
     "name": "Green Iron Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 160,
+      "orange": 135,
       "yellow": 160,
       "green": 172,
       "gray": 185
@@ -1573,7 +1573,7 @@
       "3486": 1,
       "3575": 7
     },
-    "minSkill": 160,
+    "minSkill": 135,
     "icon": "inv_shoulder_09",
     "url": "https://www.wowhead.com/forever/spell=3504",
     "produces": {
@@ -1592,7 +1592,7 @@
     "name": "Golden Scale Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 175,
+      "orange": 150,
       "yellow": 175,
       "green": 187,
       "gray": 200
@@ -1602,7 +1602,7 @@
       "3577": 2,
       "3859": 6
     },
-    "minSkill": 175,
+    "minSkill": 150,
     "icon": "inv_shoulder_09",
     "url": "https://www.wowhead.com/forever/spell=3505",
     "produces": {
@@ -1649,7 +1649,7 @@
     "name": "Golden Scale Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 170,
+      "orange": 145,
       "yellow": 170,
       "green": 182,
       "gray": 195
@@ -1659,7 +1659,7 @@
       "3575": 10,
       "3577": 2
     },
-    "minSkill": 170,
+    "minSkill": 145,
     "icon": "inv_pants_04",
     "url": "https://www.wowhead.com/forever/spell=3507",
     "produces": {
@@ -1708,7 +1708,7 @@
     "name": "Golden Scale Cuirass",
     "quality": 2,
     "difficulty": {
-      "orange": 195,
+      "orange": 170,
       "yellow": 195,
       "green": 207,
       "gray": 220
@@ -1719,7 +1719,7 @@
       "3577": 2,
       "3859": 12
     },
-    "minSkill": 195,
+    "minSkill": 170,
     "icon": "inv_chest_chain_06",
     "url": "https://www.wowhead.com/forever/spell=3511",
     "produces": {
@@ -1738,7 +1738,7 @@
     "name": "Polished Steel Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 185,
+      "orange": 160,
       "yellow": 185,
       "green": 197,
       "gray": 210
@@ -1749,7 +1749,7 @@
       "3859": 8,
       "3864": 1
     },
-    "minSkill": 185,
+    "minSkill": 160,
     "icon": "inv_boots_01",
     "url": "https://www.wowhead.com/forever/spell=3513",
     "produces": {
@@ -1768,7 +1768,7 @@
     "name": "Golden Scale Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 200,
+      "orange": 175,
       "yellow": 200,
       "green": 212,
       "gray": 225
@@ -1779,7 +1779,7 @@
       "3859": 10,
       "3864": 1
     },
-    "minSkill": 200,
+    "minSkill": 175,
     "icon": "inv_boots_01",
     "url": "https://www.wowhead.com/forever/spell=3515",
     "produces": {
@@ -1827,7 +1827,7 @@
     "name": "Iridescent Hammer",
     "quality": 2,
     "difficulty": {
-      "orange": 140,
+      "orange": 115,
       "yellow": 145,
       "green": 160,
       "gray": 175
@@ -1839,7 +1839,7 @@
       "3478": 2,
       "5500": 1
     },
-    "minSkill": 140,
+    "minSkill": 115,
     "icon": "inv_hammer_05",
     "url": "https://www.wowhead.com/forever/spell=6518",
     "produces": {
@@ -1858,7 +1858,7 @@
     "name": "Iron Shield Spike",
     "quality": 1,
     "difficulty": {
-      "orange": 150,
+      "orange": 125,
       "yellow": 155,
       "green": 170,
       "gray": 185
@@ -1867,7 +1867,7 @@
       "3478": 4,
       "3575": 6
     },
-    "minSkill": 150,
+    "minSkill": 125,
     "icon": "inv_misc_armorkit_01",
     "url": "https://www.wowhead.com/forever/spell=7221",
     "produces": {
@@ -1886,7 +1886,7 @@
     "name": "Iron Counterweight",
     "quality": 1,
     "difficulty": {
-      "orange": 165,
+      "orange": 140,
       "yellow": 165,
       "green": 177,
       "gray": 190
@@ -1896,7 +1896,7 @@
       "3478": 2,
       "3575": 4
     },
-    "minSkill": 165,
+    "minSkill": 140,
     "icon": "inv_misc_orb_01",
     "url": "https://www.wowhead.com/forever/spell=7222",
     "produces": {
@@ -1942,7 +1942,7 @@
     "name": "Steel Weapon Chain",
     "quality": 1,
     "difficulty": {
-      "orange": 190,
+      "orange": 165,
       "yellow": 190,
       "green": 202,
       "gray": 215
@@ -1952,7 +1952,7 @@
       "3859": 8,
       "4234": 4
     },
-    "minSkill": 190,
+    "minSkill": 165,
     "icon": "spell_frost_chainsofice",
     "url": "https://www.wowhead.com/forever/spell=7224",
     "produces": {
@@ -2137,7 +2137,7 @@
     "name": "Barbaric Iron Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 160,
+      "orange": 135,
       "yellow": 160,
       "green": 172,
       "gray": 185
@@ -2148,7 +2148,7 @@
       "3575": 8,
       "5635": 4
     },
-    "minSkill": 160,
+    "minSkill": 135,
     "icon": "inv_shoulder_23",
     "url": "https://www.wowhead.com/forever/spell=9811",
     "produces": {
@@ -2167,7 +2167,7 @@
     "name": "Barbaric Iron Breastplate",
     "quality": 2,
     "difficulty": {
-      "orange": 160,
+      "orange": 135,
       "yellow": 160,
       "green": 172,
       "gray": 185
@@ -2176,7 +2176,7 @@
       "3486": 4,
       "3575": 20
     },
-    "minSkill": 160,
+    "minSkill": 135,
     "icon": "inv_chest_chain_14",
     "url": "https://www.wowhead.com/forever/spell=9813",
     "produces": {
@@ -2195,7 +2195,7 @@
     "name": "Barbaric Iron Helm",
     "quality": 2,
     "difficulty": {
-      "orange": 175,
+      "orange": 150,
       "yellow": 175,
       "green": 187,
       "gray": 200
@@ -2205,7 +2205,7 @@
       "5635": 2,
       "5637": 2
     },
-    "minSkill": 175,
+    "minSkill": 150,
     "icon": "inv_helmet_25",
     "url": "https://www.wowhead.com/forever/spell=9814",
     "produces": {
@@ -2224,7 +2224,7 @@
     "name": "Barbaric Iron Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 180,
+      "orange": 155,
       "yellow": 180,
       "green": 192,
       "gray": 205
@@ -2235,7 +2235,7 @@
       "3575": 12,
       "5637": 4
     },
-    "minSkill": 180,
+    "minSkill": 155,
     "icon": "inv_boots_plate_01",
     "url": "https://www.wowhead.com/forever/spell=9818",
     "produces": {
@@ -2254,7 +2254,7 @@
     "name": "Barbaric Iron Gloves",
     "quality": 2,
     "difficulty": {
-      "orange": 185,
+      "orange": 160,
       "yellow": 185,
       "green": 197,
       "gray": 210
@@ -2264,7 +2264,7 @@
       "3575": 14,
       "5637": 2
     },
-    "minSkill": 185,
+    "minSkill": 160,
     "icon": "inv_gauntlets_31",
     "url": "https://www.wowhead.com/forever/spell=9820",
     "produces": {
@@ -2468,8 +2468,8 @@
     "name": "Heavy Mithril Pants",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 210,
+      "orange": 185,
+      "yellow": 205,
       "green": 215,
       "gray": 225
     },
@@ -2477,7 +2477,7 @@
       "1705": 2,
       "3860": 10
     },
-    "minSkill": 0,
+    "minSkill": 185,
     "icon": "inv_pants_03",
     "url": "https://www.wowhead.com/forever/spell=9933",
     "produces": {
@@ -2523,8 +2523,8 @@
     "name": "Mithril Plate Bracers",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 215,
+      "orange": 190,
+      "yellow": 210,
       "green": 220,
       "gray": 230
     },
@@ -2532,7 +2532,7 @@
       "3860": 8,
       "3864": 2
     },
-    "minSkill": 0,
+    "minSkill": 190,
     "icon": "inv_bracer_07",
     "url": "https://www.wowhead.com/forever/spell=9937",
     "produces": {
@@ -2610,8 +2610,8 @@
     "name": "Ornate Mithril Gloves",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 220,
+      "orange": 195,
+      "yellow": 215,
       "green": 225,
       "gray": 235
     },
@@ -2621,7 +2621,7 @@
       "6037": 1,
       "7966": 1
     },
-    "minSkill": 0,
+    "minSkill": 195,
     "icon": "inv_gauntlets_31",
     "url": "https://www.wowhead.com/forever/spell=9950",
     "produces": {
@@ -2640,8 +2640,8 @@
     "name": "Ornate Mithril Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 225,
+      "orange": 200,
+      "yellow": 220,
       "green": 230,
       "gray": 240
     },
@@ -2650,7 +2650,7 @@
       "4304": 6,
       "6037": 1
     },
-    "minSkill": 0,
+    "minSkill": 200,
     "icon": "inv_shoulder_09",
     "url": "https://www.wowhead.com/forever/spell=9952",
     "produces": {
@@ -2669,7 +2669,7 @@
     "name": "Truesilver Gauntlets",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
+      "orange": 200,
       "yellow": 220,
       "green": 230,
       "gray": 240
@@ -2682,7 +2682,7 @@
       "7909": 3,
       "7966": 2
     },
-    "minSkill": 0,
+    "minSkill": 200,
     "icon": "inv_gauntlets_29",
     "url": "https://www.wowhead.com/forever/spell=9954",
     "produces": {
@@ -2700,8 +2700,8 @@
     "name": "Orcish War Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 230,
+      "orange": 205,
+      "yellow": 225,
       "green": 235,
       "gray": 245
     },
@@ -2709,7 +2709,7 @@
       "3860": 12,
       "7067": 1
     },
-    "minSkill": 0,
+    "minSkill": 205,
     "icon": "inv_pants_03",
     "url": "https://www.wowhead.com/forever/spell=9957",
     "produces": {
@@ -2807,8 +2807,8 @@
     "name": "Mithril Plate Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 235,
+      "orange": 210,
+      "yellow": 230,
       "green": 240,
       "gray": 250
     },
@@ -2817,7 +2817,7 @@
       "3864": 4,
       "4304": 4
     },
-    "minSkill": 0,
+    "minSkill": 210,
     "icon": "inv_shoulder_12",
     "url": "https://www.wowhead.com/forever/spell=9966",
     "produces": {
@@ -2863,16 +2863,16 @@
     "name": "Heavy Mithril Helm",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 0,
-      "green": 245,
+      "orange": 220,
+      "yellow": 230,
+      "green": 240,
       "gray": 250
     },
     "materials": {
       "3860": 14,
       "7909": 1
     },
-    "minSkill": 0,
+    "minSkill": 220,
     "icon": "inv_helmet_10",
     "url": "https://www.wowhead.com/forever/spell=9970",
     "produces": {
@@ -2919,7 +2919,7 @@
     "name": "Truesilver Breastplate",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
+      "orange": 220,
       "yellow": 240,
       "green": 250,
       "gray": 260
@@ -2931,7 +2931,7 @@
       "7966": 2,
       "7971": 4
     },
-    "minSkill": 0,
+    "minSkill": 220,
     "icon": "inv_chest_plate04",
     "url": "https://www.wowhead.com/forever/spell=9974",
     "produces": {
@@ -3148,7 +3148,7 @@
     "name": "Blue Glittering Axe",
     "quality": 2,
     "difficulty": {
-      "orange": 220,
+      "orange": 195,
       "yellow": 220,
       "green": 232,
       "gray": 245
@@ -3159,7 +3159,7 @@
       "7909": 2,
       "7966": 1
     },
-    "minSkill": 220,
+    "minSkill": 195,
     "icon": "inv_axe_03",
     "url": "https://www.wowhead.com/forever/spell=9995",
     "produces": {
@@ -3178,7 +3178,7 @@
     "name": "Wicked Mithril Blade",
     "quality": 2,
     "difficulty": {
-      "orange": 225,
+      "orange": 200,
       "yellow": 225,
       "green": 237,
       "gray": 250
@@ -3189,7 +3189,7 @@
       "6037": 4,
       "7966": 1
     },
-    "minSkill": 225,
+    "minSkill": 200,
     "icon": "inv_sword_10",
     "url": "https://www.wowhead.com/forever/spell=9997",
     "produces": {
@@ -3238,7 +3238,7 @@
     "name": "The Shatterer",
     "quality": 3,
     "difficulty": {
-      "orange": 235,
+      "orange": 210,
       "yellow": 235,
       "green": 247,
       "gray": 260
@@ -3252,7 +3252,7 @@
       "7075": 4,
       "7966": 4
     },
-    "minSkill": 235,
+    "minSkill": 210,
     "icon": "inv_hammer_18",
     "url": "https://www.wowhead.com/forever/spell=10003",
     "produces": {
@@ -3270,7 +3270,7 @@
     "name": "Dazzling Mithril Rapier",
     "quality": 2,
     "difficulty": {
-      "orange": 240,
+      "orange": 215,
       "yellow": 240,
       "green": 252,
       "gray": 265
@@ -3283,7 +3283,7 @@
       "7909": 1,
       "7966": 1
     },
-    "minSkill": 240,
+    "minSkill": 215,
     "icon": "inv_sword_30",
     "url": "https://www.wowhead.com/forever/spell=10005",
     "produces": {
@@ -3302,7 +3302,7 @@
     "name": "Phantom Blade",
     "quality": 3,
     "difficulty": {
-      "orange": 245,
+      "orange": 220,
       "yellow": 245,
       "green": 257,
       "gray": 270
@@ -3316,7 +3316,7 @@
       "7909": 6,
       "7966": 4
     },
-    "minSkill": 245,
+    "minSkill": 220,
     "icon": "inv_sword_40",
     "url": "https://www.wowhead.com/forever/spell=10007",
     "produces": {
@@ -3334,7 +3334,7 @@
     "name": "Runed Mithril Hammer",
     "quality": 2,
     "difficulty": {
-      "orange": 245,
+      "orange": 220,
       "yellow": 245,
       "green": 257,
       "gray": 270
@@ -3345,7 +3345,7 @@
       "7075": 2,
       "7966": 1
     },
-    "minSkill": 245,
+    "minSkill": 220,
     "icon": "inv_hammer_17",
     "url": "https://www.wowhead.com/forever/spell=10009",
     "produces": {
@@ -3364,7 +3364,7 @@
     "name": "Blight",
     "quality": 3,
     "difficulty": {
-      "orange": 250,
+      "orange": 225,
       "yellow": 250,
       "green": 262,
       "gray": 275
@@ -3376,7 +3376,7 @@
       "7966": 6,
       "7972": 10
     },
-    "minSkill": 250,
+    "minSkill": 225,
     "icon": "inv_spear_07",
     "url": "https://www.wowhead.com/forever/spell=10011",
     "produces": {
@@ -3394,7 +3394,7 @@
     "name": "Ebon Shiv",
     "quality": 2,
     "difficulty": {
-      "orange": 255,
+      "orange": 230,
       "yellow": 255,
       "green": 267,
       "gray": 280
@@ -3406,7 +3406,7 @@
       "7910": 2,
       "7966": 1
     },
-    "minSkill": 255,
+    "minSkill": 230,
     "icon": "inv_weapon_shortblade_14",
     "url": "https://www.wowhead.com/forever/spell=10013",
     "produces": {
@@ -3425,7 +3425,7 @@
     "name": "Truesilver Champion",
     "quality": 3,
     "difficulty": {
-      "orange": 260,
+      "orange": 235,
       "yellow": 260,
       "green": 272,
       "gray": 285
@@ -3438,7 +3438,7 @@
       "7910": 6,
       "7966": 8
     },
-    "minSkill": 260,
+    "minSkill": 235,
     "icon": "inv_sword_19",
     "url": "https://www.wowhead.com/forever/spell=10015",
     "produces": {
@@ -3485,8 +3485,8 @@
     "name": "Golden Scale Gauntlets",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 205,
+      "orange": 180,
+      "yellow": 200,
       "green": 210,
       "gray": 220
     },
@@ -3496,7 +3496,7 @@
       "3859": 10,
       "3864": 1
     },
-    "minSkill": 0,
+    "minSkill": 180,
     "icon": "inv_gauntlets_29",
     "url": "https://www.wowhead.com/forever/spell=11643",
     "produces": {
@@ -3515,7 +3515,7 @@
     "name": "Silvered Bronze Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 155,
+      "orange": 130,
       "yellow": 155,
       "green": 167,
       "gray": 180
@@ -3525,7 +3525,7 @@
       "2842": 4,
       "3478": 2
     },
-    "minSkill": 155,
+    "minSkill": 130,
     "icon": "inv_pants_04",
     "url": "https://www.wowhead.com/forever/spell=12259",
     "produces": {
@@ -3623,8 +3623,8 @@
     "name": "Dark Iron Pulverizer",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 265,
+      "orange": 240,
+      "yellow": 260,
       "green": 270,
       "gray": 280
     },
@@ -3632,7 +3632,7 @@
       "7077": 4,
       "11371": 18
     },
-    "minSkill": 0,
+    "minSkill": 240,
     "icon": "inv_hammer_09",
     "url": "https://www.wowhead.com/forever/spell=15292",
     "produces": {
@@ -3679,8 +3679,8 @@
     "name": "Dark Iron Sunderer",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 275,
+      "orange": 250,
+      "yellow": 270,
       "green": 280,
       "gray": 290
     },
@@ -3688,7 +3688,7 @@
       "7077": 4,
       "11371": 26
     },
-    "minSkill": 0,
+    "minSkill": 250,
     "icon": "inv_weapon_halberd_02",
     "url": "https://www.wowhead.com/forever/spell=15294",
     "produces": {
@@ -3735,8 +3735,8 @@
     "name": "Dark Iron Plate",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 285,
+      "orange": 260,
+      "yellow": 280,
       "green": 290,
       "gray": 300
     },
@@ -3744,7 +3744,7 @@
       "7077": 8,
       "11371": 20
     },
-    "minSkill": 0,
+    "minSkill": 260,
     "icon": "inv_chest_plate08",
     "url": "https://www.wowhead.com/forever/spell=15296",
     "produces": {
@@ -3793,7 +3793,7 @@
     "name": "Searing Golden Blade",
     "quality": 2,
     "difficulty": {
-      "orange": 190,
+      "orange": 165,
       "yellow": 190,
       "green": 202,
       "gray": 215
@@ -3804,7 +3804,7 @@
       "4234": 2,
       "7068": 2
     },
-    "minSkill": 190,
+    "minSkill": 165,
     "icon": "inv_weapon_shortblade_05",
     "url": "https://www.wowhead.com/forever/spell=15973",
     "produces": {
@@ -3901,8 +3901,8 @@
     "name": "Thorium Armor",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 250,
+      "orange": 225,
+      "yellow": 245,
       "green": 255,
       "gray": 265
     },
@@ -3911,7 +3911,7 @@
       "12359": 16,
       "12361": 1
     },
-    "minSkill": 0,
+    "minSkill": 225,
     "icon": "inv_chest_plate08",
     "url": "https://www.wowhead.com/forever/spell=16642",
     "produces": {
@@ -3930,8 +3930,8 @@
     "name": "Thorium Belt",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 250,
+      "orange": 225,
+      "yellow": 245,
       "green": 255,
       "gray": 265
     },
@@ -3939,7 +3939,7 @@
       "11186": 4,
       "12359": 12
     },
-    "minSkill": 0,
+    "minSkill": 225,
     "icon": "inv_belt_30",
     "url": "https://www.wowhead.com/forever/spell=16643",
     "produces": {
@@ -3958,8 +3958,8 @@
     "name": "Thorium Bracers",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 255,
+      "orange": 230,
+      "yellow": 250,
       "green": 260,
       "gray": 270
     },
@@ -3967,7 +3967,7 @@
       "11184": 4,
       "12359": 12
     },
-    "minSkill": 0,
+    "minSkill": 230,
     "icon": "inv_bracer_13",
     "url": "https://www.wowhead.com/forever/spell=16644",
     "produces": {
@@ -3986,8 +3986,8 @@
     "name": "Radiant Belt",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 260,
+      "orange": 235,
+      "yellow": 255,
       "green": 265,
       "gray": 275
     },
@@ -3995,7 +3995,7 @@
       "7077": 2,
       "12359": 10
     },
-    "minSkill": 0,
+    "minSkill": 235,
     "icon": "inv_belt_11",
     "url": "https://www.wowhead.com/forever/spell=16645",
     "produces": {
@@ -4014,8 +4014,8 @@
     "name": "Imperial Plate Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 265,
+      "orange": 240,
+      "yellow": 260,
       "green": 270,
       "gray": 280
     },
@@ -4024,7 +4024,7 @@
       "8170": 6,
       "12359": 24
     },
-    "minSkill": 0,
+    "minSkill": 240,
     "icon": "inv_shoulder_02",
     "url": "https://www.wowhead.com/forever/spell=16646",
     "produces": {
@@ -4043,8 +4043,8 @@
     "name": "Imperial Plate Belt",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 265,
+      "orange": 240,
+      "yellow": 260,
       "green": 270,
       "gray": 280
     },
@@ -4053,7 +4053,7 @@
       "8170": 6,
       "12359": 22
     },
-    "minSkill": 0,
+    "minSkill": 240,
     "icon": "inv_belt_01",
     "url": "https://www.wowhead.com/forever/spell=16647",
     "produces": {
@@ -4072,8 +4072,8 @@
     "name": "Radiant Breastplate",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 270,
+      "orange": 245,
+      "yellow": 265,
       "green": 275,
       "gray": 285
     },
@@ -4082,7 +4082,7 @@
       "7910": 1,
       "12359": 18
     },
-    "minSkill": 0,
+    "minSkill": 245,
     "icon": "inv_chest_plate16",
     "url": "https://www.wowhead.com/forever/spell=16648",
     "produces": {
@@ -4101,8 +4101,8 @@
     "name": "Imperial Plate Bracers",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 270,
+      "orange": 245,
+      "yellow": 265,
       "green": 275,
       "gray": 285
     },
@@ -4110,7 +4110,7 @@
       "7910": 1,
       "12359": 20
     },
-    "minSkill": 0,
+    "minSkill": 245,
     "icon": "inv_bracer_19",
     "url": "https://www.wowhead.com/forever/spell=16649",
     "produces": {
@@ -4158,8 +4158,8 @@
     "name": "Thorium Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 280,
+      "orange": 255,
+      "yellow": 275,
       "green": 285,
       "gray": 295
     },
@@ -4168,7 +4168,7 @@
       "11185": 4,
       "12359": 20
     },
-    "minSkill": 0,
+    "minSkill": 255,
     "icon": "inv_boots_plate_08",
     "url": "https://www.wowhead.com/forever/spell=16652",
     "produces": {
@@ -4187,8 +4187,8 @@
     "name": "Thorium Helm",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 280,
+      "orange": 255,
+      "yellow": 275,
       "green": 285,
       "gray": 295
     },
@@ -4197,7 +4197,7 @@
       "11188": 4,
       "12359": 24
     },
-    "minSkill": 0,
+    "minSkill": 255,
     "icon": "inv_helmet_23",
     "url": "https://www.wowhead.com/forever/spell=16653",
     "produces": {
@@ -4216,8 +4216,8 @@
     "name": "Radiant Gloves",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 285,
+      "orange": 260,
+      "yellow": 280,
       "green": 290,
       "gray": 300
     },
@@ -4225,7 +4225,7 @@
       "7077": 4,
       "12359": 18
     },
-    "minSkill": 0,
+    "minSkill": 260,
     "icon": "inv_gauntlets_26",
     "url": "https://www.wowhead.com/forever/spell=16654",
     "produces": {
@@ -4244,8 +4244,8 @@
     "name": "Fiery Plate Gauntlets",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 290,
+      "orange": 265,
+      "yellow": 285,
       "green": 295,
       "gray": 305
     },
@@ -4255,7 +4255,7 @@
       "12359": 20,
       "12655": 6
     },
-    "minSkill": 0,
+    "minSkill": 265,
     "icon": "inv_gauntlets_03",
     "url": "https://www.wowhead.com/forever/spell=16655",
     "produces": {
@@ -4274,8 +4274,8 @@
     "name": "Radiant Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 290,
+      "orange": 265,
+      "yellow": 285,
       "green": 295,
       "gray": 305
     },
@@ -4283,7 +4283,7 @@
       "7077": 4,
       "12359": 14
     },
-    "minSkill": 0,
+    "minSkill": 265,
     "icon": "inv_boots_plate_03",
     "url": "https://www.wowhead.com/forever/spell=16656",
     "produces": {
@@ -4302,8 +4302,8 @@
     "name": "Imperial Plate Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -4312,7 +4312,7 @@
       "7910": 1,
       "12359": 34
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_boots_plate_01",
     "url": "https://www.wowhead.com/forever/spell=16657",
     "produces": {
@@ -4331,8 +4331,8 @@
     "name": "Imperial Plate Helm",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -4340,7 +4340,7 @@
       "7910": 2,
       "12359": 34
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_helmet_22",
     "url": "https://www.wowhead.com/forever/spell=16658",
     "produces": {
@@ -4359,8 +4359,8 @@
     "name": "Radiant Circlet",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -4368,7 +4368,7 @@
       "7077": 4,
       "12359": 18
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_crown_01",
     "url": "https://www.wowhead.com/forever/spell=16659",
     "produces": {
@@ -4387,8 +4387,8 @@
     "name": "Dawnbringer Shoulders",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 290,
+      "orange": 265,
+      "yellow": 285,
       "green": 295,
       "gray": 305
     },
@@ -4398,7 +4398,7 @@
       "12360": 4,
       "12364": 2
     },
-    "minSkill": 0,
+    "minSkill": 265,
     "icon": "inv_shoulder_20",
     "url": "https://www.wowhead.com/forever/spell=16660",
     "produces": {
@@ -4417,8 +4417,8 @@
     "name": "Thorium Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 275,
+      "yellow": 295,
       "green": 305,
       "gray": 315
     },
@@ -4426,7 +4426,7 @@
       "11186": 4,
       "12359": 26
     },
-    "minSkill": 0,
+    "minSkill": 275,
     "icon": "inv_pants_04",
     "url": "https://www.wowhead.com/forever/spell=16662",
     "produces": {
@@ -4445,8 +4445,8 @@
     "name": "Imperial Plate Chest",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 275,
+      "yellow": 295,
       "green": 305,
       "gray": 315
     },
@@ -4454,7 +4454,7 @@
       "7910": 2,
       "12359": 40
     },
-    "minSkill": 0,
+    "minSkill": 275,
     "icon": "inv_chest_plate10",
     "url": "https://www.wowhead.com/forever/spell=16663",
     "produces": {
@@ -4473,8 +4473,8 @@
     "name": "Runic Plate Shoulders",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 275,
+      "yellow": 295,
       "green": 305,
       "gray": 315
     },
@@ -4483,7 +4483,7 @@
       "12359": 20,
       "12360": 2
     },
-    "minSkill": 0,
+    "minSkill": 275,
     "icon": "inv_shoulder_23",
     "url": "https://www.wowhead.com/forever/spell=16664",
     "produces": {
@@ -4502,8 +4502,8 @@
     "name": "Runic Plate Boots",
     "quality": 2,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 275,
+      "yellow": 295,
       "green": 305,
       "gray": 315
     },
@@ -4512,7 +4512,7 @@
       "12359": 20,
       "12360": 2
     },
-    "minSkill": 0,
+    "minSkill": 275,
     "icon": "inv_boots_plate_01",
     "url": "https://www.wowhead.com/forever/spell=16665",
     "produces": {
@@ -4531,8 +4531,8 @@
     "name": "Demon Forged Breastplate",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 285,
+      "orange": 270,
+      "yellow": 280,
       "green": 290,
       "gray": 300
     },
@@ -4542,7 +4542,7 @@
       "12361": 4,
       "12662": 10
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_chest_plate06",
     "url": "https://www.wowhead.com/forever/spell=16667",
     "produces": {
@@ -4561,7 +4561,7 @@
     "name": "Whitesoul Helm",
     "quality": 3,
     "difficulty": {
-      "orange": 300,
+      "orange": 290,
       "yellow": 310,
       "green": 320,
       "gray": 330
@@ -4573,7 +4573,7 @@
       "12655": 4,
       "12800": 2
     },
-    "minSkill": 300,
+    "minSkill": 290,
     "icon": "inv_helmet_13",
     "url": "https://www.wowhead.com/forever/spell=16724",
     "produces": {
@@ -4592,7 +4592,7 @@
     "name": "Radiant Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 280,
       "yellow": 300,
       "green": 310,
       "gray": 320
@@ -4601,7 +4601,7 @@
       "7077": 4,
       "12359": 20
     },
-    "minSkill": 300,
+    "minSkill": 280,
     "icon": "inv_pants_03",
     "url": "https://www.wowhead.com/forever/spell=16725",
     "produces": {
@@ -4620,7 +4620,7 @@
     "name": "Runic Plate Helm",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 280,
       "yellow": 300,
       "green": 310,
       "gray": 320
@@ -4631,7 +4631,7 @@
       "12360": 2,
       "12364": 1
     },
-    "minSkill": 300,
+    "minSkill": 280,
     "icon": "inv_helmet_03",
     "url": "https://www.wowhead.com/forever/spell=16726",
     "produces": {
@@ -4681,7 +4681,7 @@
     "name": "Imperial Plate Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 280,
       "yellow": 300,
       "green": 310,
       "gray": 320
@@ -4690,7 +4690,7 @@
       "7910": 2,
       "12359": 44
     },
-    "minSkill": 300,
+    "minSkill": 280,
     "icon": "inv_pants_04",
     "url": "https://www.wowhead.com/forever/spell=16730",
     "produces": {
@@ -4709,7 +4709,7 @@
     "name": "Runic Breastplate",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 285,
       "yellow": 305,
       "green": 315,
       "gray": 325
@@ -4719,7 +4719,7 @@
       "12359": 40,
       "12360": 2
     },
-    "minSkill": 300,
+    "minSkill": 285,
     "icon": "inv_chest_plate11",
     "url": "https://www.wowhead.com/forever/spell=16731",
     "produces": {
@@ -4738,7 +4738,7 @@
     "name": "Runic Plate Leggings",
     "quality": 2,
     "difficulty": {
-      "orange": 300,
+      "orange": 285,
       "yellow": 305,
       "green": 315,
       "gray": 325
@@ -4748,7 +4748,7 @@
       "12359": 40,
       "12360": 2
     },
-    "minSkill": 300,
+    "minSkill": 285,
     "icon": "inv_pants_04",
     "url": "https://www.wowhead.com/forever/spell=16732",
     "produces": {
@@ -4892,7 +4892,7 @@
     "name": "Ornate Thorium Handaxe",
     "quality": 2,
     "difficulty": {
-      "orange": 275,
+      "orange": 250,
       "yellow": 275,
       "green": 287,
       "gray": 300
@@ -4903,7 +4903,7 @@
       "12644": 2,
       "12799": 2
     },
-    "minSkill": 275,
+    "minSkill": 250,
     "icon": "inv_axe_12",
     "url": "https://www.wowhead.com/forever/spell=16969",
     "produces": {
@@ -4922,7 +4922,7 @@
     "name": "Dawn's Edge",
     "quality": 3,
     "difficulty": {
-      "orange": 275,
+      "orange": 250,
       "yellow": 275,
       "green": 287,
       "gray": 300
@@ -4935,7 +4935,7 @@
       "12644": 2,
       "12655": 4
     },
-    "minSkill": 275,
+    "minSkill": 250,
     "icon": "inv_axe_05",
     "url": "https://www.wowhead.com/forever/spell=16970",
     "produces": {
@@ -4954,7 +4954,7 @@
     "name": "Huge Thorium Battleaxe",
     "quality": 2,
     "difficulty": {
-      "orange": 280,
+      "orange": 255,
       "yellow": 280,
       "green": 292,
       "gray": 305
@@ -4964,7 +4964,7 @@
       "12359": 40,
       "12644": 6
     },
-    "minSkill": 280,
+    "minSkill": 255,
     "icon": "inv_weapon_halberd_11",
     "url": "https://www.wowhead.com/forever/spell=16971",
     "produces": {
@@ -4983,7 +4983,7 @@
     "name": "Enchanted Battlehammer",
     "quality": 3,
     "difficulty": {
-      "orange": 280,
+      "orange": 255,
       "yellow": 280,
       "green": 292,
       "gray": 305
@@ -4995,7 +4995,7 @@
       "12655": 6,
       "12804": 4
     },
-    "minSkill": 280,
+    "minSkill": 255,
     "icon": "inv_hammer_05",
     "url": "https://www.wowhead.com/forever/spell=16973",
     "produces": {
@@ -5014,7 +5014,7 @@
     "name": "Blazing Rapier",
     "quality": 3,
     "difficulty": {
-      "orange": 280,
+      "orange": 255,
       "yellow": 280,
       "green": 292,
       "gray": 305
@@ -5026,7 +5026,7 @@
       "12655": 10,
       "12800": 2
     },
-    "minSkill": 280,
+    "minSkill": 255,
     "icon": "inv_sword_30",
     "url": "https://www.wowhead.com/forever/spell=16978",
     "produces": {
@@ -5045,7 +5045,7 @@
     "name": "Serenity",
     "quality": 3,
     "difficulty": {
-      "orange": 285,
+      "orange": 260,
       "yellow": 285,
       "green": 297,
       "gray": 310
@@ -5058,7 +5058,7 @@
       "12799": 2,
       "12804": 4
     },
-    "minSkill": 285,
+    "minSkill": 260,
     "icon": "inv_mace_02",
     "url": "https://www.wowhead.com/forever/spell=16983",
     "produces": {
@@ -5077,7 +5077,7 @@
     "name": "Volcanic Hammer",
     "quality": 2,
     "difficulty": {
-      "orange": 290,
+      "orange": 265,
       "yellow": 290,
       "green": 302,
       "gray": 315
@@ -5088,7 +5088,7 @@
       "8170": 4,
       "12359": 30
     },
-    "minSkill": 290,
+    "minSkill": 265,
     "icon": "inv_hammer_06",
     "url": "https://www.wowhead.com/forever/spell=16984",
     "produces": {
@@ -5107,7 +5107,7 @@
     "name": "Corruption",
     "quality": 3,
     "difficulty": {
-      "orange": 290,
+      "orange": 265,
       "yellow": 290,
       "green": 302,
       "gray": 315
@@ -5121,7 +5121,7 @@
       "12662": 16,
       "12808": 8
     },
-    "minSkill": 290,
+    "minSkill": 265,
     "icon": "inv_sword_07",
     "url": "https://www.wowhead.com/forever/spell=16985",
     "produces": {
@@ -5495,8 +5495,8 @@
     "name": "Fiery Chain Girdle",
     "quality": 4,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -5505,7 +5505,7 @@
       "17010": 3,
       "17011": 3
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_belt_13",
     "url": "https://www.wowhead.com/forever/spell=20872",
     "produces": {
@@ -5553,8 +5553,8 @@
     "name": "Dark Iron Bracers",
     "quality": 4,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -5563,7 +5563,7 @@
       "17010": 2,
       "17011": 2
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_bracer_07",
     "url": "https://www.wowhead.com/forever/spell=20874",
     "produces": {
@@ -5704,7 +5704,7 @@
     "name": "Edge of Winter",
     "quality": 2,
     "difficulty": {
-      "orange": 190,
+      "orange": 165,
       "yellow": 190,
       "green": 202,
       "gray": 215
@@ -5716,7 +5716,7 @@
       "7069": 2,
       "7070": 2
     },
-    "minSkill": 190,
+    "minSkill": 165,
     "icon": "inv_axe_06",
     "url": "https://www.wowhead.com/forever/spell=21913",
     "produces": {
@@ -5763,8 +5763,8 @@
     "name": "Girdle of the Dawn",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 290,
+      "orange": 265,
+      "yellow": 285,
       "green": 295,
       "gray": 305
     },
@@ -5773,7 +5773,7 @@
       "12359": 8,
       "12811": 1
     },
-    "minSkill": 0,
+    "minSkill": 265,
     "icon": "inv_belt_11",
     "url": "https://www.wowhead.com/forever/spell=23632",
     "produces": {
@@ -9137,7 +9137,7 @@
     "materials": {
       "3486": 4,
       "3859": 4,
-      "13926": 4
+      "13926": 1
     },
     "minSkill": 200,
     "icon": "inv_boots_plate_19v3",
@@ -9282,7 +9282,7 @@
     "materials": {
       "7966": 4,
       "12359": 8,
-      "13926": 4
+      "13926": 1
     },
     "minSkill": 250,
     "icon": "inv_gauntlets_26",
@@ -9427,7 +9427,7 @@
     "materials": {
       "3486": 2,
       "3575": 6,
-      "13926": 2
+      "13926": 1
     },
     "minSkill": 150,
     "icon": "inv_belt_08",
@@ -9485,7 +9485,7 @@
     "materials": {
       "1529": 6,
       "7966": 3,
-      "12359": 20,
+      "12359": 12,
       "249410": 4,
       "249427": 4,
       "249432": 4
@@ -9517,7 +9517,7 @@
     "materials": {
       "7966": 3,
       "8831": 6,
-      "12359": 20,
+      "12359": 12,
       "249410": 4,
       "249427": 4,
       "249432": 4
@@ -9548,8 +9548,8 @@
     },
     "materials": {
       "7966": 3,
-      "7971": 6,
-      "12359": 20,
+      "7971": 3,
+      "12359": 12,
       "249410": 4,
       "249427": 4,
       "249432": 4
@@ -9580,8 +9580,8 @@
     },
     "materials": {
       "7966": 3,
-      "12359": 20,
-      "13926": 6,
+      "12359": 12,
+      "13926": 1,
       "249410": 4,
       "249427": 4,
       "249432": 4
@@ -9611,9 +9611,9 @@
       "gray": 280
     },
     "materials": {
-      "7079": 6,
+      "7079": 3,
       "7966": 3,
-      "12359": 20,
+      "12359": 12,
       "249410": 4,
       "249427": 4,
       "249432": 4
@@ -9707,7 +9707,7 @@
     "materials": {
       "3486": 4,
       "3859": 10,
-      "7971": 4,
+      "7971": 2,
       "249410": 2,
       "249432": 4
     },
@@ -9738,7 +9738,7 @@
     "materials": {
       "3486": 4,
       "3859": 10,
-      "13926": 4,
+      "13926": 1,
       "249410": 2,
       "249432": 4
     },
@@ -9769,7 +9769,7 @@
     "materials": {
       "3486": 4,
       "3859": 10,
-      "7079": 4,
+      "7079": 2,
       "249410": 2,
       "249432": 4
     },
@@ -9800,7 +9800,7 @@
     "materials": {
       "1529": 10,
       "7966": 4,
-      "12359": 24,
+      "12359": 16,
       "249410": 6,
       "249432": 6
     },
@@ -9831,7 +9831,7 @@
     "materials": {
       "7966": 4,
       "8831": 10,
-      "12359": 24,
+      "12359": 16,
       "249410": 6,
       "249432": 6
     },
@@ -9861,8 +9861,8 @@
     },
     "materials": {
       "7966": 4,
-      "7971": 10,
-      "12359": 24,
+      "7971": 5,
+      "12359": 16,
       "249410": 6,
       "249432": 6
     },
@@ -9892,8 +9892,8 @@
     },
     "materials": {
       "7966": 4,
-      "12359": 24,
-      "13926": 10,
+      "12359": 16,
+      "13926": 1,
       "249410": 6,
       "249432": 6
     },
@@ -9922,9 +9922,9 @@
       "gray": 290
     },
     "materials": {
-      "7079": 10,
+      "7079": 5,
       "7966": 4,
-      "12359": 24,
+      "12359": 16,
       "249410": 6,
       "249432": 6
     },
@@ -9954,7 +9954,7 @@
     },
     "materials": {
       "1529": 8,
-      "3860": 20,
+      "3860": 12,
       "7966": 2,
       "11139": 1,
       "249410": 4,
@@ -9985,7 +9985,7 @@
       "gray": 250
     },
     "materials": {
-      "3860": 20,
+      "3860": 12,
       "7966": 2,
       "8831": 8,
       "11139": 1,
@@ -10017,9 +10017,9 @@
       "gray": 250
     },
     "materials": {
-      "3860": 20,
+      "3860": 12,
       "7966": 2,
-      "7971": 8,
+      "7971": 4,
       "11139": 1,
       "249410": 4,
       "249432": 6
@@ -10049,10 +10049,10 @@
       "gray": 250
     },
     "materials": {
-      "3860": 20,
+      "3860": 12,
       "7966": 2,
       "11139": 1,
-      "13926": 8,
+      "13926": 1,
       "249410": 4,
       "249432": 6
     },
@@ -10081,8 +10081,8 @@
       "gray": 250
     },
     "materials": {
-      "3860": 20,
-      "7079": 8,
+      "3860": 12,
+      "7079": 4,
       "7966": 2,
       "11139": 1,
       "249410": 4,
@@ -10116,7 +10116,7 @@
       "1529": 6,
       "7966": 2,
       "11139": 1,
-      "12359": 16,
+      "12359": 10,
       "249410": 4,
       "249432": 6
     },
@@ -10148,7 +10148,7 @@
       "7966": 2,
       "8831": 6,
       "11139": 1,
-      "12359": 16,
+      "12359": 10,
       "249410": 4,
       "249432": 6
     },
@@ -10178,9 +10178,9 @@
     },
     "materials": {
       "7966": 2,
-      "7971": 6,
+      "7971": 3,
       "11139": 1,
-      "12359": 16,
+      "12359": 10,
       "249410": 4,
       "249432": 6
     },
@@ -10211,8 +10211,8 @@
     "materials": {
       "7966": 2,
       "11139": 1,
-      "12359": 16,
-      "13926": 6,
+      "12359": 10,
+      "13926": 1,
       "249410": 4,
       "249432": 6
     },
@@ -10241,10 +10241,10 @@
       "gray": 275
     },
     "materials": {
-      "7079": 6,
+      "7079": 3,
       "7966": 2,
       "11139": 1,
-      "12359": 16,
+      "12359": 10,
       "249410": 4,
       "249432": 6
     },
@@ -10533,7 +10533,7 @@
       "7082": 4,
       "249726": 4,
       "251290": 8,
-      "251291": 24
+      "251291": 16
     },
     "minSkill": 300,
     "icon": "inv_chest_plate11",
@@ -10563,7 +10563,7 @@
       "7082": 6,
       "249726": 3,
       "251290": 10,
-      "251291": 20
+      "251291": 12
     },
     "minSkill": 300,
     "icon": "inv_pants_plate_10",
@@ -10593,7 +10593,7 @@
       "7078": 6,
       "249726": 3,
       "251290": 6,
-      "251291": 16
+      "251291": 10
     },
     "minSkill": 300,
     "icon": "inv_helmet_10",
@@ -11077,7 +11077,7 @@
     },
     "materials": {
       "7076": 4,
-      "12359": 30,
+      "12359": 18,
       "12644": 2,
       "249726": 10,
       "251291": 4
@@ -11108,10 +11108,10 @@
     },
     "materials": {
       "7082": 4,
-      "12359": 20,
+      "12359": 12,
       "12644": 1,
       "249726": 10,
-      "251291": 8
+      "251291": 6
     },
     "minSkill": 250,
     "icon": "inv_gauntlets_11",
@@ -11263,7 +11263,7 @@
       "248822": 1,
       "249726": 10,
       "251290": 15,
-      "251291": 8
+      "251291": 6
     },
     "minSkill": 300,
     "icon": "inv_spear_05",

@@ -3379,8 +3379,8 @@
     "name": "Dragonscale Gauntlets",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 225,
+      "orange": 200,
+      "yellow": 220,
       "green": 230,
       "gray": 240
     },
@@ -3390,7 +3390,7 @@
       "8172": 2,
       "8343": 4
     },
-    "minSkill": 0,
+    "minSkill": 200,
     "icon": "inv_gauntlets_10",
     "url": "https://www.wowhead.com/forever/spell=10619",
     "produces": {
@@ -3408,8 +3408,8 @@
     "name": "Wolfshead Helm",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 225,
+      "orange": 200,
+      "yellow": 220,
       "green": 230,
       "gray": 240
     },
@@ -3420,7 +3420,7 @@
       "8343": 4,
       "8368": 2
     },
-    "minSkill": 0,
+    "minSkill": 200,
     "icon": "inv_helmet_04",
     "url": "https://www.wowhead.com/forever/spell=10621",
     "produces": {
@@ -3438,8 +3438,8 @@
     "name": "Gauntlets of the Sea",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 230,
+      "orange": 205,
+      "yellow": 225,
       "green": 235,
       "gray": 245
     },
@@ -3450,7 +3450,7 @@
       "8172": 1,
       "8343": 4
     },
-    "minSkill": 0,
+    "minSkill": 205,
     "icon": "inv_gauntlets_30",
     "url": "https://www.wowhead.com/forever/spell=10630",
     "produces": {
@@ -3468,8 +3468,8 @@
     "name": "Helm of Fire",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 250,
+      "orange": 225,
+      "yellow": 245,
       "green": 255,
       "gray": 265
     },
@@ -3480,7 +3480,7 @@
       "8172": 2,
       "8343": 4
     },
-    "minSkill": 0,
+    "minSkill": 225,
     "icon": "inv_helmet_08",
     "url": "https://www.wowhead.com/forever/spell=10632",
     "produces": {
@@ -3498,8 +3498,8 @@
     "name": "Feathered Breastplate",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 250,
+      "orange": 225,
+      "yellow": 245,
       "green": 255,
       "gray": 265
     },
@@ -3510,7 +3510,7 @@
       "8172": 4,
       "8343": 4
     },
-    "minSkill": 0,
+    "minSkill": 225,
     "icon": "inv_chest_leather_06",
     "url": "https://www.wowhead.com/forever/spell=10647",
     "produces": {
@@ -3528,8 +3528,8 @@
     "name": "Dragonscale Breastplate",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 255,
+      "orange": 230,
+      "yellow": 250,
       "green": 260,
       "gray": 270
     },
@@ -3539,7 +3539,7 @@
       "8172": 4,
       "8343": 4
     },
-    "minSkill": 0,
+    "minSkill": 230,
     "icon": "inv_chest_chain_07",
     "url": "https://www.wowhead.com/forever/spell=10650",
     "produces": {
@@ -3615,8 +3615,8 @@
     "name": "Wildthorn Mail",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 270,
+      "orange": 245,
+      "yellow": 265,
       "green": 275,
       "gray": 285
     },
@@ -3628,7 +3628,7 @@
       "12810": 2,
       "14341": 1
     },
-    "minSkill": 0,
+    "minSkill": 245,
     "icon": "inv_chest_chain_12",
     "url": "https://www.wowhead.com/forever/spell=16650",
     "produces": {
@@ -3647,8 +3647,8 @@
     "name": "Storm Gauntlets",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 295,
+      "orange": 270,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -3659,7 +3659,7 @@
       "12810": 4,
       "14341": 1
     },
-    "minSkill": 0,
+    "minSkill": 270,
     "icon": "inv_gauntlets_30",
     "url": "https://www.wowhead.com/forever/spell=16661",
     "produces": {
@@ -3678,8 +3678,8 @@
     "name": "Helm of the Great Chief",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 290,
+      "yellow": 290,
       "green": 300,
       "gray": 310
     },
@@ -3691,7 +3691,7 @@
       "12810": 4,
       "14341": 1
     },
-    "minSkill": 0,
+    "minSkill": 290,
     "icon": "inv_helmet_24",
     "url": "https://www.wowhead.com/forever/spell=16728",
     "produces": {
@@ -3710,8 +3710,8 @@
     "name": "Invulnerable Mail",
     "quality": 4,
     "difficulty": {
-      "orange": 0,
-      "yellow": 300,
+      "orange": 295,
+      "yellow": 295,
       "green": 302,
       "gray": 310
     },
@@ -3723,7 +3723,7 @@
       "249427": 20,
       "249429": 10
     },
-    "minSkill": 0,
+    "minSkill": 295,
     "icon": "inv_chest_chain_07",
     "url": "https://www.wowhead.com/forever/spell=16746",
     "produces": {
@@ -5836,16 +5836,16 @@
     "name": "Heavy Leather Ball",
     "quality": 1,
     "difficulty": {
-      "orange": 0,
-      "yellow": 0,
-      "green": 0,
-      "gray": 150
+      "orange": 125,
+      "yellow": 125,
+      "green": 130,
+      "gray": 135
     },
     "materials": {
       "2321": 1,
       "4234": 2
     },
-    "minSkill": 0,
+    "minSkill": 125,
     "icon": "inv_misc_throwingball_01",
     "url": "https://www.wowhead.com/forever/spell=23190",
     "produces": {
@@ -5895,8 +5895,8 @@
     "name": "Heavy Timbermaw Belt",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 290,
+      "orange": 265,
+      "yellow": 285,
       "green": 295,
       "gray": 305
     },
@@ -5906,7 +5906,7 @@
       "12803": 3,
       "14341": 1
     },
-    "minSkill": 0,
+    "minSkill": 265,
     "icon": "inv_belt_16",
     "url": "https://www.wowhead.com/forever/spell=23628",
     "produces": {
@@ -5925,7 +5925,7 @@
     "name": "Heavy Timbermaw Boots",
     "quality": 3,
     "difficulty": {
-      "orange": 300,
+      "orange": 295,
       "yellow": 300,
       "green": 310,
       "gray": 320
@@ -5936,7 +5936,7 @@
       "12803": 6,
       "14341": 1
     },
-    "minSkill": 300,
+    "minSkill": 295,
     "icon": "inv_boots_chain_10",
     "url": "https://www.wowhead.com/forever/spell=23629",
     "produces": {
@@ -6048,7 +6048,7 @@
     "name": "Golden Mantle of the Dawn",
     "quality": 3,
     "difficulty": {
-      "orange": 300,
+      "orange": 295,
       "yellow": 315,
       "green": 325,
       "gray": 335
@@ -6060,7 +6060,7 @@
       "14341": 2,
       "15407": 2
     },
-    "minSkill": 300,
+    "minSkill": 295,
     "icon": "inv_shoulder_26",
     "url": "https://www.wowhead.com/forever/spell=23706",
     "produces": {
@@ -6352,7 +6352,7 @@
     "name": "Blue Dragonscale Leggings",
     "quality": 3,
     "difficulty": {
-      "orange": 300,
+      "orange": 290,
       "yellow": 310,
       "green": 320,
       "gray": 330
@@ -6363,7 +6363,7 @@
       "15407": 2,
       "15415": 36
     },
-    "minSkill": 300,
+    "minSkill": 290,
     "icon": "inv_pants_mail_15",
     "url": "https://www.wowhead.com/forever/spell=24654",
     "produces": {
@@ -6381,8 +6381,8 @@
     "name": "Green Dragonscale Gauntlets",
     "quality": 3,
     "difficulty": {
-      "orange": 0,
-      "yellow": 280,
+      "orange": 255,
+      "yellow": 275,
       "green": 285,
       "gray": 295
     },
@@ -6392,7 +6392,7 @@
       "15407": 1,
       "15412": 30
     },
-    "minSkill": 0,
+    "minSkill": 255,
     "icon": "inv_gauntlets_12",
     "url": "https://www.wowhead.com/forever/spell=24655",
     "produces": {
@@ -7537,7 +7537,7 @@
       "gray": 290
     },
     "materials": {
-      "7070": 8,
+      "7070": 3,
       "8170": 12,
       "8172": 4,
       "8343": 2,
@@ -7569,7 +7569,7 @@
       "gray": 290
     },
     "materials": {
-      "7069": 8,
+      "7069": 3,
       "8170": 12,
       "8172": 4,
       "8343": 2,
@@ -7660,7 +7660,7 @@
     },
     "materials": {
       "4304": 16,
-      "7070": 4,
+      "7070": 2,
       "8172": 2
     },
     "minSkill": 250,
@@ -7689,7 +7689,7 @@
     },
     "materials": {
       "4304": 16,
-      "7069": 4,
+      "7069": 2,
       "8172": 2
     },
     "minSkill": 250,
@@ -7900,7 +7900,7 @@
     },
     "materials": {
       "4304": 16,
-      "7070": 6,
+      "7070": 2,
       "8172": 2,
       "8343": 2,
       "249427": 4,
@@ -7932,7 +7932,7 @@
     },
     "materials": {
       "4304": 16,
-      "7069": 6,
+      "7069": 2,
       "8172": 2,
       "8343": 2,
       "249427": 4,
@@ -8087,7 +8087,7 @@
     "materials": {
       "4236": 4,
       "4304": 12,
-      "7070": 4,
+      "7070": 1,
       "8343": 2,
       "249427": 3,
       "249428": 6
@@ -8119,7 +8119,7 @@
     "materials": {
       "4236": 4,
       "4304": 12,
-      "7069": 4,
+      "7069": 1,
       "8343": 2,
       "249427": 3,
       "249428": 6
@@ -8216,7 +8216,7 @@
       "4236": 3,
       "4291": 2,
       "4304": 10,
-      "7070": 3,
+      "7070": 1,
       "249427": 2,
       "249428": 4
     },
@@ -8248,7 +8248,7 @@
       "4236": 3,
       "4291": 2,
       "4304": 10,
-      "7069": 3,
+      "7069": 1,
       "249427": 2,
       "249428": 4
     },
@@ -9003,7 +9003,7 @@
       "gray": 290
     },
     "materials": {
-      "7070": 8,
+      "7070": 3,
       "8170": 12,
       "8172": 4,
       "8343": 2,
@@ -9035,7 +9035,7 @@
       "gray": 290
     },
     "materials": {
-      "7067": 8,
+      "7067": 3,
       "8170": 12,
       "8172": 4,
       "8343": 2,
@@ -9161,7 +9161,7 @@
     },
     "materials": {
       "4304": 16,
-      "7070": 4,
+      "7070": 2,
       "8172": 2
     },
     "minSkill": 250,
@@ -9190,7 +9190,7 @@
     },
     "materials": {
       "4304": 16,
-      "7067": 4,
+      "7067": 2,
       "8172": 2
     },
     "minSkill": 250,
@@ -9367,7 +9367,7 @@
     },
     "materials": {
       "4304": 16,
-      "7070": 6,
+      "7070": 2,
       "8172": 2,
       "8343": 2,
       "249427": 4,
@@ -9399,7 +9399,7 @@
     },
     "materials": {
       "4304": 16,
-      "7067": 6,
+      "7067": 2,
       "8172": 2,
       "8343": 2,
       "249427": 4,
@@ -9586,7 +9586,7 @@
     "materials": {
       "4236": 4,
       "4304": 12,
-      "7070": 4,
+      "7070": 2,
       "8343": 2,
       "249427": 3,
       "249428": 6
@@ -9618,7 +9618,7 @@
     "materials": {
       "4236": 4,
       "4304": 12,
-      "7067": 4,
+      "7067": 2,
       "8343": 2,
       "249427": 3,
       "249428": 6
@@ -9747,7 +9747,7 @@
       "4236": 3,
       "4291": 2,
       "4304": 10,
-      "7070": 3,
+      "7070": 1,
       "249427": 2,
       "249428": 4
     },
@@ -9779,7 +9779,7 @@
       "4236": 3,
       "4291": 2,
       "4304": 10,
-      "7067": 3,
+      "7067": 1,
       "249427": 2,
       "249428": 4
     },
@@ -10052,7 +10052,7 @@
       "4234": 16,
       "4236": 2,
       "4291": 2,
-      "7070": 2,
+      "7070": 1,
       "249427": 1,
       "249428": 2
     },
@@ -10116,7 +10116,7 @@
       "4234": 16,
       "4236": 2,
       "4291": 2,
-      "7067": 2,
+      "7067": 1,
       "249427": 1,
       "249428": 2
     },
@@ -10148,7 +10148,7 @@
       "4234": 16,
       "4236": 2,
       "4291": 2,
-      "7069": 2,
+      "7069": 1,
       "249427": 1,
       "249428": 2
     },
@@ -10536,7 +10536,7 @@
       "2319": 12,
       "2321": 3,
       "4233": 4,
-      "249409": 8,
+      "249409": 1,
       "249427": 8
     },
     "minSkill": 125,
@@ -10567,7 +10567,7 @@
       "2319": 12,
       "2321": 3,
       "4233": 4,
-      "249410": 8,
+      "249410": 4,
       "249427": 8
     },
     "minSkill": 125,
@@ -10719,7 +10719,7 @@
     "materials": {
       "2319": 12,
       "4233": 2,
-      "249409": 3
+      "249409": 1
     },
     "minSkill": 125,
     "icon": "inv_helmet_30",
@@ -10954,7 +10954,7 @@
       "2319": 10,
       "2321": 3,
       "4233": 3,
-      "249409": 6,
+      "249409": 1,
       "249427": 6
     },
     "minSkill": 110,
@@ -10985,7 +10985,7 @@
       "2319": 10,
       "2321": 3,
       "4233": 3,
-      "249410": 6,
+      "249410": 3,
       "249427": 6
     },
     "minSkill": 110,
@@ -11169,7 +11169,7 @@
       "2319": 8,
       "2321": 2,
       "4233": 2,
-      "249409": 4,
+      "249409": 1,
       "249427": 4
     },
     "minSkill": 100,
@@ -11200,7 +11200,7 @@
       "2319": 8,
       "2321": 2,
       "4233": 2,
-      "249410": 4,
+      "249410": 2,
       "249427": 4
     },
     "minSkill": 100,
@@ -11352,7 +11352,7 @@
     "materials": {
       "2319": 8,
       "4231": 4,
-      "249409": 2
+      "249409": 1
     },
     "minSkill": 100,
     "icon": "inv_pants_10",
@@ -11529,7 +11529,7 @@
       "2318": 14,
       "2321": 1,
       "4231": 4,
-      "249409": 3,
+      "249409": 1,
       "249427": 3
     },
     "minSkill": 85,
@@ -11560,7 +11560,7 @@
       "2318": 14,
       "2321": 1,
       "4231": 4,
-      "249410": 3,
+      "249410": 2,
       "249427": 3
     },
     "minSkill": 85,
@@ -11773,7 +11773,7 @@
       "2318": 12,
       "2321": 1,
       "4231": 3,
-      "249409": 2,
+      "249409": 1,
       "249427": 2
     },
     "minSkill": 75,
@@ -11804,7 +11804,7 @@
       "2318": 12,
       "2321": 1,
       "4231": 3,
-      "249410": 2,
+      "249410": 1,
       "249427": 2
     },
     "minSkill": 75,
