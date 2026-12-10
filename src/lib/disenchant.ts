@@ -2,13 +2,35 @@ import type { PriceMap } from "./types";
 import type { MaterialInfo } from "./types";
 import { materialInfoMap } from "./materialsLoader";
 
-/** TBC disenchant outcome: { itemId, chance, minQty, maxQty } */
+/** Disenchant outcome: { itemId, chance, minQty, maxQty } */
 export type DisenchantOutcome = {
   itemId: number;
   chance: number;
   minQty: number;
   maxQty: number;
+  /** Chance that a roll of maxQty gives one more (Arcane Salvager). */
+  bonusChance?: number;
 };
+
+/**
+ * WoW Forever's Arcane Salvager gives Boosted Disenchanting. Players report that when a green item's disenchant
+ * rolls the highest amount of a material, the buff sometimes adds one more. Lower rolls and single guaranteed
+ * results (blues, epics) are unchanged. Blizzard has not published the chance. 50% matches the reported
+ * +10% to +20% materials from low-level greens and "extra dust every 3 or 4 disenchants".
+ */
+export const ARCANE_SALVAGER_BONUS_CHANCE = 0.5;
+
+/** Expected amount from one outcome when it is rolled. Amounts min..max are equally likely. */
+export function expectedOutcomeQty(outcome: DisenchantOutcome): number {
+  const span = outcome.maxQty - outcome.minQty + 1;
+  return (outcome.minQty + outcome.maxQty) / 2 + (outcome.bonusChance ?? 0) / span;
+}
+
+/** Amount label such as "1–2", or "1–2 (+1)" when the top roll can gain one. */
+export function outcomeQtyLabel(outcome: DisenchantOutcome): string {
+  const range = outcome.minQty === outcome.maxQty ? `${outcome.minQty}` : `${outcome.minQty}–${outcome.maxQty}`;
+  return outcome.bonusChance ? `${range} (+1)` : range;
+}
 
 // Vanilla/low-level disenchant material IDs (ilvl 1-65 greens)
 const VANILLA_DUST = [
@@ -140,11 +162,27 @@ export function resolveDisenchantItem(
  * slot: optional slot string - used to infer class when itemClass is empty (e.g. armor with class: "")
  * itemId: optional - if in NON_DISENCHANTABLE_ITEM_IDS (keys, etc.), returns [] even when class/slot suggest disenchant
  * materialInfo: the active version's item list. TBC reagents are used only when that list includes them.
+ * salvager: Arcane Salvager is up, so green results can roll one extra on their highest amount.
  */
 export function getDisenchantOutcomes(
   itemLevel: number,
   quality: number,
   isWeapon: boolean,
+  itemClass?: string | number,
+  slot?: string,
+  itemId?: number,
+  materialInfo?: Record<number, MaterialInfo>,
+  salvager = false
+): DisenchantOutcome[] {
+  const outcomes = baseDisenchantOutcomes(itemLevel, quality, itemClass, slot, itemId, materialInfo);
+  // Only results with several possible outcomes, which means greens, are boosted.
+  if (!salvager || outcomes.length < 2) return outcomes;
+  return outcomes.map((outcome) => ({ ...outcome, bonusChance: ARCANE_SALVAGER_BONUS_CHANCE }));
+}
+
+function baseDisenchantOutcomes(
+  itemLevel: number,
+  quality: number,
   itemClass?: string | number,
   slot?: string,
   itemId?: number,
@@ -248,13 +286,13 @@ export function getExpectedDisenchantValue(
   useMarketValue: boolean,
   itemClass?: string | number,
   slot?: string,
-  itemId?: number
+  itemId?: number,
+  salvager = false
 ): number {
-  const outcomes = getDisenchantOutcomes(itemLevel, quality, isWeapon, itemClass, slot, itemId, materialInfo);
+  const outcomes = getDisenchantOutcomes(itemLevel, quality, isWeapon, itemClass, slot, itemId, materialInfo, salvager);
   let total = 0;
   for (const o of outcomes) {
-    const avgQty = (o.minQty + o.maxQty) / 2;
-    total += o.chance * avgQty * disenchantMaterialValue(o.itemId, prices, useMarketValue);
+    total += o.chance * expectedOutcomeQty(o) * disenchantMaterialValue(o.itemId, prices, useMarketValue);
   }
   return total;
 }

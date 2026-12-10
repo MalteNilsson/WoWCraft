@@ -192,7 +192,12 @@ export function recipePurchase(recipe: Recipe): { itemId: number; quantity: numb
   return { itemId: recipeItemId, quantity: 1 };
 }
 
-export type PriceSourcing = 'cost' | 'cost-vendor' | 'disenchant' | 'auction-house';
+/** 'disenchant-salvager' is Disenchant mode with the Arcane Salvager buff. The planner never shows it as a separate mode. */
+export type PriceSourcing = 'cost' | 'cost-vendor' | 'disenchant' | 'disenchant-salvager' | 'auction-house';
+
+export function isDisenchantSourcing(priceSourcing: PriceSourcing | string): boolean {
+  return priceSourcing === 'disenchant' || priceSourcing === 'disenchant-salvager';
+}
 
 /** Total copper cost to craft the recipe once */
 export function craftCost(
@@ -280,14 +285,14 @@ export function craftCost(
   // disenchant: subtract expected disenchant value of crafted output (can be negative = profit)
   // Fall back to vendor sell price for items that cannot be disenchanted
   // Enchanting outputs cannot be disenchanted
-  if (priceSourcing === 'disenchant' && recipe.produces?.id && profession !== 'Enchanting') {
+  if (isDisenchantSourcing(priceSourcing) && recipe.produces?.id && profession !== 'Enchanting') {
     const outputItemId = recipe.produces.id;
     const outputQty = recipe.produces?.quantity ?? 1;
     const info = materialInfo[outputItemId];
     const disenchantItem = resolveDisenchantItem(outputItemId, materialInfo);
     const quality = recipe.quality ?? info?.quality ?? 1;
     const isWeapon = disenchantItem.itemClass === '2';
-    const deValuePerItem = getExpectedDisenchantValue(disenchantItem.itemLevel, quality, isWeapon, prices, materialInfo, useMarketValue, disenchantItem.itemClass, disenchantItem.slot, outputItemId);
+    const deValuePerItem = getExpectedDisenchantValue(disenchantItem.itemLevel, quality, isWeapon, prices, materialInfo, useMarketValue, disenchantItem.itemClass, disenchantItem.slot, outputItemId, priceSourcing === 'disenchant-salvager');
     const outputSellPrice = materialInfo[outputItemId]?.sellPrice ?? 0;
     const valuePerItem = deValuePerItem > 0 ? deValuePerItem : outputSellPrice;
     totalCost -= valuePerItem * outputQty;

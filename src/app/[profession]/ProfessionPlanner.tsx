@@ -42,14 +42,14 @@ import { auctionatorListName, auctionatorShoppingList, copyText, tsmGroupImport,
 import { getEffectiveMinSkill, isRecipeObtainable, isBopMobDropRecipe, isBopRecipeItem, isCurrencyRecipe, isWrongFactionRecipe, currencyCostLabel } from '@/lib/recipeCalc';
 import { getRegionIdForRealm, buildRegionSaleRateMap } from '@/lib/regionDataLoader';
 import { ENCHANTING_ROD_SPELL_IDS, ENCHANTING_ROD_PRODUCT_ITEM_IDS, ENGINEERING_TOOL_SPELL_IDS, ENGINEERING_TOOL_PRODUCT_ITEM_IDS } from '@/lib/rodConstants';
-import { expectedSkillUps, craftCost as calculateCraftCost, getItemCost, buildMaterialTree, expectedCraftsBetween, normalizeSuccessMargin, getRecipeCost, materialBuySource, materialUnitCost, purchasedLeaves, recipePurchase, type PriceSourcing } from '@/lib/recipeCalc';
+import { expectedSkillUps, craftCost as calculateCraftCost, getItemCost, buildMaterialTree, expectedCraftsBetween, normalizeSuccessMargin, getRecipeCost, materialBuySource, materialUnitCost, purchasedLeaves, recipePurchase, isDisenchantSourcing, type PriceSourcing } from '@/lib/recipeCalc';
 import { toPriceMap }      from '@/lib/pricing';
 import { Range, getTrackBackground } from 'react-range';
 import Fuse from 'fuse.js';
 import { Listbox } from '@headlessui/react';
 import { materialInfoMap } from '@/lib/materialsLoader';
 import { FormatMoney } from '@/lib/utils';
-import { disenchantMaterialValue, getDisenchantOutcomes, getExpectedDisenchantValue, resolveDisenchantItem } from '@/lib/disenchant';
+import { disenchantMaterialValue, expectedOutcomeQty, getDisenchantOutcomes, getExpectedDisenchantValue, outcomeQtyLabel, resolveDisenchantItem } from '@/lib/disenchant';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useDebounce } from 'use-debounce';
 import { useRouter, useParams, useSearchParams } from 'next/navigation';
@@ -86,6 +86,7 @@ const REQUIRE_STATIONS_COOKIE = 'wowcraft-require-stations';
 const SPECIALIZATIONS_COOKIE = 'wowcraft-specializations';
 const WORKING_OVERTIME_COOKIE = 'wowcraft-working-overtime';
 const SUCCESS_MARGIN_COOKIE = 'wowcraft-success-margin';
+const ARCANE_SALVAGER_COOKIE = 'wowcraft-arcane-salvager';
 const REALM_COOKIE = 'wowcraft-realm';
 const FACTION_COOKIE = 'wowcraft-faction';
 const PRICE_SOURCE_COOKIE = 'wowcraft-price-sourcing';
@@ -134,6 +135,15 @@ function readRequireStations(): boolean {
 
 function writeRequireStations(required: boolean) {
   document.cookie = `${REQUIRE_STATIONS_COOKIE}=${required ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
+}
+
+function readArcaneSalvager(): boolean {
+  if (typeof document === 'undefined') return false;
+  return document.cookie.match(new RegExp(`(?:^|; )${ARCANE_SALVAGER_COOKIE}=([^;]*)`))?.[1] === '1';
+}
+
+function writeArcaneSalvager(enabled: boolean) {
+  document.cookie = `${ARCANE_SALVAGER_COOKIE}=${enabled ? '1' : '0'}; Path=/; Max-Age=31536000; SameSite=Lax`;
 }
 
 function readWorkingOvertime(): number {
@@ -463,6 +473,8 @@ function AdvancedSettingsControls({
   onRequireCraftingStations,
   workingOvertime,
   onWorkingOvertime,
+  arcaneSalvager,
+  onArcaneSalvager,
   minSaleRatePercent,
   onMinSaleRate,
   minSkillChancePercent,
@@ -491,6 +503,8 @@ function AdvancedSettingsControls({
   onRequireCraftingStations: (enabled: boolean) => void;
   workingOvertime: number;
   onWorkingOvertime: (rank: number) => void;
+  arcaneSalvager: boolean;
+  onArcaneSalvager: (enabled: boolean) => void;
   minSaleRatePercent: number;
   onMinSaleRate: (percent: number) => void;
   minSkillChancePercent: number;
@@ -575,6 +589,17 @@ function AdvancedSettingsControls({
         countsOvertime={accentOn}
       />
     </SettingsSection>,
+    ...(accentOn ? [
+      <SettingsSection key="disenchant" title="Disenchanting" accentClass={accentClass}>
+        <SettingsToggle
+          label="Arcane Salvager"
+          hint="Disenchant green items next to an Arcane Salvager. When a material rolls its highest amount, there is an estimated 50% chance of one more. Blue and epic results do not change."
+          enabled={arcaneSalvager}
+          onChange={onArcaneSalvager}
+          accentOn={accentOn}
+        />
+      </SettingsSection>,
+    ] : []),
     <SettingsSection key="auction" title="Auction House" accentClass={accentClass}>
       <MinimumSaleRateSlider percent={minSaleRatePercent} onChange={onMinSaleRate} accent={accent} />
     </SettingsSection>,
@@ -619,7 +644,7 @@ function AdvancedSettingsControls({
       observer.disconnect();
       window.removeEventListener('resize', measure);
     };
-  }, [accentOn, craftReagents, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
+  }, [accentOn, arcaneSalvager, craftReagents, extraProfessionOptions, hideBopRecipeItems, minSaleRatePercent, minSkillChancePercent, onWideChange, successMarginPercent, workingOvertime]);
 
   const sections = renderSections();
   const left = wide ? sections.slice(0, splitAfter) : sections;
@@ -1164,6 +1189,7 @@ function CraftValuePanel({
   includeRecipeCost,
   expCrafts,
   version,
+  salvager,
 }: {
   recipe: Recipe;
   prices: PriceMap;
@@ -1176,6 +1202,8 @@ function CraftValuePanel({
   includeRecipeCost: boolean;
   expCrafts: number;
   version: string;
+  /** Arcane Salvager is up for the disenchant breakdown. */
+  salvager: boolean;
 }) {
   const materialPerCraft = calculateCraftCost(recipe, prices, materialInfo, false, false, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds, 'cost', profession);
   const materialRange = materialPerCraft * expCrafts;
@@ -1210,6 +1238,7 @@ function CraftValuePanel({
       disenchantItem.slot,
       output.id,
       materialInfo,
+      salvager,
     );
     const perItem = getExpectedDisenchantValue(
       disenchantItem.itemLevel,
@@ -1221,6 +1250,7 @@ function CraftValuePanel({
       disenchantItem.itemClass,
       disenchantItem.slot,
       output.id,
+      salvager,
     );
     disenchantPerCraft = perItem * outputQty;
   }
@@ -1297,12 +1327,11 @@ function CraftValuePanel({
                         </thead>
                         <tbody>
                           {disenchantOutcomes.map((outcome, index) => {
-                            const averageQty = (outcome.minQty + outcome.maxQty) / 2;
-                            const expectedQty = outcome.chance * averageQty * outputQty * expCrafts;
+                            const expectedQty = outcome.chance * expectedOutcomeQty(outcome) * outputQty * expCrafts;
                             const price = disenchantMaterialValue(outcome.itemId, prices, useMarketValue);
                             const matName = materialInfo[outcome.itemId]?.name ?? `Item ${outcome.itemId}`;
                             const matQuality = materialInfo[outcome.itemId]?.quality ?? 1;
-                            const qtyRange = outcome.minQty === outcome.maxQty ? `${outcome.minQty}` : `${outcome.minQty}–${outcome.maxQty}`;
+                            const qtyRange = outcomeQtyLabel(outcome);
                             return (
                               <tr key={`${outcome.itemId}-${index}`} className="border-t border-white/[0.06]">
                                 <td className="px-3 py-2">
@@ -2118,7 +2147,7 @@ export default function ProfessionPlanner() {
   const [craftReagents, setCraftReagents] = useState(false);
   const [extraProfessions, setExtraProfessions] = useState<string[]>([]);
   const optimizeSubCrafting = craftReagents;
-  const [priceSourcing, setPriceSourcing] = useState<PriceMode>(() => parsePriceMode(searchParams.get('price')) ?? 'cost');
+  const [priceMode, setPriceSourcing] = useState<PriceMode>(() => parsePriceMode(searchParams.get('price')) ?? 'cost');
   const [showAuctionHouseDisclaimer, setShowAuctionHouseDisclaimer] = useState(false);
   const [auctionHouseDisclaimerAcked, setAuctionHouseDisclaimerAcked] = useState(false);
 
@@ -2175,6 +2204,10 @@ export default function ProfessionPlanner() {
   const minSkillUpChance = minSkillChancePercent / 100;
   const saleRateAccent = selectedVersion === 'Forever' ? '#1fb5f7' : '#eab308';
   const workingOvertimeRank = selectedVersion === 'Forever' ? workingOvertime : 0;
+  const [arcaneSalvager, setArcaneSalvager] = useState(false);
+  // Arcane Salvager is a WoW Forever camp feature.
+  const salvagerActive = selectedVersion === 'Forever' && arcaneSalvager;
+  const priceSourcing: PriceSourcing = priceMode === 'disenchant' && salvagerActive ? 'disenchant-salvager' : priceMode;
 
   useEffect(() => {
     setMinSaleRatePercent(readMinSaleRatePercent());
@@ -2189,6 +2222,7 @@ export default function ProfessionPlanner() {
     setSpecializations(readSpecializations());
     setRequireCraftingStations(readRequireStations());
     setWorkingOvertime(readWorkingOvertime());
+    setArcaneSalvager(readArcaneSalvager());
     setSuccessMarginPercent(readSuccessMarginPercent());
     const storedPreferences = readRecipePreferences();
     setRecipePreferences(storedPreferences.pairs);
@@ -2260,6 +2294,11 @@ export default function ProfessionPlanner() {
     writeWorkingOvertime(next);
   }, []);
 
+  const updateArcaneSalvager = useCallback((enabled: boolean) => {
+    setArcaneSalvager(enabled);
+    writeArcaneSalvager(enabled);
+  }, []);
+
   const updateMinSaleRate = useCallback((percent: number) => {
     const next = Math.min(100, Math.max(0, Math.round(percent)));
     setMinSaleRatePercent(next);
@@ -2302,10 +2341,11 @@ export default function ProfessionPlanner() {
     updateHideBopRecipes(true);
     updateRequireStations(true);
     updateWorkingOvertime(0);
+    updateArcaneSalvager(false);
     updateMinSkillChance(DEFAULT_MIN_SKILL_CHANCE_PERCENT);
     updateSuccessMargin(0);
     updateMinSaleRate(DEFAULT_MIN_SALE_RATE_PERCENT);
-  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateRequireStations, updateWorkingOvertime, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
+  }, [updateCraftReagents, updateExtraProfessions, updateHideBopRecipes, updateRequireStations, updateWorkingOvertime, updateArcaneSalvager, updateMinSkillChance, updateSuccessMargin, updateMinSaleRate]);
   const [shouldBlur, setShouldBlur] = useState(false);
   const [isBlurComplete, setIsBlurComplete] = useState(true);
   const blurTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -2465,7 +2505,7 @@ export default function ProfessionPlanner() {
   }, [urlFaction]);
 
   // Helper function to build URL with all parameters
-  const buildUrlWithParams = (profession: string, skill: number, target: number, version: string, realm: string, faction: string, price: PriceMode = priceSourcing) => {
+  const buildUrlWithParams = (profession: string, skill: number, target: number, version: string, realm: string, faction: string, price: PriceMode = priceMode) => {
     const params = new URLSearchParams();
     if (skill > 1) params.set('skill', skill.toString());
     const maxSkillForVersion = getMaxSkill(version);
@@ -2488,10 +2528,10 @@ export default function ProfessionPlanner() {
     const version = overrides?.version ?? selectedVersion;
     const skill = overrides?.skill ?? committedSkill;
     const target = overrides?.target ?? committedTarget;
-    const price = overrides?.price ?? priceSourcing;
+    const price = overrides?.price ?? priceMode;
     const newUrl = buildUrlWithParams(selectedProfession, skill, target, version, realm, faction, price);
     router.push(newUrl, { scroll: false });
-  }, [selectedProfession, committedSkill, committedTarget, selectedRealm, selectedFaction, selectedVersion, priceSourcing, router]);
+  }, [selectedProfession, committedSkill, committedTarget, selectedRealm, selectedFaction, selectedVersion, priceMode, router]);
   
   // Track recent user-initiated changes to prevent URL effects from overwriting them
   // We track the timestamp of any recent change, not the specific value
@@ -3151,9 +3191,9 @@ export default function ProfessionPlanner() {
     return out;
   }, [selected, expCrafts, prices, useMarketValue, optimizeSubCrafting, currentProfessionRecipeIds]);
 
-  const priceSourceName = priceSourcing === 'cost-vendor'
+  const priceSourceName = priceMode === 'cost-vendor'
     ? 'Vendor value'
-    : priceSourcing === 'disenchant'
+    : priceMode === 'disenchant'
       ? 'Disenchant value'
       : priceSourcing === 'auction-house'
         ? 'Auction House'
@@ -3176,13 +3216,14 @@ export default function ProfessionPlanner() {
         ? (entry?.marketValue ?? entry?.minBuyout ?? 0)
         : (entry?.minBuyout ?? entry?.marketValue ?? 0);
       perCraftReturn = each * outputQty;
-    } else if (output && priceSourcing === 'disenchant') {
+    } else if (output && isDisenchantSourcing(priceSourcing)) {
       const item = resolveDisenchantItem(output.id, materialInfo);
       const quality = selected.quality ?? materialInfo[output.id]?.quality ?? 1;
       const isWeapon = item.itemClass === '2';
-      const outcomes = getDisenchantOutcomes(item.itemLevel, quality, isWeapon, item.itemClass, item.slot, output.id, materialInfo);
+      const salvager = priceSourcing === 'disenchant-salvager';
+      const outcomes = getDisenchantOutcomes(item.itemLevel, quality, isWeapon, item.itemClass, item.slot, output.id, materialInfo, salvager);
       if (outcomes.length > 0) {
-        perCraftReturn = getExpectedDisenchantValue(item.itemLevel, quality, isWeapon, prices, materialInfo, useMarketValue, item.itemClass, item.slot, output.id) * outputQty;
+        perCraftReturn = getExpectedDisenchantValue(item.itemLevel, quality, isWeapon, prices, materialInfo, useMarketValue, item.itemClass, item.slot, output.id, salvager) * outputQty;
       }
     }
     const spend = materialPerCraft * expCrafts + (Number.isFinite(recipeCost) ? recipeCost : 0);
@@ -3429,21 +3470,21 @@ const renderXTick = selected
       const recent = Date.now() - recentUserChangeTimestampRef.current < 1000;
       if (!recent) {
         writeCookieValue(PRICE_SOURCE_COOKIE, fromUrl);
-        if (fromUrl !== priceSourcing) setPriceSourcing(fromUrl);
+        if (fromUrl !== priceMode) setPriceSourcing(fromUrl);
       }
     }
-  }, [urlPrice, priceSourcing]);
+  }, [urlPrice, priceMode]);
 
   useEffect(() => {
     if (!priceChangeReady.current) {
       priceChangeReady.current = true;
       return;
     }
-    writeCookieValue(PRICE_SOURCE_COOKIE, priceSourcing);
-    if (urlPrice === priceSourcing) return;
+    writeCookieValue(PRICE_SOURCE_COOKIE, priceMode);
+    if (urlPrice === priceMode) return;
     const recent = Date.now() - recentUserChangeTimestampRef.current < 1000;
-    if (recent) updateUrl({ price: priceSourcing });
-  }, [priceSourcing]);
+    if (recent) updateUrl({ price: priceMode });
+  }, [priceMode]);
 
   // Load prices when realm or faction changes
   useEffect(() => {
@@ -3895,7 +3936,7 @@ const renderXTick = selected
         if (total <= 0) return undefined;
         return { kind: 'auction', copper: money(total) };
       }
-      if (priceSourcing !== 'disenchant' || selectedProfession === 'Enchanting') return undefined;
+      if (!isDisenchantSourcing(priceSourcing) || selectedProfession === 'Enchanting') return undefined;
       const disenchantItem = resolveDisenchantItem(outputId, materialInfo);
       const quality = recipe.quality ?? materialInfo[outputId]?.quality ?? 1;
       const outcomes = getDisenchantOutcomes(
@@ -3906,13 +3947,14 @@ const renderXTick = selected
         disenchantItem.slot,
         outputId,
         materialInfo,
+        priceSourcing === 'disenchant-salvager',
       );
       if (outcomes.length === 0) {
         if (sellEach <= 0) return undefined;
         return { kind: 'vendor', copper: money(sellEach) };
       }
       const items = outcomes.flatMap((outcome) => {
-        const expected = outcome.chance * ((outcome.minQty + outcome.maxQty) / 2) * outputQty;
+        const expected = outcome.chance * expectedOutcomeQty(outcome) * outputQty;
         if (!Number.isFinite(expected) || expected <= 0) return [];
         const unit = disenchantMaterialValue(outcome.itemId, prices, useMarketValue);
         return [{
@@ -4207,6 +4249,8 @@ const renderXTick = selected
                             onRequireCraftingStations={updateRequireStations}
                             workingOvertime={workingOvertime}
                             onWorkingOvertime={updateWorkingOvertime}
+                            arcaneSalvager={arcaneSalvager}
+                            onArcaneSalvager={updateArcaneSalvager}
                             minSaleRatePercent={minSaleRatePercent}
                             onMinSaleRate={updateMinSaleRate}
                             minSkillChancePercent={minSkillChancePercent}
@@ -4262,6 +4306,8 @@ const renderXTick = selected
                                   onRequireCraftingStations={updateRequireStations}
                                   workingOvertime={workingOvertime}
                                   onWorkingOvertime={updateWorkingOvertime}
+                                  arcaneSalvager={arcaneSalvager}
+                                  onArcaneSalvager={updateArcaneSalvager}
                                   minSaleRatePercent={minSaleRatePercent}
                                   onMinSaleRate={updateMinSaleRate}
                                   minSkillChancePercent={minSkillChancePercent}
@@ -4425,7 +4471,7 @@ const renderXTick = selected
                   recentUserChangeTimestampRef.current = Date.now();
                   updateUrl({ target: boundedTarget });
                 }}
-                priceMode={priceSourcing}
+                priceMode={priceMode}
                 onPriceMode={(mode) => {
                   if (mode === 'auction-house') handleAuctionHouseClick();
                   else {
@@ -4884,7 +4930,7 @@ const renderXTick = selected
                 <button
                   onClick={() => { recentUserChangeTimestampRef.current = Date.now(); setPriceSourcing('cost'); }}
                   className={`px-1 py-0.5 desktop-layout:px-2 desktop-layout:py-1 text-[10px] desktop-layout:text-xs rounded transition-all duration-200 border relative group flex-1 min-w-0 ${
-                    priceSourcing === 'cost'
+                    priceMode === 'cost'
                       ? `${versionSelectedClass(selectedVersion)} text-neutral-900 font-semibold shadow-sm`
                       : 'bg-neutral-800 text-neutral-300 hover:bg-neutral-700 border-neutral-700 hover:border-neutral-600'
                   }`}
@@ -4900,7 +4946,7 @@ const renderXTick = selected
                 <button
                   onClick={() => { recentUserChangeTimestampRef.current = Date.now(); setPriceSourcing('cost-vendor'); }}
                   className={`px-1 py-0.5 desktop-layout:px-2 desktop-layout:py-1 text-[10px] desktop-layout:text-xs rounded transition-all duration-200 border relative group flex-1 min-w-0 ${
-                    priceSourcing === 'cost-vendor'
+                    priceMode === 'cost-vendor'
                       ? `${versionSelectedClass(selectedVersion)} text-neutral-900 font-semibold shadow-sm`
                       : 'bg-neutral-800 text-neutral-300 hover:bg-neutral-700 border-neutral-700 hover:border-neutral-600'
                   }`}
@@ -4916,7 +4962,7 @@ const renderXTick = selected
                 <button
                   onClick={() => { recentUserChangeTimestampRef.current = Date.now(); setPriceSourcing('disenchant'); }}
                   className={`px-1 py-0.5 desktop-layout:px-2 desktop-layout:py-1 text-[10px] desktop-layout:text-xs rounded transition-all duration-200 border relative group flex-1 min-w-0 ${
-                    priceSourcing === 'disenchant'
+                    priceMode === 'disenchant'
                       ? `${versionSelectedClass(selectedVersion)} text-neutral-900 font-semibold shadow-sm`
                       : 'bg-neutral-800 text-neutral-300 hover:bg-neutral-700 border-neutral-700 hover:border-neutral-600'
                   }`}
@@ -4932,7 +4978,7 @@ const renderXTick = selected
                 <button
                   onClick={handleAuctionHouseClick}
                   className={`px-1 py-0.5 desktop-layout:px-2 desktop-layout:py-1 text-[10px] desktop-layout:text-xs rounded transition-all duration-200 border relative group flex-1 min-w-0 ${
-                    priceSourcing === 'auction-house'
+                    priceMode === 'auction-house'
                       ? `${versionSelectedClass(selectedVersion)} text-neutral-900 font-semibold shadow-sm`
                       : 'bg-neutral-800 text-neutral-300 hover:bg-neutral-700 border-neutral-700 hover:border-neutral-600'
                   }`}
@@ -5972,6 +6018,7 @@ const renderXTick = selected
                 includeRecipeCost={includeRecipeCost}
                 expCrafts={expCrafts}
                 version={selectedVersion}
+                salvager={salvagerActive}
               />
 
             </div>
