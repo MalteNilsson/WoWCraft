@@ -4,6 +4,7 @@
 // Without --apply it only reports. With --apply it rewrites materials, output quantity and skill colors
 // of changed recipes in place, so every other field (sources, manual fixes) is kept.
 // Station and tool crafts keep their saved skill colors.
+// Materials listed in src/data/recipes/overrides/<version>.json are kept while Wowhead still shows the old ones.
 
 import fs from 'fs/promises';
 import path from 'path';
@@ -62,6 +63,13 @@ async function main() {
   const files = (await fs.readdir(path.join(RECIPES_DIR, versionDir)))
     .filter((f) => f.endsWith('.json') && !f.endsWith('_items.json') && f !== 'craft-tools.json');
   const professions = files.map((f) => f.replace('.json', ''));
+  let overrides = {};
+  try {
+    overrides = JSON.parse(await fs.readFile(path.join(RECIPES_DIR, 'overrides', `${versionDir}.json`), 'utf8')).recipes ?? {};
+  } catch {
+    // No overrides for this version.
+  }
+  const waiting = [];
 
   const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox'] });
   const report = {};
@@ -88,7 +96,13 @@ async function main() {
         if (!spell) continue;
         const now = live(spell);
         const diff = {};
-        if (!same(sortKeys(recipe.materials || {}), sortKeys(now.materials))) diff.materials = [recipe.materials, now.materials];
+        const override = overrides[recipe.id];
+        if (override && same(sortKeys(override.wowheadBefore), sortKeys(now.materials))) {
+          // Wowhead has not caught up with the announced change yet.
+          waiting.push(`${recipe.id} ${recipe.name}`);
+        } else if (!same(sortKeys(recipe.materials || {}), sortKeys(now.materials))) {
+          diff.materials = [recipe.materials, now.materials];
+        }
         if (recipe.produces && now.quantity != null && recipe.produces.quantity !== now.quantity) diff.quantity = [recipe.produces.quantity, now.quantity];
         // Crafting stations and tools list green equal to gray on Wowhead; the saved colors for those were set by hand.
         const station = now.difficulty.green != null && now.difficulty.green === now.difficulty.gray;
@@ -114,6 +128,10 @@ async function main() {
   } finally {
     await browser.close();
   }
+  if (waiting.length) console.log(`${waiting.length} overridden recipes still show the old materials on Wowhead`);
+  const updated = Object.keys(overrides).length - waiting.length;
+  if (Object.keys(overrides).length && updated > 0) console.log(`${updated} overridden recipes no longer show the old materials on Wowhead. Remove them from the overrides file once they match.`);
+  report.waitingForWowhead = waiting;
   const out = path.join(__dirname, '..', 'data', '.wowhead-cache', `recipe-check-${versionDir}.json`);
   await fs.writeFile(out, JSON.stringify(report, null, 2));
   console.log(`Report: ${out}`);

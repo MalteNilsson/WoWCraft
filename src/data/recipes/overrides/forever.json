@@ -1,0 +1,347 @@
+{
+  "note": "Blizzard changes that Wowhead does not show yet. check_recipe_updates.mjs keeps these while Wowhead still lists wowheadBefore.",
+  "source": "https://www.wowhead.com/forever/news/adjustments-to-wow-forever-consumables-now-live-duration-increases-and-384200",
+  "announced": "2026-12-11",
+  "recipes": {
+    "11476": {
+      "name": "Elixir of Shadow Power",
+      "materials": {
+        "8845": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8845": 3,
+        "8925": 1
+      }
+    },
+    "17552": {
+      "name": "Mighty Rage Potion",
+      "materials": {
+        "8846": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8846": 3,
+        "8925": 1
+      }
+    },
+    "17553": {
+      "name": "Superior Mana Potion",
+      "materials": {
+        "8838": 1,
+        "8839": 1,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8838": 2,
+        "8839": 2,
+        "8925": 1
+      }
+    },
+    "17573": {
+      "name": "Greater Arcane Elixir",
+      "materials": {
+        "8925": 1,
+        "13463": 2,
+        "13465": 1
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13463": 3,
+        "13465": 1
+      }
+    },
+    "17580": {
+      "name": "Major Mana Potion",
+      "materials": {
+        "8925": 1,
+        "13463": 2,
+        "13467": 1
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13463": 3,
+        "13467": 2
+      }
+    },
+    "17635": {
+      "name": "Flask of the Titans",
+      "materials": {
+        "8846": 20,
+        "8925": 1,
+        "13423": 6,
+        "13468": 1
+      },
+      "wowheadBefore": {
+        "8846": 30,
+        "8925": 1,
+        "13423": 10,
+        "13468": 1
+      }
+    },
+    "17636": {
+      "name": "Flask of Distilled Wisdom",
+      "materials": {
+        "8925": 1,
+        "13463": 20,
+        "13467": 6,
+        "13468": 1
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13463": 30,
+        "13467": 10,
+        "13468": 1
+      }
+    },
+    "17637": {
+      "name": "Flask of Supreme Power",
+      "materials": {
+        "8925": 1,
+        "13463": 20,
+        "13465": 6,
+        "13468": 1
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13463": 30,
+        "13465": 10,
+        "13468": 1
+      }
+    },
+    "17638": {
+      "name": "Flask of Chromatic Resistance",
+      "materials": {
+        "8925": 1,
+        "13465": 6,
+        "13467": 20,
+        "13468": 1
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13465": 10,
+        "13467": 30,
+        "13468": 1
+      }
+    },
+    "1244421": {
+      "name": "Distilled Firewater",
+      "materials": {
+        "3372": 1,
+        "3819": 4,
+        "8846": 1
+      },
+      "wowheadBefore": {
+        "3372": 1,
+        "3819": 4,
+        "8846": 2
+      }
+    },
+    "1250777": {
+      "name": "Elixir of Cunning",
+      "materials": {
+        "8846": 1,
+        "8925": 1,
+        "13463": 3
+      },
+      "wowheadBefore": {
+        "8846": 2,
+        "8925": 1,
+        "13463": 3
+      }
+    },
+    "1250778": {
+      "name": "Elixir of the Phalanx",
+      "materials": {
+        "8838": 2,
+        "8925": 1,
+        "13464": 2
+      },
+      "wowheadBefore": {
+        "8838": 4,
+        "8925": 1,
+        "13464": 2
+      }
+    },
+    "1250782": {
+      "name": "Greater Cleric's Elixir",
+      "materials": {
+        "8831": 1,
+        "8836": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8831": 1,
+        "8836": 3,
+        "8925": 1
+      }
+    },
+    "1250784": {
+      "name": "Elixir of Greater Fortitude",
+      "materials": {
+        "8838": 3,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8838": 4,
+        "8925": 1
+      }
+    },
+    "1250785": {
+      "name": "Elixir of Wicked Regeneration",
+      "materials": {
+        "8925": 1,
+        "13463": 1,
+        "13464": 3
+      },
+      "wowheadBefore": {
+        "8925": 1,
+        "13463": 2,
+        "13464": 3
+      }
+    },
+    "1250786": {
+      "name": "Elixir of the Owl",
+      "materials": {
+        "8925": 1,
+        "13463": 3,
+        "13465": 2
+      },
+      "wowheadBefore": {
+        "13463": 4,
+        "13465": 2,
+        "18256": 1
+      }
+    },
+    "1250787": {
+      "name": "Elixir of Sages",
+      "materials": {
+        "8925": 1,
+        "13463": 3,
+        "13464": 2
+      },
+      "wowheadBefore": {
+        "13463": 4,
+        "13464": 2,
+        "18256": 1
+      }
+    },
+    "1250790": {
+      "name": "Greater Mageblood Elixir",
+      "materials": {
+        "8836": 1,
+        "8839": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8836": 2,
+        "8839": 3,
+        "8925": 1
+      }
+    },
+    "1250792": {
+      "name": "Elixir of Nature Power",
+      "materials": {
+        "8838": 1,
+        "8925": 1,
+        "13464": 3
+      },
+      "wowheadBefore": {
+        "8838": 2,
+        "8925": 1,
+        "13464": 4
+      }
+    },
+    "1250796": {
+      "name": "Elixir of Greater Spirit",
+      "materials": {
+        "8831": 2,
+        "8836": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8831": 2,
+        "8836": 3,
+        "8925": 1
+      }
+    },
+    "1250797": {
+      "name": "Elixir of the Whale",
+      "materials": {
+        "8846": 1,
+        "8925": 1,
+        "13463": 2
+      },
+      "wowheadBefore": {
+        "8846": 1,
+        "8925": 1,
+        "13463": 3
+      }
+    },
+    "1250799": {
+      "name": "Elixir of Ferocity",
+      "materials": {
+        "8845": 1,
+        "8846": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8845": 1,
+        "8846": 3,
+        "8925": 1
+      }
+    },
+    "1250800": {
+      "name": "Elixir of the Grizzly",
+      "materials": {
+        "8839": 1,
+        "8846": 2,
+        "8925": 1
+      },
+      "wowheadBefore": {
+        "8839": 1,
+        "8846": 3,
+        "8925": 1
+      }
+    },
+    "1251734": {
+      "name": "Major Spellblasting Potion",
+      "materials": {
+        "8925": 1,
+        "13463": 2,
+        "13465": 1
+      },
+      "wowheadBefore": {
+        "13463": 2,
+        "13465": 1,
+        "18256": 1
+      }
+    },
+    "1251740": {
+      "name": "Major Frenzy Potion",
+      "materials": {
+        "8839": 2,
+        "8925": 1,
+        "13466": 2
+      },
+      "wowheadBefore": {
+        "8839": 2,
+        "13466": 3,
+        "18256": 1
+      }
+    },
+    "1251747": {
+      "name": "Major Mender's Potion",
+      "materials": {
+        "8838": 1,
+        "8925": 1,
+        "13463": 2
+      },
+      "wowheadBefore": {
+        "8838": 1,
+        "13463": 3,
+        "18256": 1
+      }
+    }
+  }
+}
