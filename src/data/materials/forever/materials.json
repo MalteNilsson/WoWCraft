@@ -109,7 +109,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=765/silverleaf",
     "vendorPrice": 40,
-    "sellPrice": 10
+    "sellPrice": 10,
+    "limitedStock": true
   },
   "769": {
     "name": "Chunk of Boar Meat",
@@ -153,7 +154,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=785/mageroyal",
     "vendorPrice": 80,
-    "sellPrice": 20
+    "sellPrice": 20,
+    "limitedStock": true
   },
   "787": {
     "name": "Slitherskin Mackerel",
@@ -209,7 +211,8 @@
       "minCount": 1,
       "maxCount": 1
     },
-    "sellPrice": 75
+    "sellPrice": 75,
+    "limitedStock": true
   },
   "1015": {
     "name": "Lean Wolf Flank",
@@ -409,7 +412,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=2289/scroll-of-strength-ii",
     "vendorPrice": 350,
-    "sellPrice": 87
+    "sellPrice": 87,
+    "limitedStock": true
   },
   "2300": {
     "name": "Embossed Leather Vest",
@@ -708,7 +712,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=2447/peacebloom",
     "vendorPrice": 40,
-    "sellPrice": 10
+    "sellPrice": 10,
+    "limitedStock": true
   },
   "2449": {
     "name": "Earthroot",
@@ -719,7 +724,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=2449/earthroot",
     "vendorPrice": 80,
-    "sellPrice": 20
+    "sellPrice": 20,
+    "limitedStock": true
   },
   "2450": {
     "name": "Briarthorn",
@@ -752,7 +758,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=2453/bruiseweed",
     "vendorPrice": 100,
-    "sellPrice": 25
+    "sellPrice": 25,
+    "limitedStock": true
   },
   "2454": {
     "name": "Elixir of Minor Strength",
@@ -798,7 +805,8 @@
       "maxCount": 1
     },
     "itemLevel": 15,
-    "sellPrice": 10
+    "sellPrice": 10,
+    "limitedStock": true
   },
   "2456": {
     "name": "Minor Rejuvenation Potion",
@@ -1842,7 +1850,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=3013/scroll-of-protection",
     "vendorPrice": 100,
-    "sellPrice": 25
+    "sellPrice": 25,
+    "limitedStock": true
   },
   "3172": {
     "name": "Boar Intestines",
@@ -1945,7 +1954,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=3355/wild-steelbloom",
     "vendorPrice": 200,
-    "sellPrice": 50
+    "sellPrice": 50,
+    "limitedStock": true
   },
   "3356": {
     "name": "Kingsblood",
@@ -1956,7 +1966,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=3356/kingsblood",
     "vendorPrice": 120,
-    "sellPrice": 30
+    "sellPrice": 30,
+    "limitedStock": true
   },
   "3357": {
     "name": "Liferoot",
@@ -1967,7 +1978,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=3357/liferoot",
     "vendorPrice": 300,
-    "sellPrice": 75
+    "sellPrice": 75,
+    "limitedStock": true
   },
   "3358": {
     "name": "Khadgar's Whisker",
@@ -1978,7 +1990,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=3358/khadgars-whisker",
     "vendorPrice": 700,
-    "sellPrice": 175
+    "sellPrice": 175,
+    "limitedStock": true
   },
   "3369": {
     "name": "Grave Moss",
@@ -2863,7 +2876,8 @@
       "maxCount": 1
     },
     "itemLevel": 32,
-    "sellPrice": 120
+    "sellPrice": 120,
+    "limitedStock": true
   },
   "3828": {
     "name": "Draught of Detect Lesser Invisibility",
@@ -4314,7 +4328,8 @@
       "maxCount": 1
     },
     "itemLevel": 5,
-    "sellPrice": 4
+    "sellPrice": 4,
+    "limitedStock": true
   },
   "4358": {
     "name": "Rough Dynamite",
@@ -4393,7 +4408,8 @@
       "maxCount": 1
     },
     "itemLevel": 10,
-    "sellPrice": 120
+    "sellPrice": 120,
+    "limitedStock": true
   },
   "4362": {
     "name": "Rough Boomstick",
@@ -4428,7 +4444,8 @@
       "maxCount": 1
     },
     "itemLevel": 13,
-    "sellPrice": 50
+    "sellPrice": 50,
+    "limitedStock": true
   },
   "4364": {
     "name": "Coarse Blasting Powder",
@@ -4449,7 +4466,8 @@
       "maxCount": 1
     },
     "itemLevel": 15,
-    "sellPrice": 12
+    "sellPrice": 12,
+    "limitedStock": true
   },
   "4365": {
     "name": "Coarse Dynamite",
@@ -4553,7 +4571,8 @@
       "maxCount": 1
     },
     "itemLevel": 21,
-    "sellPrice": 200
+    "sellPrice": 200,
+    "limitedStock": true
   },
   "4372": {
     "name": "Lovingly Crafted Boomstick",
@@ -4656,7 +4675,8 @@
     "link": "https://www.wowhead.com/forever/item=4378/heavy-dynamite",
     "vendorPrice": 1400,
     "itemLevel": 30,
-    "sellPrice": 350
+    "sellPrice": 350,
+    "limitedStock": true
   },
   "4379": {
     "name": "Silver-plated Shotgun",
@@ -4726,7 +4746,8 @@
       "maxCount": 1
     },
     "itemLevel": 29,
-    "sellPrice": 600
+    "sellPrice": 600,
+    "limitedStock": true
   },
   "4383": {
     "name": "Moonsight Rifle",
@@ -4840,7 +4861,8 @@
       "maxCount": 1
     },
     "itemLevel": 34,
-    "sellPrice": 750
+    "sellPrice": 750,
+    "limitedStock": true
   },
   "4390": {
     "name": "Iron Grenade",
@@ -5050,7 +5072,8 @@
       "maxCount": 5
     },
     "itemLevel": 18,
-    "sellPrice": 25
+    "sellPrice": 25,
+    "limitedStock": true
   },
   "4405": {
     "name": "Crude Scope",
@@ -6246,7 +6269,8 @@
     "link": "https://www.wowhead.com/forever/item=6149/greater-mana-potion",
     "vendorPrice": 480,
     "itemLevel": 41,
-    "sellPrice": 120
+    "sellPrice": 120,
+    "limitedStock": true
   },
   "6214": {
     "name": "Heavy Copper Maul",
@@ -6773,7 +6797,8 @@
     "link": "https://www.wowhead.com/forever/item=6533/aquadynamic-fish-attractor",
     "vendorPrice": 250,
     "itemLevel": 30,
-    "sellPrice": 62
+    "sellPrice": 62,
+    "limitedStock": true
   },
   "6657": {
     "name": "Savory Deviate Delight",
@@ -7321,7 +7346,8 @@
       "maxCount": 0
     },
     "itemLevel": 55,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "7077": {
     "name": "Heart of Fire",
@@ -7353,7 +7379,8 @@
       "maxCount": 0
     },
     "itemLevel": 55,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "7079": {
     "name": "Globe of Water",
@@ -7385,7 +7412,8 @@
       "maxCount": 0
     },
     "itemLevel": 55,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "7081": {
     "name": "Breath of Wind",
@@ -7417,7 +7445,8 @@
       "maxCount": 0
     },
     "itemLevel": 55,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "7148": {
     "name": "Goblin Jumper Cables",
@@ -9281,7 +9310,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=8845/ghost-mushroom",
     "vendorPrice": 1500,
-    "sellPrice": 375
+    "sellPrice": 375,
+    "limitedStock": true
   },
   "8846": {
     "name": "Gromsblood",
@@ -9292,7 +9322,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=8846/gromsblood",
     "vendorPrice": 1000,
-    "sellPrice": 250
+    "sellPrice": 250,
+    "limitedStock": true
   },
   "8925": {
     "name": "Crystal Vial",
@@ -9655,7 +9686,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=9260/volatile-rum",
     "vendorPrice": 1600,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "9262": {
     "name": "Black Vitriol",
@@ -11030,7 +11062,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=10938/lesser-magic-essence",
     "vendorPrice": 800,
-    "sellPrice": 1
+    "sellPrice": 1,
+    "limitedStock": true
   },
   "10939": {
     "name": "Greater Magic Essence",
@@ -11061,7 +11094,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=10940/strange-dust",
     "vendorPrice": 800,
-    "sellPrice": 1
+    "sellPrice": 1,
+    "limitedStock": true
   },
   "10978": {
     "name": "Small Glimmering Shard",
@@ -11471,7 +11505,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=11382/blood-of-the-mountain",
     "vendorPrice": 3000,
-    "sellPrice": 750
+    "sellPrice": 750,
+    "limitedStock": true
   },
   "11590": {
     "name": "Mechanical Repair Kit",
@@ -11919,7 +11954,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=12363/arcane-crystal",
     "vendorPrice": 8000,
-    "sellPrice": 2000
+    "sellPrice": 2000,
+    "limitedStock": true
   },
   "12364": {
     "name": "Huge Emerald",
@@ -12948,7 +12984,8 @@
     "link": "https://www.wowhead.com/forever/item=13443/superior-mana-potion",
     "vendorPrice": 1600,
     "itemLevel": 51,
-    "sellPrice": 400
+    "sellPrice": 400,
+    "limitedStock": true
   },
   "13444": {
     "name": "Major Mana Potion",
@@ -13195,7 +13232,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=13468/black-lotus",
     "vendorPrice": 4000,
-    "sellPrice": 1000
+    "sellPrice": 1000,
+    "limitedStock": true
   },
   "13503": {
     "name": "Alchemist's Stone",
@@ -15556,7 +15594,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=17010/fiery-core",
     "vendorPrice": 8000,
-    "sellPrice": 2000
+    "sellPrice": 2000,
+    "limitedStock": true
   },
   "17011": {
     "name": "Lava Core",
@@ -15567,7 +15606,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=17011/lava-core",
     "vendorPrice": 8000,
-    "sellPrice": 2000
+    "sellPrice": 2000,
+    "limitedStock": true
   },
   "17012": {
     "name": "Core Leather",
@@ -15578,7 +15618,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=17012/core-leather",
     "vendorPrice": 4000,
-    "sellPrice": 1000
+    "sellPrice": 1000,
+    "limitedStock": true
   },
   "17013": {
     "name": "Dark Iron Leggings",
@@ -19470,7 +19511,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=248819/fel-crystal",
     "vendorPrice": 12000,
-    "sellPrice": 3000
+    "sellPrice": 3000,
+    "limitedStock": true
   },
   "248820": {
     "name": "Torbernite",
@@ -19481,7 +19523,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=248820/torbernite",
     "vendorPrice": 60000,
-    "sellPrice": 15000
+    "sellPrice": 15000,
+    "limitedStock": true
   },
   "248821": {
     "name": "Demonsage",
@@ -19503,7 +19546,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=248822/death-lotus",
     "vendorPrice": 6000,
-    "sellPrice": 1500
+    "sellPrice": 1500,
+    "limitedStock": true
   },
   "248823": {
     "name": "Marefoil",
@@ -19595,7 +19639,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249274/stranglevine",
     "vendorPrice": 1000,
-    "sellPrice": 250
+    "sellPrice": 250,
+    "limitedStock": true
   },
   "249385": {
     "name": "Brilliant Wand",
@@ -19618,7 +19663,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249391/pyrite",
     "vendorPrice": 400,
-    "sellPrice": 100
+    "sellPrice": 100,
+    "limitedStock": true
   },
   "249392": {
     "name": "Glimmering Staff",
@@ -19713,7 +19759,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249399/frilled-lichen",
     "vendorPrice": 120,
-    "sellPrice": 30
+    "sellPrice": 30,
+    "limitedStock": true
   },
   "249409": {
     "name": "Cerulean Dye",
@@ -19768,7 +19815,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249424/rosecap",
     "vendorPrice": 380,
-    "sellPrice": 95
+    "sellPrice": 95,
+    "limitedStock": true
   },
   "249425": {
     "name": "Bauxite",
@@ -19779,7 +19827,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249425/bauxite",
     "vendorPrice": 1000,
-    "sellPrice": 250
+    "sellPrice": 250,
+    "limitedStock": true
   },
   "249426": {
     "name": "Pitchblende",
@@ -19790,7 +19839,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249426/pitchblende",
     "vendorPrice": 1500,
-    "sellPrice": 375
+    "sellPrice": 375,
+    "limitedStock": true
   },
   "249427": {
     "name": "Pristine Leather",
@@ -19801,7 +19851,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249427/pristine-leather",
     "vendorPrice": 500,
-    "sellPrice": 125
+    "sellPrice": 125,
+    "limitedStock": true
   },
   "249428": {
     "name": "Pristine Hide",
@@ -19812,7 +19863,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249428/pristine-hide",
     "vendorPrice": 1000,
-    "sellPrice": 250
+    "sellPrice": 250,
+    "limitedStock": true
   },
   "249429": {
     "name": "Pristine Scale",
@@ -19823,7 +19875,8 @@
     "slot": "",
     "link": "https://www.wowhead.com/forever/item=249429/pristine-scale",
     "vendorPrice": 1500,
-    "sellPrice": 375
+    "sellPrice": 375,
+    "limitedStock": true
   },
   "249430": {
     "name": "Magenta Dye",

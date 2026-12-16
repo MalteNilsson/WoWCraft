@@ -1538,6 +1538,9 @@ const enrichMaterialData = async (browser) => {
         if (vendorInfo && !vendorInfo.failed) {
           if (!vendorInfo.hasCurrencyPrice) price = null;
           else limitedStock = vendorInfo.limitedStock;
+        } else {
+          // Vendor stock could not be read, so keep the saved flag.
+          limitedStock = materials[id]?.limitedStock === true;
         }
         materials[id] = {
           name,

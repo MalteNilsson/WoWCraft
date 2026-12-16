@@ -260,16 +260,12 @@ function baseDisenchantOutcomes(
   return [];
 }
 
-/** Classic epics disenchant into this. The result is not available yet, so it adds no value. */
-const NEXUS_CRYSTAL_ITEM_ID = 20725;
-
-/** Copper value of one disenchant material. Nexus Crystals are 0 until they can be disenchanted. */
+/** Copper value of one disenchant material. */
 export function disenchantMaterialValue(
   itemId: number,
   prices: PriceMap,
   useMarketValue: boolean,
 ): number {
-  if (itemId === NEXUS_CRYSTAL_ITEM_ID) return 0;
   const price = prices[itemId];
   return useMarketValue
     ? (price?.marketValue ?? price?.minBuyout ?? 0)
