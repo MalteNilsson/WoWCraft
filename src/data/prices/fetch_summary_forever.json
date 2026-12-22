@@ -1,6 +1,6 @@
 {
   "source": "https://public-data.tradeskillmaster.com",
-  "timestamp": "2026-12-22T04:48:00.745Z",
+  "timestamp": "2026-12-22T05:48:14.960Z",
   "totalRequests": 16,
   "successful": 16,
   "failed": 0,
@@ -44,15 +44,15 @@
       "realm": "Forever RP US",
       "faction": "Alliance",
       "success": true,
-      "items": 7504,
-      "scannedAt": "2026-12-21T23:32:16Z"
+      "items": 7502,
+      "scannedAt": "2026-12-22T02:32:17Z"
     },
     {
       "realm": "Forever RP-PvP US",
       "faction": "Horde",
       "success": true,
-      "items": 7378,
-      "scannedAt": "2026-12-21T23:32:16Z"
+      "items": 7377,
+      "scannedAt": "2026-12-22T02:32:17Z"
     },
     {
       "realm": "Forever RP-PvP US",
@@ -94,7 +94,7 @@
       "faction": "Horde",
       "success": true,
       "items": 6856,
-      "scannedAt": "2026-12-22T00:02:24Z"
+      "scannedAt": "2026-12-22T03:02:23Z"
     },
     {
       "realm": "Forever RP EU",
@@ -114,8 +114,8 @@
       "realm": "Forever RP-PvP EU",
       "faction": "Alliance",
       "success": true,
-      "items": 7163,
-      "scannedAt": "2026-12-22T00:02:25Z"
+      "items": 7162,
+      "scannedAt": "2026-12-22T03:02:23Z"
     }
   ]
 }
