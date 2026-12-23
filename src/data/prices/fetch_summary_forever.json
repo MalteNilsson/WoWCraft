@@ -1,6 +1,6 @@
 {
   "source": "https://public-data.tradeskillmaster.com",
-  "timestamp": "2026-12-23T00:53:04.205Z",
+  "timestamp": "2026-12-23T01:53:15.373Z",
   "totalRequests": 16,
   "successful": 16,
   "failed": 0,
@@ -17,7 +17,7 @@
       "faction": "Alliance",
       "success": true,
       "items": 7846,
-      "scannedAt": "2026-12-22T20:15:58Z"
+      "scannedAt": "2026-12-22T23:16:00Z"
     },
     {
       "realm": "Forever PvP US",
@@ -31,7 +31,7 @@
       "faction": "Alliance",
       "success": true,
       "items": 7834,
-      "scannedAt": "2026-12-22T20:15:56Z"
+      "scannedAt": "2026-12-22T23:15:58Z"
     },
     {
       "realm": "Forever RP US",
@@ -44,15 +44,15 @@
       "realm": "Forever RP US",
       "faction": "Alliance",
       "success": true,
-      "items": 7503,
-      "scannedAt": "2026-12-22T20:15:49Z"
+      "items": 7505,
+      "scannedAt": "2026-12-22T23:15:50Z"
     },
     {
       "realm": "Forever RP-PvP US",
       "faction": "Horde",
       "success": true,
-      "items": 7370,
-      "scannedAt": "2026-12-22T20:15:49Z"
+      "items": 7369,
+      "scannedAt": "2026-12-22T23:15:50Z"
     },
     {
       "realm": "Forever RP-PvP US",
@@ -93,8 +93,8 @@
       "realm": "Forever RP EU",
       "faction": "Horde",
       "success": true,
-      "items": 6859,
-      "scannedAt": "2026-12-22T21:02:25Z"
+      "items": 6862,
+      "scannedAt": "2026-12-23T00:02:24Z"
     },
     {
       "realm": "Forever RP EU",
@@ -114,8 +114,8 @@
       "realm": "Forever RP-PvP EU",
       "faction": "Alliance",
       "success": true,
-      "items": 7170,
-      "scannedAt": "2026-12-22T21:02:27Z"
+      "items": 7171,
+      "scannedAt": "2026-12-23T00:02:25Z"
     }
   ]
 }
