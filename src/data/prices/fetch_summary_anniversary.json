@@ -1,7 +1,7 @@
 {
   "realmList": "anniversary",
   "source": "https://public-data.tradeskillmaster.com",
-  "timestamp": "2026-12-29T04:28:40.962Z",
+  "timestamp": "2026-12-29T06:13:48.060Z",
   "totalRequests": 8,
   "successful": 8,
   "failed": 0,
@@ -10,13 +10,13 @@
       "realm": "Thunderstrike",
       "faction": "Alliance",
       "success": true,
-      "timestamp": "2026-12-29T00:41:21Z"
+      "timestamp": "2026-12-29T04:41:30Z"
     },
     {
       "realm": "Thunderstrike",
       "faction": "Horde",
       "success": true,
-      "timestamp": "2026-12-29T01:44:00Z"
+      "timestamp": "2026-12-29T04:40:26Z"
     },
     {
       "realm": "Spineshatter",
@@ -34,13 +34,13 @@
       "realm": "Dreamscythe",
       "faction": "Alliance",
       "success": true,
-      "timestamp": "2026-12-29T00:32:30Z"
+      "timestamp": "2026-12-29T03:32:32Z"
     },
     {
       "realm": "Dreamscythe",
       "faction": "Horde",
       "success": true,
-      "timestamp": "2026-12-29T01:31:27Z"
+      "timestamp": "2026-12-29T04:31:28Z"
     },
     {
       "realm": "Nightslayer",
@@ -52,7 +52,7 @@
       "realm": "Nightslayer",
       "faction": "Horde",
       "success": true,
-      "timestamp": "2026-12-28T23:34:33Z"
+      "timestamp": "2026-12-29T02:34:32Z"
     }
   ]
 }
