@@ -1,13 +1,19 @@
 [
   {
+    "itemId": 59,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 10030
+  },
+  {
     "itemId": 118,
-    "minBuyout": 0,
-    "marketValue": 994,
+    "minBuyout": 9900,
+    "marketValue": 1001,
     "historical": 5870
   },
   {
     "itemId": 159,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 1471,
     "historical": 839810
   },
@@ -68,31 +74,31 @@
   {
     "itemId": 754,
     "minBuyout": 0,
-    "marketValue": 869925,
+    "marketValue": 858049,
     "historical": 990000
   },
   {
     "itemId": 765,
     "minBuyout": 766,
-    "marketValue": 1255,
+    "marketValue": 1237,
     "historical": 2748
   },
   {
     "itemId": 774,
     "minBuyout": 12699,
-    "marketValue": 14556,
+    "marketValue": 14018,
     "historical": 4899
   },
   {
     "itemId": 783,
     "minBuyout": 1393,
-    "marketValue": 3198,
+    "marketValue": 3911,
     "historical": 1050
   },
   {
     "itemId": 785,
     "minBuyout": 499,
-    "marketValue": 961,
+    "marketValue": 919,
     "historical": 1750
   },
   {
@@ -109,31 +115,55 @@
   },
   {
     "itemId": 814,
-    "minBuyout": 0,
-    "marketValue": 29994,
+    "minBuyout": 9900,
+    "marketValue": 10911,
     "historical": 861443
   },
   {
     "itemId": 818,
     "minBuyout": 15250,
-    "marketValue": 11919,
+    "marketValue": 11866,
     "historical": 8631
   },
   {
     "itemId": 833,
     "minBuyout": 1999993,
-    "marketValue": 1450045,
+    "marketValue": 1522406,
     "historical": 1754999
   },
   {
+    "itemId": 851,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 112713
+  },
+  {
+    "itemId": 852,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 18145
+  },
+  {
+    "itemId": 853,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 22445
+  },
+  {
+    "itemId": 854,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 28354
+  },
+  {
     "itemId": 858,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 1500,
     "historical": 10000
   },
   {
     "itemId": 865,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 30000
   },
@@ -152,13 +182,13 @@
   {
     "itemId": 929,
     "minBuyout": 992,
-    "marketValue": 1440,
+    "marketValue": 1382,
     "historical": 8247
   },
   {
     "itemId": 954,
     "minBuyout": 39998,
-    "marketValue": 32915,
+    "marketValue": 33163,
     "historical": 37977
   },
   {
@@ -170,7 +200,7 @@
   {
     "itemId": 1081,
     "minBuyout": 1160,
-    "marketValue": 1458,
+    "marketValue": 1462,
     "historical": 2500
   },
   {
@@ -182,19 +212,19 @@
   {
     "itemId": 1168,
     "minBuyout": 0,
-    "marketValue": 4208589,
+    "marketValue": 4208486,
     "historical": 3331111
   },
   {
     "itemId": 1177,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 3500,
     "historical": 953435
   },
   {
     "itemId": 1179,
-    "minBuyout": 0,
-    "marketValue": 13809,
+    "minBuyout": 9900,
+    "marketValue": 11716,
     "historical": 1852500
   },
   {
@@ -210,15 +240,45 @@
     "historical": 180000
   },
   {
+    "itemId": 1194,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 1196,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 21793
+  },
+  {
+    "itemId": 1197,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 25315
+  },
+  {
+    "itemId": 1198,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 25121
+  },
+  {
     "itemId": 1203,
     "minBuyout": 0,
     "marketValue": 2509999,
     "historical": 2509999
   },
   {
+    "itemId": 1205,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
+  },
+  {
     "itemId": 1206,
     "minBuyout": 0,
-    "marketValue": 66506,
+    "marketValue": 66446,
     "historical": 34996
   },
   {
@@ -230,7 +290,7 @@
   {
     "itemId": 1210,
     "minBuyout": 0,
-    "marketValue": 34727,
+    "marketValue": 34777,
     "historical": 19499
   },
   {
@@ -254,13 +314,13 @@
   {
     "itemId": 1477,
     "minBuyout": 49996,
-    "marketValue": 2152195,
+    "marketValue": 1421486,
     "historical": 49996
   },
   {
     "itemId": 1478,
     "minBuyout": 26900,
-    "marketValue": 29117,
+    "marketValue": 29040,
     "historical": 29999
   },
   {
@@ -278,13 +338,13 @@
   {
     "itemId": 1529,
     "minBuyout": 0,
-    "marketValue": 65679,
+    "marketValue": 65267,
     "historical": 36388
   },
   {
     "itemId": 1613,
     "minBuyout": 22525,
-    "marketValue": 24988,
+    "marketValue": 24641,
     "historical": 151838
   },
   {
@@ -296,43 +356,49 @@
   {
     "itemId": 1640,
     "minBuyout": 0,
-    "marketValue": 22333,
+    "marketValue": 22292,
     "historical": 23263
   },
   {
     "itemId": 1645,
-    "minBuyout": 10678,
-    "marketValue": 10678,
+    "minBuyout": 10677,
+    "marketValue": 10677,
     "historical": 916341
   },
   {
     "itemId": 1678,
     "minBuyout": 0,
-    "marketValue": 209039,
+    "marketValue": 190107,
     "historical": 640000
   },
   {
     "itemId": 1705,
     "minBuyout": 70099,
-    "marketValue": 43535,
+    "marketValue": 40730,
     "historical": 20000
+  },
+  {
+    "itemId": 1708,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1899999
   },
   {
     "itemId": 1710,
     "minBuyout": 1921,
-    "marketValue": 1759,
+    "marketValue": 1726,
     "historical": 5097
   },
   {
     "itemId": 1711,
     "minBuyout": 26900,
-    "marketValue": 28986,
+    "marketValue": 28922,
     "historical": 29999
   },
   {
     "itemId": 1712,
     "minBuyout": 29988,
-    "marketValue": 29989,
+    "marketValue": 29990,
     "historical": 29999
   },
   {
@@ -350,7 +416,7 @@
   {
     "itemId": 1716,
     "minBuyout": 0,
-    "marketValue": 9996710,
+    "marketValue": 9996633,
     "historical": 10004992
   },
   {
@@ -374,7 +440,7 @@
   {
     "itemId": 1725,
     "minBuyout": 16968,
-    "marketValue": 23289,
+    "marketValue": 22315,
     "historical": 39999
   },
   {
@@ -416,7 +482,7 @@
   {
     "itemId": 2070,
     "minBuyout": 0,
-    "marketValue": 959,
+    "marketValue": 966,
     "historical": 854
   },
   {
@@ -440,7 +506,7 @@
   {
     "itemId": 2078,
     "minBuyout": 0,
-    "marketValue": 25702,
+    "marketValue": 24382,
     "historical": 20000
   },
   {
@@ -464,14 +530,44 @@
   {
     "itemId": 2099,
     "minBuyout": 0,
-    "marketValue": 1130052,
+    "marketValue": 1136335,
     "historical": 1239999
+  },
+  {
+    "itemId": 2130,
+    "minBuyout": 3800,
+    "marketValue": 3800,
+    "historical": 9900
+  },
+  {
+    "itemId": 2131,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 47582
+  },
+  {
+    "itemId": 2134,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 2139,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 67954
   },
   {
     "itemId": 2164,
     "minBuyout": 0,
     "marketValue": 3530000,
     "historical": 3530000
+  },
+  {
+    "itemId": 2207,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 355755
   },
   {
     "itemId": 2244,
@@ -482,13 +578,13 @@
   {
     "itemId": 2246,
     "minBuyout": 7499996,
-    "marketValue": 6659837,
+    "marketValue": 6667026,
     "historical": 7499997
   },
   {
     "itemId": 2251,
     "minBuyout": 2495,
-    "marketValue": 2348,
+    "marketValue": 2370,
     "historical": 2496
   },
   {
@@ -516,6 +612,12 @@
     "historical": 1240000
   },
   {
+    "itemId": 2287,
+    "minBuyout": 3800,
+    "marketValue": 3800,
+    "historical": 3800
+  },
+  {
     "itemId": 2289,
     "minBuyout": 49990,
     "marketValue": 49991,
@@ -535,21 +637,39 @@
   },
   {
     "itemId": 2318,
-    "minBuyout": 598,
-    "marketValue": 1719,
+    "minBuyout": 584,
+    "marketValue": 1622,
     "historical": 952
   },
   {
     "itemId": 2319,
     "minBuyout": 0,
-    "marketValue": 6885,
+    "marketValue": 6727,
     "historical": 5145
   },
   {
+    "itemId": 2320,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 447750
+  },
+  {
     "itemId": 2321,
-    "minBuyout": 0,
-    "marketValue": 150499,
+    "minBuyout": 9900,
+    "marketValue": 19801,
     "historical": 15500
+  },
+  {
+    "itemId": 2324,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1885091
+  },
+  {
+    "itemId": 2325,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1881000
   },
   {
     "itemId": 2389,
@@ -565,8 +685,8 @@
   },
   {
     "itemId": 2407,
-    "minBuyout": 0,
-    "marketValue": 128215,
+    "minBuyout": 200000,
+    "marketValue": 130670,
     "historical": 100000
   },
   {
@@ -584,49 +704,121 @@
   {
     "itemId": 2447,
     "minBuyout": 998,
-    "marketValue": 764,
+    "marketValue": 753,
     "historical": 2466
   },
   {
     "itemId": 2449,
     "minBuyout": 1999,
-    "marketValue": 1016,
+    "marketValue": 1049,
     "historical": 1795
   },
   {
     "itemId": 2450,
     "minBuyout": 5994,
-    "marketValue": 8095,
+    "marketValue": 8028,
     "historical": 8498
   },
   {
     "itemId": 2452,
     "minBuyout": 299990,
-    "marketValue": 387256,
+    "marketValue": 391123,
     "historical": 199323
   },
   {
     "itemId": 2453,
     "minBuyout": 5000,
-    "marketValue": 7296,
+    "marketValue": 7399,
     "historical": 7499
   },
   {
+    "itemId": 2455,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 857419
+  },
+  {
+    "itemId": 2456,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9999
+  },
+  {
     "itemId": 2459,
-    "minBuyout": 84995,
-    "marketValue": 65456,
+    "minBuyout": 62500,
+    "marketValue": 65650,
     "historical": 87623
+  },
+  {
+    "itemId": 2479,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 2488,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 15467
+  },
+  {
+    "itemId": 2489,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 124250
+  },
+  {
+    "itemId": 2491,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 22867
+  },
+  {
+    "itemId": 2492,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 59793
+  },
+  {
+    "itemId": 2493,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 264881
+  },
+  {
+    "itemId": 2494,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 100406
+  },
+  {
+    "itemId": 2495,
+    "minBuyout": 3800,
+    "marketValue": 3800,
+    "historical": 6745
+  },
+  {
+    "itemId": 2516,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
+    "itemId": 2519,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
   },
   {
     "itemId": 2553,
     "minBuyout": 200000,
-    "marketValue": 122115,
+    "marketValue": 131613,
     "historical": 16943
   },
   {
     "itemId": 2555,
     "minBuyout": 1999999,
-    "marketValue": 1532779,
+    "marketValue": 1553991,
     "historical": 129999
   },
   {
@@ -661,21 +853,33 @@
   },
   {
     "itemId": 2589,
-    "minBuyout": 694,
-    "marketValue": 1080,
+    "minBuyout": 1995,
+    "marketValue": 1337,
     "historical": 996
   },
   {
     "itemId": 2592,
     "minBuyout": 7498,
-    "marketValue": 8854,
+    "marketValue": 8968,
     "historical": 3265
   },
   {
     "itemId": 2598,
     "minBuyout": 0,
-    "marketValue": 11469,
+    "marketValue": 11762,
     "historical": 10000
+  },
+  {
+    "itemId": 2604,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3762
+  },
+  {
+    "itemId": 2605,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1364184
   },
   {
     "itemId": 2657,
@@ -698,7 +902,7 @@
   {
     "itemId": 2675,
     "minBuyout": 0,
-    "marketValue": 8738,
+    "marketValue": 9797,
     "historical": 1900000
   },
   {
@@ -708,135 +912,147 @@
     "historical": 119999
   },
   {
+    "itemId": 2678,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 11000
+  },
+  {
+    "itemId": 2692,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1229938
+  },
+  {
     "itemId": 2725,
     "minBuyout": 0,
-    "marketValue": 33916,
+    "marketValue": 32930,
     "historical": 19997
   },
   {
     "itemId": 2728,
     "minBuyout": 0,
-    "marketValue": 31417,
+    "marketValue": 31319,
     "historical": 9999
   },
   {
     "itemId": 2730,
     "minBuyout": 0,
-    "marketValue": 32785,
+    "marketValue": 32687,
     "historical": 10000
   },
   {
     "itemId": 2732,
     "minBuyout": 0,
-    "marketValue": 31417,
+    "marketValue": 31319,
     "historical": 10000
   },
   {
     "itemId": 2734,
     "minBuyout": 20000,
-    "marketValue": 27476,
+    "marketValue": 27381,
     "historical": 9999
   },
   {
     "itemId": 2735,
     "minBuyout": 22499,
-    "marketValue": 19654,
+    "marketValue": 19725,
     "historical": 8999
   },
   {
     "itemId": 2738,
     "minBuyout": 0,
-    "marketValue": 31199,
+    "marketValue": 31092,
     "historical": 7500
   },
   {
     "itemId": 2740,
     "minBuyout": 0,
-    "marketValue": 30458,
+    "marketValue": 30351,
     "historical": 10000
   },
   {
     "itemId": 2742,
     "minBuyout": 0,
-    "marketValue": 44067,
+    "marketValue": 44606,
     "historical": 5000
   },
   {
     "itemId": 2744,
     "minBuyout": 22499,
-    "marketValue": 33974,
+    "marketValue": 34185,
     "historical": 4999
   },
   {
     "itemId": 2745,
     "minBuyout": 0,
-    "marketValue": 34532,
+    "marketValue": 33836,
     "historical": 10000
   },
   {
     "itemId": 2748,
     "minBuyout": 22498,
-    "marketValue": 17025,
+    "marketValue": 17079,
     "historical": 9999
   },
   {
     "itemId": 2749,
     "minBuyout": 0,
-    "marketValue": 30562,
+    "marketValue": 31051,
     "historical": 9999
   },
   {
     "itemId": 2750,
     "minBuyout": 0,
-    "marketValue": 27819,
+    "marketValue": 28156,
     "historical": 9500
   },
   {
     "itemId": 2751,
     "minBuyout": 0,
-    "marketValue": 30984,
+    "marketValue": 30877,
     "historical": 10000
   },
   {
     "itemId": 2770,
     "minBuyout": 4000,
-    "marketValue": 4536,
+    "marketValue": 4678,
     "historical": 6249
   },
   {
     "itemId": 2771,
     "minBuyout": 3500,
-    "marketValue": 4840,
+    "marketValue": 5053,
     "historical": 9986
   },
   {
     "itemId": 2772,
     "minBuyout": 14998,
-    "marketValue": 13992,
+    "marketValue": 13957,
     "historical": 12865
   },
   {
     "itemId": 2775,
     "minBuyout": 25713,
-    "marketValue": 19811,
+    "marketValue": 20138,
     "historical": 34199
   },
   {
     "itemId": 2776,
     "minBuyout": 12217,
-    "marketValue": 20562,
+    "marketValue": 20408,
     "historical": 19991
   },
   {
     "itemId": 2799,
     "minBuyout": 7703,
-    "marketValue": 8187,
+    "marketValue": 8171,
     "historical": 13561
   },
   {
     "itemId": 2800,
     "minBuyout": 2508792,
-    "marketValue": 3816558,
+    "marketValue": 3768500,
     "historical": 1448793
   },
   {
@@ -854,37 +1070,37 @@
   {
     "itemId": 2835,
     "minBuyout": 437,
-    "marketValue": 487,
+    "marketValue": 489,
     "historical": 1999
   },
   {
     "itemId": 2836,
     "minBuyout": 4477,
-    "marketValue": 114,
+    "marketValue": 112,
     "historical": 1496
   },
   {
     "itemId": 2838,
     "minBuyout": 1495,
-    "marketValue": 2060,
+    "marketValue": 2002,
     "historical": 5528
   },
   {
     "itemId": 2840,
     "minBuyout": 3351,
-    "marketValue": 4171,
+    "marketValue": 4151,
     "historical": 5631
   },
   {
     "itemId": 2841,
     "minBuyout": 2475,
-    "marketValue": 1342,
+    "marketValue": 1315,
     "historical": 5996
   },
   {
     "itemId": 2842,
     "minBuyout": 0,
-    "marketValue": 15210,
+    "marketValue": 15006,
     "historical": 20049
   },
   {
@@ -894,15 +1110,21 @@
     "historical": 59999
   },
   {
+    "itemId": 2880,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1899999
+  },
+  {
     "itemId": 2881,
     "minBuyout": 100000,
-    "marketValue": 120934,
+    "marketValue": 120024,
     "historical": 100000
   },
   {
     "itemId": 2901,
-    "minBuyout": 0,
-    "marketValue": 10000,
+    "minBuyout": 9900,
+    "marketValue": 9922,
     "historical": 4611
   },
   {
@@ -918,6 +1140,18 @@
     "historical": 1900000
   },
   {
+    "itemId": 2928,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 6298
+  },
+  {
+    "itemId": 2931,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
     "itemId": 2951,
     "minBuyout": 2250000,
     "marketValue": 2250000,
@@ -926,7 +1160,7 @@
   {
     "itemId": 2955,
     "minBuyout": 0,
-    "marketValue": 8747728,
+    "marketValue": 8695317,
     "historical": 11999999
   },
   {
@@ -961,14 +1195,14 @@
   },
   {
     "itemId": 2996,
-    "minBuyout": 3991,
-    "marketValue": 3687,
+    "minBuyout": 3990,
+    "marketValue": 3710,
     "historical": 2994
   },
   {
     "itemId": 2997,
     "minBuyout": 14998,
-    "marketValue": 19001,
+    "marketValue": 21462,
     "historical": 49999
   },
   {
@@ -994,6 +1228,12 @@
     "minBuyout": 0,
     "marketValue": 40000000,
     "historical": 40000000
+  },
+  {
+    "itemId": 3033,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
   },
   {
     "itemId": 3039,
@@ -1034,13 +1274,13 @@
   {
     "itemId": 3182,
     "minBuyout": 7500,
-    "marketValue": 4196,
+    "marketValue": 4182,
     "historical": 18500
   },
   {
     "itemId": 3192,
     "minBuyout": 0,
-    "marketValue": 24653,
+    "marketValue": 25315,
     "historical": 4459
   },
   {
@@ -1064,7 +1304,7 @@
   {
     "itemId": 3282,
     "minBuyout": 700,
-    "marketValue": 8315,
+    "marketValue": 7744,
     "historical": 3999
   },
   {
@@ -1100,38 +1340,44 @@
   {
     "itemId": 3355,
     "minBuyout": 7740,
-    "marketValue": 1101,
+    "marketValue": 1067,
     "historical": 4987
   },
   {
     "itemId": 3356,
     "minBuyout": 999,
-    "marketValue": 1834,
+    "marketValue": 1801,
     "historical": 1867
   },
   {
     "itemId": 3357,
     "minBuyout": 1500,
-    "marketValue": 2445,
+    "marketValue": 2438,
     "historical": 3443
   },
   {
     "itemId": 3358,
     "minBuyout": 1999,
-    "marketValue": 2106,
+    "marketValue": 2096,
     "historical": 2492
   },
   {
     "itemId": 3369,
     "minBuyout": 49991,
-    "marketValue": 47997,
+    "marketValue": 48004,
     "historical": 49493
   },
   {
     "itemId": 3371,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 2500,
     "historical": 2500
+  },
+  {
+    "itemId": 3372,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3790
   },
   {
     "itemId": 3382,
@@ -1148,7 +1394,7 @@
   {
     "itemId": 3385,
     "minBuyout": 9999,
-    "marketValue": 9646,
+    "marketValue": 9697,
     "historical": 9999
   },
   {
@@ -1165,8 +1411,8 @@
   },
   {
     "itemId": 3395,
-    "minBuyout": 4989999,
-    "marketValue": 4989999,
+    "minBuyout": 3205250,
+    "marketValue": 4962373,
     "historical": 4989999
   },
   {
@@ -1178,7 +1424,7 @@
   {
     "itemId": 3404,
     "minBuyout": 1199,
-    "marketValue": 2033,
+    "marketValue": 1865,
     "historical": 9998
   },
   {
@@ -1194,6 +1440,12 @@
     "historical": 19998
   },
   {
+    "itemId": 3466,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 21000
+  },
+  {
     "itemId": 3478,
     "minBuyout": 0,
     "marketValue": 11999,
@@ -1202,43 +1454,43 @@
   {
     "itemId": 3575,
     "minBuyout": 19230,
-    "marketValue": 18977,
+    "marketValue": 19521,
     "historical": 10649
   },
   {
     "itemId": 3576,
     "minBuyout": 1891,
-    "marketValue": 2038,
+    "marketValue": 2028,
     "historical": 7497
   },
   {
     "itemId": 3577,
     "minBuyout": 100000,
-    "marketValue": 72008,
+    "marketValue": 71703,
     "historical": 17061
   },
   {
     "itemId": 3609,
     "minBuyout": 0,
-    "marketValue": 9622,
+    "marketValue": 9529,
     "historical": 10000
   },
   {
     "itemId": 3610,
-    "minBuyout": 0,
-    "marketValue": 124448,
+    "minBuyout": 150000,
+    "marketValue": 129436,
     "historical": 20221
   },
   {
     "itemId": 3612,
     "minBuyout": 400000,
-    "marketValue": 311040,
+    "marketValue": 310904,
     "historical": 180000
   },
   {
     "itemId": 3667,
     "minBuyout": 1109,
-    "marketValue": 1632,
+    "marketValue": 1615,
     "historical": 7439
   },
   {
@@ -1256,14 +1508,20 @@
   {
     "itemId": 3685,
     "minBuyout": 925,
-    "marketValue": 1432,
+    "marketValue": 1385,
     "historical": 4848
   },
   {
     "itemId": 3712,
     "minBuyout": 6666,
-    "marketValue": 8860,
+    "marketValue": 8834,
     "historical": 9999
+  },
+  {
+    "itemId": 3713,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3762
   },
   {
     "itemId": 3731,
@@ -1280,7 +1538,7 @@
   {
     "itemId": 3735,
     "minBuyout": 200000,
-    "marketValue": 270066,
+    "marketValue": 272621,
     "historical": 20000
   },
   {
@@ -1302,39 +1560,45 @@
     "historical": 20000
   },
   {
+    "itemId": 3770,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
+  },
+  {
     "itemId": 3777,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 4899,
     "historical": 4359
   },
   {
     "itemId": 3818,
     "minBuyout": 11495,
-    "marketValue": 10906,
+    "marketValue": 10775,
     "historical": 11499
   },
   {
     "itemId": 3819,
     "minBuyout": 11999,
-    "marketValue": 14834,
+    "marketValue": 14504,
     "historical": 29999
   },
   {
     "itemId": 3820,
     "minBuyout": 24991,
-    "marketValue": 20553,
+    "marketValue": 20616,
     "historical": 19573
   },
   {
     "itemId": 3821,
     "minBuyout": 37495,
-    "marketValue": 11492,
+    "marketValue": 11176,
     "historical": 32822
   },
   {
     "itemId": 3823,
     "minBuyout": 0,
-    "marketValue": 52169,
+    "marketValue": 52433,
     "historical": 29995
   },
   {
@@ -1346,13 +1610,13 @@
   {
     "itemId": 3827,
     "minBuyout": 0,
-    "marketValue": 1380,
+    "marketValue": 1371,
     "historical": 4300
   },
   {
     "itemId": 3830,
     "minBuyout": 50000,
-    "marketValue": 49717,
+    "marketValue": 49692,
     "historical": 50000
   },
   {
@@ -1363,14 +1627,14 @@
   },
   {
     "itemId": 3857,
-    "minBuyout": 0,
-    "marketValue": 29232,
+    "minBuyout": 9900,
+    "marketValue": 20114,
     "historical": 120826
   },
   {
     "itemId": 3858,
     "minBuyout": 40873,
-    "marketValue": 25834,
+    "marketValue": 26002,
     "historical": 21993
   },
   {
@@ -1382,13 +1646,13 @@
   {
     "itemId": 3860,
     "minBuyout": 19230,
-    "marketValue": 29956,
+    "marketValue": 30272,
     "historical": 24271
   },
   {
     "itemId": 3864,
     "minBuyout": 5089,
-    "marketValue": 9158,
+    "marketValue": 9050,
     "historical": 9993
   },
   {
@@ -1400,7 +1664,7 @@
   {
     "itemId": 3871,
     "minBuyout": 500000,
-    "marketValue": 323815,
+    "marketValue": 345301,
     "historical": 50000000
   },
   {
@@ -1418,13 +1682,13 @@
   {
     "itemId": 3914,
     "minBuyout": 49894,
-    "marketValue": 143490,
+    "marketValue": 145202,
     "historical": 59993
   },
   {
     "itemId": 3928,
     "minBuyout": 4595,
-    "marketValue": 5301,
+    "marketValue": 5228,
     "historical": 7781
   },
   {
@@ -1441,19 +1705,19 @@
   },
   {
     "itemId": 4069,
-    "minBuyout": 224999,
+    "minBuyout": 0,
     "marketValue": 224999,
     "historical": 40000
   },
   {
     "itemId": 4071,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 29997
   },
   {
     "itemId": 4072,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 20000
   },
@@ -1466,7 +1730,7 @@
   {
     "itemId": 4091,
     "minBuyout": 250000,
-    "marketValue": 287643,
+    "marketValue": 251026,
     "historical": 440000
   },
   {
@@ -1478,19 +1742,19 @@
   {
     "itemId": 4232,
     "minBuyout": 0,
-    "marketValue": 1328,
+    "marketValue": 1273,
     "historical": 4998
   },
   {
     "itemId": 4234,
-    "minBuyout": 10000,
-    "marketValue": 13933,
+    "minBuyout": 0,
+    "marketValue": 13619,
     "historical": 7777
   },
   {
     "itemId": 4235,
     "minBuyout": 0,
-    "marketValue": 17989,
+    "marketValue": 17392,
     "historical": 19999
   },
   {
@@ -1514,7 +1778,7 @@
   {
     "itemId": 4245,
     "minBuyout": 10000,
-    "marketValue": 12923,
+    "marketValue": 12546,
     "historical": 20000
   },
   {
@@ -1531,38 +1795,44 @@
   },
   {
     "itemId": 4278,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 5502,
     "historical": 9994
   },
   {
+    "itemId": 4289,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3069
+  },
+  {
     "itemId": 4291,
-    "minBuyout": 0,
-    "marketValue": 161415,
+    "minBuyout": 9900,
+    "marketValue": 143451,
     "historical": 119397
   },
   {
     "itemId": 4293,
     "minBuyout": 0,
-    "marketValue": 124830,
+    "marketValue": 126647,
     "historical": 15000
   },
   {
     "itemId": 4304,
     "minBuyout": 9994,
-    "marketValue": 7039,
+    "marketValue": 7008,
     "historical": 4998
   },
   {
     "itemId": 4305,
     "minBuyout": 969,
-    "marketValue": 5579,
+    "marketValue": 5444,
     "historical": 10097
   },
   {
     "itemId": 4306,
-    "minBuyout": 9499,
-    "marketValue": 7358,
+    "minBuyout": 2000,
+    "marketValue": 7367,
     "historical": 2237
   },
   {
@@ -1616,20 +1886,32 @@
   {
     "itemId": 4337,
     "minBuyout": 29998,
-    "marketValue": 7005,
+    "marketValue": 7188,
     "historical": 9997
   },
   {
     "itemId": 4338,
-    "minBuyout": 5497,
-    "marketValue": 7984,
+    "minBuyout": 4750,
+    "marketValue": 7837,
     "historical": 8269
   },
   {
     "itemId": 4339,
     "minBuyout": 83333,
-    "marketValue": 21407,
+    "marketValue": 23571,
     "historical": 30000
+  },
+  {
+    "itemId": 4340,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3762
+  },
+  {
+    "itemId": 4342,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9940
   },
   {
     "itemId": 4345,
@@ -1639,8 +1921,8 @@
   },
   {
     "itemId": 4346,
-    "minBuyout": 0,
-    "marketValue": 124426,
+    "minBuyout": 150000,
+    "marketValue": 129418,
     "historical": 10000
   },
   {
@@ -1658,13 +1940,13 @@
   {
     "itemId": 4357,
     "minBuyout": 268,
-    "marketValue": 285,
+    "marketValue": 290,
     "historical": 550
   },
   {
     "itemId": 4359,
     "minBuyout": 0,
-    "marketValue": 9208601,
+    "marketValue": 8745615,
     "historical": 1900000
   },
   {
@@ -1676,19 +1958,19 @@
   {
     "itemId": 4361,
     "minBuyout": 1624,
-    "marketValue": 3342,
+    "marketValue": 3417,
     "historical": 1899999
   },
   {
     "itemId": 4363,
     "minBuyout": 0,
-    "marketValue": 56660,
+    "marketValue": 56503,
     "historical": 952500
   },
   {
     "itemId": 4364,
     "minBuyout": 0,
-    "marketValue": 1961906,
+    "marketValue": 1855447,
     "historical": 10000
   },
   {
@@ -1705,8 +1987,8 @@
   },
   {
     "itemId": 4368,
-    "minBuyout": 0,
-    "marketValue": 250000,
+    "minBuyout": 150000,
+    "marketValue": 219444,
     "historical": 7499
   },
   {
@@ -1718,19 +2000,19 @@
   {
     "itemId": 4371,
     "minBuyout": 8572,
-    "marketValue": 8554,
+    "marketValue": 8541,
     "historical": 12500
   },
   {
     "itemId": 4375,
     "minBuyout": 0,
-    "marketValue": 7194880,
+    "marketValue": 6054295,
     "historical": 1899999
   },
   {
     "itemId": 4377,
     "minBuyout": 5999,
-    "marketValue": 5726,
+    "marketValue": 5882,
     "historical": 20000
   },
   {
@@ -1742,13 +2024,13 @@
   {
     "itemId": 4379,
     "minBuyout": 0,
-    "marketValue": 44463,
+    "marketValue": 44152,
     "historical": 39999
   },
   {
     "itemId": 4382,
     "minBuyout": 0,
-    "marketValue": 3866166,
+    "marketValue": 3650228,
     "historical": 1900000
   },
   {
@@ -1760,7 +2042,7 @@
   {
     "itemId": 4387,
     "minBuyout": 5999,
-    "marketValue": 5999,
+    "marketValue": 6125,
     "historical": 1900000
   },
   {
@@ -1772,7 +2054,7 @@
   {
     "itemId": 4389,
     "minBuyout": 211010,
-    "marketValue": 2530612,
+    "marketValue": 1745878,
     "historical": 20000
   },
   {
@@ -1784,7 +2066,7 @@
   {
     "itemId": 4394,
     "minBuyout": 0,
-    "marketValue": 2842,
+    "marketValue": 2849,
     "historical": 74999
   },
   {
@@ -1794,21 +2076,33 @@
     "historical": 64200
   },
   {
+    "itemId": 4399,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4190
+  },
+  {
+    "itemId": 4400,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 8070
+  },
+  {
     "itemId": 4401,
-    "minBuyout": 0,
+    "minBuyout": 1500000,
     "marketValue": 1500000,
     "historical": 500000
   },
   {
     "itemId": 4402,
     "minBuyout": 0,
-    "marketValue": 9347,
+    "marketValue": 9357,
     "historical": 21500
   },
   {
     "itemId": 4404,
     "minBuyout": 0,
-    "marketValue": 32991,
+    "marketValue": 32448,
     "historical": 32987
   },
   {
@@ -1820,7 +2114,7 @@
   {
     "itemId": 4406,
     "minBuyout": 29999,
-    "marketValue": 35956,
+    "marketValue": 36176,
     "historical": 29995
   },
   {
@@ -1831,8 +2125,8 @@
   },
   {
     "itemId": 4408,
-    "minBuyout": 12000000,
-    "marketValue": 7746031,
+    "minBuyout": 2000000,
+    "marketValue": 7647801,
     "historical": 1762547
   },
   {
@@ -1844,13 +2138,13 @@
   {
     "itemId": 4419,
     "minBuyout": 54995,
-    "marketValue": 63717,
+    "marketValue": 63541,
     "historical": 49999
   },
   {
     "itemId": 4421,
     "minBuyout": 38975,
-    "marketValue": 39711,
+    "marketValue": 39686,
     "historical": 39983
   },
   {
@@ -1862,19 +2156,19 @@
   {
     "itemId": 4424,
     "minBuyout": 39975,
-    "marketValue": 39977,
+    "marketValue": 39978,
     "historical": 39985
   },
   {
     "itemId": 4425,
     "minBuyout": 0,
-    "marketValue": 1870058,
+    "marketValue": 1304167,
     "historical": 141244
   },
   {
     "itemId": 4426,
     "minBuyout": 0,
-    "marketValue": 66057,
+    "marketValue": 67919,
     "historical": 79992
   },
   {
@@ -1898,13 +2192,25 @@
   {
     "itemId": 4461,
     "minBuyout": 10000,
-    "marketValue": 9355,
+    "marketValue": 9440,
     "historical": 10000
+  },
+  {
+    "itemId": 4470,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1899998
+  },
+  {
+    "itemId": 4471,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
   },
   {
     "itemId": 4479,
     "minBuyout": 12498,
-    "marketValue": 10555,
+    "marketValue": 10681,
     "historical": 18986
   },
   {
@@ -1934,8 +2240,26 @@
   {
     "itemId": 4500,
     "minBuyout": 0,
-    "marketValue": 521120,
+    "marketValue": 506430,
     "historical": 199995
+  },
+  {
+    "itemId": 4537,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
+    "itemId": 4538,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
+  },
+  {
+    "itemId": 4540,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
   },
   {
     "itemId": 4560,
@@ -1958,7 +2282,7 @@
   {
     "itemId": 4570,
     "minBuyout": 2500,
-    "marketValue": 28016,
+    "marketValue": 27272,
     "historical": 40000
   },
   {
@@ -1976,7 +2300,7 @@
   {
     "itemId": 4582,
     "minBuyout": 0,
-    "marketValue": 5912,
+    "marketValue": 5917,
     "historical": 1390
   },
   {
@@ -1992,9 +2316,27 @@
     "historical": 100
   },
   {
+    "itemId": 4596,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
+  },
+  {
+    "itemId": 4599,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1899999
+  },
+  {
+    "itemId": 4602,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
+  },
+  {
     "itemId": 4603,
     "minBuyout": 11277,
-    "marketValue": 11269,
+    "marketValue": 11305,
     "historical": 1498
   },
   {
@@ -2018,7 +2360,7 @@
   {
     "itemId": 4623,
     "minBuyout": 91500,
-    "marketValue": 76240,
+    "marketValue": 77237,
     "historical": 100000
   },
   {
@@ -2030,7 +2372,7 @@
   {
     "itemId": 4625,
     "minBuyout": 149994,
-    "marketValue": 79767,
+    "marketValue": 81520,
     "historical": 120000
   },
   {
@@ -2071,7 +2413,7 @@
   },
   {
     "itemId": 4712,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 29999
   },
@@ -2108,8 +2450,20 @@
   {
     "itemId": 5029,
     "minBuyout": 100000,
-    "marketValue": 131507,
+    "marketValue": 129095,
     "historical": 60000
+  },
+  {
+    "itemId": 5042,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9829
+  },
+  {
+    "itemId": 5048,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9866
   },
   {
     "itemId": 5052,
@@ -2132,7 +2486,7 @@
   {
     "itemId": 5075,
     "minBuyout": 158,
-    "marketValue": 154,
+    "marketValue": 155,
     "historical": 847
   },
   {
@@ -2143,26 +2497,26 @@
   },
   {
     "itemId": 5107,
-    "minBuyout": 50000,
-    "marketValue": 84340,
+    "minBuyout": 0,
+    "marketValue": 69344,
     "historical": 30775
   },
   {
     "itemId": 5110,
     "minBuyout": 0,
-    "marketValue": 131147,
+    "marketValue": 130679,
     "historical": 150000
   },
   {
     "itemId": 5116,
     "minBuyout": 6900,
-    "marketValue": 8415,
+    "marketValue": 8406,
     "historical": 959999
   },
   {
     "itemId": 5117,
     "minBuyout": 2445,
-    "marketValue": 2409,
+    "marketValue": 2417,
     "historical": 4991
   },
   {
@@ -2173,7 +2527,7 @@
   },
   {
     "itemId": 5140,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 5000,
     "historical": 4047
   },
@@ -2186,7 +2540,7 @@
   {
     "itemId": 5182,
     "minBuyout": 40000,
-    "marketValue": 9640,
+    "marketValue": 9697,
     "historical": 19999
   },
   {
@@ -2210,7 +2564,7 @@
   {
     "itemId": 5216,
     "minBuyout": 12525,
-    "marketValue": 14942,
+    "marketValue": 14807,
     "historical": 17575
   },
   {
@@ -2222,7 +2576,7 @@
   {
     "itemId": 5423,
     "minBuyout": 993126,
-    "marketValue": 984933,
+    "marketValue": 985578,
     "historical": 983126
   },
   {
@@ -2240,7 +2594,7 @@
   {
     "itemId": 5466,
     "minBuyout": 0,
-    "marketValue": 1664,
+    "marketValue": 1685,
     "historical": 1900000
   },
   {
@@ -2264,13 +2618,13 @@
   {
     "itemId": 5498,
     "minBuyout": 11982,
-    "marketValue": 11806,
+    "marketValue": 11816,
     "historical": 12499
   },
   {
     "itemId": 5500,
     "minBuyout": 35000,
-    "marketValue": 51793,
+    "marketValue": 48383,
     "historical": 95000
   },
   {
@@ -2294,7 +2648,7 @@
   {
     "itemId": 5574,
     "minBuyout": 61801,
-    "marketValue": 54395,
+    "marketValue": 54364,
     "historical": 5591
   },
   {
@@ -2305,8 +2659,8 @@
   },
   {
     "itemId": 5631,
-    "minBuyout": 0,
-    "marketValue": 200000,
+    "minBuyout": 70000,
+    "marketValue": 194738,
     "historical": 200000
   },
   {
@@ -2317,26 +2671,26 @@
   },
   {
     "itemId": 5634,
-    "minBuyout": 0,
-    "marketValue": 203000,
+    "minBuyout": 180000,
+    "marketValue": 199285,
     "historical": 128233
   },
   {
     "itemId": 5635,
     "minBuyout": 999,
-    "marketValue": 4190,
+    "marketValue": 4101,
     "historical": 18000
   },
   {
     "itemId": 5637,
     "minBuyout": 0,
-    "marketValue": 2742128,
+    "marketValue": 1839735,
     "historical": 24000
   },
   {
     "itemId": 5642,
     "minBuyout": 0,
-    "marketValue": 98072,
+    "marketValue": 97579,
     "historical": 109993
   },
   {
@@ -2360,13 +2714,13 @@
   {
     "itemId": 5786,
     "minBuyout": 100000,
-    "marketValue": 108074,
+    "marketValue": 102524,
     "historical": 4400
   },
   {
     "itemId": 5787,
     "minBuyout": 100000,
-    "marketValue": 130381,
+    "marketValue": 128211,
     "historical": 30000
   },
   {
@@ -2374,6 +2728,18 @@
     "minBuyout": 80000,
     "marketValue": 80000,
     "historical": 80000
+  },
+  {
+    "itemId": 5833,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 2650
+  },
+  {
+    "itemId": 5956,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 5441
   },
   {
     "itemId": 5996,
@@ -2384,7 +2750,7 @@
   {
     "itemId": 6037,
     "minBuyout": 11249,
-    "marketValue": 23083,
+    "marketValue": 23513,
     "historical": 30000
   },
   {
@@ -2402,7 +2768,7 @@
   {
     "itemId": 6047,
     "minBuyout": 0,
-    "marketValue": 6756,
+    "marketValue": 6461,
     "historical": 13774
   },
   {
@@ -2424,6 +2790,18 @@
     "historical": 1900000
   },
   {
+    "itemId": 6051,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 36000
+  },
+  {
+    "itemId": 6052,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 25200
+  },
+  {
     "itemId": 6056,
     "minBuyout": 0,
     "marketValue": 109997,
@@ -2431,14 +2809,14 @@
   },
   {
     "itemId": 6068,
-    "minBuyout": 0,
+    "minBuyout": 200000,
     "marketValue": 147118,
     "historical": 56615
   },
   {
     "itemId": 6149,
     "minBuyout": 2499,
-    "marketValue": 7441,
+    "marketValue": 7469,
     "historical": 9998
   },
   {
@@ -2448,10 +2826,28 @@
     "historical": 880000
   },
   {
+    "itemId": 6217,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 12500
+  },
+  {
     "itemId": 6219,
     "minBuyout": 0,
     "marketValue": 60000,
     "historical": 99950
+  },
+  {
+    "itemId": 6256,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
+    "itemId": 6260,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1900000
   },
   {
     "itemId": 6271,
@@ -2474,7 +2870,7 @@
   {
     "itemId": 6291,
     "minBuyout": 0,
-    "marketValue": 1950,
+    "marketValue": 1993,
     "historical": 8888
   },
   {
@@ -2486,7 +2882,7 @@
   {
     "itemId": 6308,
     "minBuyout": 0,
-    "marketValue": 7005,
+    "marketValue": 7017,
     "historical": 19998
   },
   {
@@ -2510,19 +2906,19 @@
   {
     "itemId": 6330,
     "minBuyout": 0,
-    "marketValue": 27812,
+    "marketValue": 27107,
     "historical": 49971
   },
   {
     "itemId": 6331,
     "minBuyout": 100000,
-    "marketValue": 188607,
+    "marketValue": 158011,
     "historical": 397500
   },
   {
     "itemId": 6338,
     "minBuyout": 0,
-    "marketValue": 16640,
+    "marketValue": 16418,
     "historical": 75995
   },
   {
@@ -2552,13 +2948,13 @@
   {
     "itemId": 6358,
     "minBuyout": 0,
-    "marketValue": 9766,
+    "marketValue": 9824,
     "historical": 19227
   },
   {
     "itemId": 6359,
     "minBuyout": 7998,
-    "marketValue": 9978,
+    "marketValue": 10262,
     "historical": 8500
   },
   {
@@ -2570,13 +2966,13 @@
   {
     "itemId": 6362,
     "minBuyout": 2367,
-    "marketValue": 2264,
+    "marketValue": 2262,
     "historical": 1546
   },
   {
     "itemId": 6365,
     "minBuyout": 63618,
-    "marketValue": 63580,
+    "marketValue": 63668,
     "historical": 190000
   },
   {
@@ -2617,7 +3013,7 @@
   },
   {
     "itemId": 6400,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 65000
   },
@@ -2654,13 +3050,13 @@
   {
     "itemId": 6470,
     "minBuyout": 5999,
-    "marketValue": 7457,
+    "marketValue": 6189,
     "historical": 10000
   },
   {
     "itemId": 6471,
     "minBuyout": 0,
-    "marketValue": 17555,
+    "marketValue": 17516,
     "historical": 10000
   },
   {
@@ -2672,7 +3068,7 @@
   {
     "itemId": 6522,
     "minBuyout": 0,
-    "marketValue": 57399,
+    "marketValue": 57415,
     "historical": 47000
   },
   {
@@ -2682,27 +3078,33 @@
     "historical": 7948
   },
   {
+    "itemId": 6529,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4884
+  },
+  {
     "itemId": 6530,
-    "minBuyout": 10366,
-    "marketValue": 2424335,
+    "minBuyout": 10365,
+    "marketValue": 1608422,
     "historical": 1900000
   },
   {
     "itemId": 6531,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 100000,
     "historical": 8598
   },
   {
     "itemId": 6532,
-    "minBuyout": 0,
-    "marketValue": 1489408,
+    "minBuyout": 9900,
+    "marketValue": 897605,
     "historical": 3800
   },
   {
     "itemId": 6533,
     "minBuyout": 0,
-    "marketValue": 2346581,
+    "marketValue": 1399683,
     "historical": 10000
   },
   {
@@ -2714,7 +3116,7 @@
   {
     "itemId": 6540,
     "minBuyout": 30000,
-    "marketValue": 29573,
+    "marketValue": 29487,
     "historical": 30000
   },
   {
@@ -2785,7 +3187,7 @@
   },
   {
     "itemId": 6600,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 100000,
     "historical": 12000
   },
@@ -2822,7 +3224,7 @@
   {
     "itemId": 6657,
     "minBuyout": 84372,
-    "marketValue": 79276,
+    "marketValue": 78956,
     "historical": 47604
   },
   {
@@ -2834,13 +3236,13 @@
   {
     "itemId": 6663,
     "minBuyout": 4990000,
-    "marketValue": 2803284,
+    "marketValue": 2715440,
     "historical": 2300000
   },
   {
     "itemId": 6712,
-    "minBuyout": 0,
-    "marketValue": 7805,
+    "minBuyout": 9900,
+    "marketValue": 7912,
     "historical": 3000
   },
   {
@@ -2875,8 +3277,8 @@
   },
   {
     "itemId": 7005,
-    "minBuyout": 4500000,
-    "marketValue": 4500000,
+    "minBuyout": 49900,
+    "marketValue": 4389250,
     "historical": 4500000
   },
   {
@@ -2888,61 +3290,61 @@
   {
     "itemId": 7067,
     "minBuyout": 79994,
-    "marketValue": 48567,
+    "marketValue": 48394,
     "historical": 73838
   },
   {
     "itemId": 7068,
     "minBuyout": 49999,
-    "marketValue": 27169,
+    "marketValue": 34084,
     "historical": 48744
   },
   {
     "itemId": 7069,
-    "minBuyout": 189995,
-    "marketValue": 197706,
+    "minBuyout": 189996,
+    "marketValue": 198780,
     "historical": 159984
   },
   {
     "itemId": 7070,
     "minBuyout": 0,
-    "marketValue": 56533,
+    "marketValue": 60993,
     "historical": 68281
   },
   {
     "itemId": 7075,
     "minBuyout": 69999,
-    "marketValue": 64624,
+    "marketValue": 64291,
     "historical": 87430
   },
   {
     "itemId": 7076,
-    "minBuyout": 9997,
-    "marketValue": 9768,
+    "minBuyout": 9996,
+    "marketValue": 9805,
     "historical": 19667
   },
   {
     "itemId": 7077,
     "minBuyout": 99999,
-    "marketValue": 75819,
+    "marketValue": 75682,
     "historical": 79999
   },
   {
     "itemId": 7078,
     "minBuyout": 10094,
-    "marketValue": 16332,
+    "marketValue": 16129,
     "historical": 19981
   },
   {
     "itemId": 7079,
     "minBuyout": 42499,
-    "marketValue": 40962,
+    "marketValue": 40882,
     "historical": 49988
   },
   {
     "itemId": 7080,
     "minBuyout": 84064,
-    "marketValue": 84154,
+    "marketValue": 84147,
     "historical": 86946
   },
   {
@@ -2954,7 +3356,7 @@
   {
     "itemId": 7082,
     "minBuyout": 29995,
-    "marketValue": 50596,
+    "marketValue": 49846,
     "historical": 74998
   },
   {
@@ -2966,7 +3368,7 @@
   {
     "itemId": 7086,
     "minBuyout": 89999,
-    "marketValue": 92533,
+    "marketValue": 93003,
     "historical": 50000
   },
   {
@@ -2995,8 +3397,8 @@
   },
   {
     "itemId": 7148,
-    "minBuyout": 299997,
-    "marketValue": 377907,
+    "minBuyout": 0,
+    "marketValue": 376820,
     "historical": 429998
   },
   {
@@ -3037,8 +3439,8 @@
   },
   {
     "itemId": 7364,
-    "minBuyout": 200000,
-    "marketValue": 200000,
+    "minBuyout": 150000,
+    "marketValue": 198459,
     "historical": 100000
   },
   {
@@ -3050,7 +3452,7 @@
   {
     "itemId": 7372,
     "minBuyout": 0,
-    "marketValue": 493646,
+    "marketValue": 494143,
     "historical": 62429
   },
   {
@@ -3079,7 +3481,7 @@
   },
   {
     "itemId": 7436,
-    "minBuyout": 200000,
+    "minBuyout": 0,
     "marketValue": 200000,
     "historical": 200000
   },
@@ -3134,13 +3536,13 @@
   {
     "itemId": 7483,
     "minBuyout": 0,
-    "marketValue": 14927,
+    "marketValue": 15068,
     "historical": 14065
   },
   {
     "itemId": 7487,
     "minBuyout": 0,
-    "marketValue": 10955,
+    "marketValue": 10349,
     "historical": 12525
   },
   {
@@ -3152,7 +3554,7 @@
   {
     "itemId": 7494,
     "minBuyout": 0,
-    "marketValue": 5992,
+    "marketValue": 5980,
     "historical": 6565
   },
   {
@@ -3176,7 +3578,7 @@
   {
     "itemId": 7533,
     "minBuyout": 0,
-    "marketValue": 6934,
+    "marketValue": 6687,
     "historical": 11112
   },
   {
@@ -3200,7 +3602,7 @@
   {
     "itemId": 7676,
     "minBuyout": 356652,
-    "marketValue": 352849,
+    "marketValue": 353296,
     "historical": 279942
   },
   {
@@ -3223,7 +3625,7 @@
   },
   {
     "itemId": 7752,
-    "minBuyout": 1250000,
+    "minBuyout": 0,
     "marketValue": 1250000,
     "historical": 959998
   },
@@ -3254,25 +3656,25 @@
   {
     "itemId": 7909,
     "minBuyout": 50000,
-    "marketValue": 95488,
+    "marketValue": 92600,
     "historical": 51594
   },
   {
     "itemId": 7910,
     "minBuyout": 16995,
-    "marketValue": 28281,
+    "marketValue": 28295,
     "historical": 15768
   },
   {
     "itemId": 7911,
     "minBuyout": 0,
-    "marketValue": 46501,
+    "marketValue": 44648,
     "historical": 44991
   },
   {
     "itemId": 7912,
     "minBuyout": 7711,
-    "marketValue": 9895,
+    "marketValue": 9898,
     "historical": 34881
   },
   {
@@ -3302,25 +3704,25 @@
   {
     "itemId": 7966,
     "minBuyout": 47500,
-    "marketValue": 45573,
+    "marketValue": 44961,
     "historical": 80223
   },
   {
     "itemId": 7971,
     "minBuyout": 20000,
-    "marketValue": 25563,
+    "marketValue": 25171,
     "historical": 59999
   },
   {
     "itemId": 7972,
     "minBuyout": 62498,
-    "marketValue": 56529,
+    "marketValue": 56814,
     "historical": 61244
   },
   {
     "itemId": 7974,
     "minBuyout": 1500,
-    "marketValue": 8024,
+    "marketValue": 8040,
     "historical": 3511
   },
   {
@@ -3344,13 +3746,13 @@
   {
     "itemId": 8146,
     "minBuyout": 9495,
-    "marketValue": 9065,
+    "marketValue": 9094,
     "historical": 1993
   },
   {
     "itemId": 8150,
-    "minBuyout": 26968,
-    "marketValue": 19835,
+    "minBuyout": 56968,
+    "marketValue": 20110,
     "historical": 9999
   },
   {
@@ -3361,14 +3763,14 @@
   },
   {
     "itemId": 8152,
-    "minBuyout": 0,
-    "marketValue": 52157,
+    "minBuyout": 9900,
+    "marketValue": 44734,
     "historical": 45000
   },
   {
     "itemId": 8153,
     "minBuyout": 40177,
-    "marketValue": 38581,
+    "marketValue": 38666,
     "historical": 25000
   },
   {
@@ -3386,31 +3788,31 @@
   {
     "itemId": 8167,
     "minBuyout": 0,
-    "marketValue": 35328,
+    "marketValue": 32484,
     "historical": 39997
   },
   {
     "itemId": 8168,
     "minBuyout": 0,
-    "marketValue": 15437,
+    "marketValue": 15450,
     "historical": 3999
   },
   {
     "itemId": 8169,
     "minBuyout": 0,
-    "marketValue": 15066,
+    "marketValue": 17164,
     "historical": 10002
   },
   {
     "itemId": 8170,
-    "minBuyout": 0,
-    "marketValue": 14268,
+    "minBuyout": 22469,
+    "marketValue": 14435,
     "historical": 13441
   },
   {
     "itemId": 8171,
     "minBuyout": 0,
-    "marketValue": 27577,
+    "marketValue": 31484,
     "historical": 20561
   },
   {
@@ -3464,7 +3866,7 @@
   {
     "itemId": 8199,
     "minBuyout": 0,
-    "marketValue": 34802,
+    "marketValue": 34396,
     "historical": 35555
   },
   {
@@ -3488,7 +3890,7 @@
   {
     "itemId": 8218,
     "minBuyout": 0,
-    "marketValue": 8469992,
+    "marketValue": 7604827,
     "historical": 233694
   },
   {
@@ -3506,7 +3908,7 @@
   {
     "itemId": 8250,
     "minBuyout": 0,
-    "marketValue": 13914,
+    "marketValue": 13373,
     "historical": 52827
   },
   {
@@ -3518,7 +3920,7 @@
   {
     "itemId": 8269,
     "minBuyout": 20000,
-    "marketValue": 21658,
+    "marketValue": 21377,
     "historical": 21515
   },
   {
@@ -3536,43 +3938,43 @@
   {
     "itemId": 8279,
     "minBuyout": 0,
-    "marketValue": 13681,
+    "marketValue": 13264,
     "historical": 15555
   },
   {
     "itemId": 8291,
     "minBuyout": 10000,
-    "marketValue": 9293,
+    "marketValue": 9432,
     "historical": 10101
   },
   {
     "itemId": 8298,
     "minBuyout": 10000,
-    "marketValue": 11621,
+    "marketValue": 11381,
     "historical": 12525
   },
   {
     "itemId": 8305,
     "minBuyout": 15555,
-    "marketValue": 14599,
+    "marketValue": 14654,
     "historical": 17575
   },
   {
     "itemId": 8343,
-    "minBuyout": 0,
-    "marketValue": 155000,
+    "minBuyout": 9900,
+    "marketValue": 42334,
     "historical": 445498
   },
   {
     "itemId": 8364,
     "minBuyout": 0,
-    "marketValue": 91,
+    "marketValue": 93,
     "historical": 1900000
   },
   {
     "itemId": 8365,
     "minBuyout": 8000,
-    "marketValue": 7694,
+    "marketValue": 7708,
     "historical": 9000
   },
   {
@@ -3584,7 +3986,7 @@
   {
     "itemId": 8391,
     "minBuyout": 0,
-    "marketValue": 9569,
+    "marketValue": 9502,
     "historical": 9876
   },
   {
@@ -3626,7 +4028,7 @@
   {
     "itemId": 8483,
     "minBuyout": 39998,
-    "marketValue": 29399,
+    "marketValue": 24683,
     "historical": 7500
   },
   {
@@ -3638,13 +4040,13 @@
   {
     "itemId": 8491,
     "minBuyout": 6000000,
-    "marketValue": 759998,
+    "marketValue": 1690672,
     "historical": 759998
   },
   {
     "itemId": 8492,
-    "minBuyout": 0,
-    "marketValue": 1641450,
+    "minBuyout": 1500000,
+    "marketValue": 1547952,
     "historical": 54499
   },
   {
@@ -3656,61 +4058,67 @@
   {
     "itemId": 8827,
     "minBuyout": 62299,
-    "marketValue": 75956,
+    "marketValue": 74697,
     "historical": 63319
   },
   {
     "itemId": 8831,
     "minBuyout": 50000,
-    "marketValue": 51400,
+    "marketValue": 51114,
     "historical": 74999
   },
   {
     "itemId": 8836,
     "minBuyout": 0,
-    "marketValue": 59711,
+    "marketValue": 59767,
     "historical": 59993
   },
   {
     "itemId": 8838,
     "minBuyout": 8977,
-    "marketValue": 3469,
+    "marketValue": 3466,
     "historical": 12286
   },
   {
     "itemId": 8839,
     "minBuyout": 19999,
-    "marketValue": 42928,
+    "marketValue": 42764,
     "historical": 49481
   },
   {
     "itemId": 8845,
     "minBuyout": 41057,
-    "marketValue": 39878,
+    "marketValue": 39859,
     "historical": 39990
   },
   {
     "itemId": 8846,
     "minBuyout": 49995,
-    "marketValue": 73853,
+    "marketValue": 76057,
     "historical": 49999
   },
   {
+    "itemId": 8924,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4589
+  },
+  {
     "itemId": 8925,
-    "minBuyout": 0,
+    "minBuyout": 9900,
     "marketValue": 7500,
     "historical": 24693
   },
   {
     "itemId": 8932,
     "minBuyout": 28889,
-    "marketValue": 29071,
+    "marketValue": 28308,
     "historical": 1469344
   },
   {
     "itemId": 8948,
     "minBuyout": 0,
-    "marketValue": 791,
+    "marketValue": 790,
     "historical": 8000
   },
   {
@@ -3720,9 +4128,15 @@
     "historical": 1900000
   },
   {
+    "itemId": 8953,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
     "itemId": 8956,
     "minBuyout": 100000,
-    "marketValue": 157606,
+    "marketValue": 155860,
     "historical": 122951
   },
   {
@@ -3740,13 +4154,13 @@
   {
     "itemId": 9030,
     "minBuyout": 0,
-    "marketValue": 89760,
+    "marketValue": 87969,
     "historical": 100000
   },
   {
     "itemId": 9036,
     "minBuyout": 74999,
-    "marketValue": 78184,
+    "marketValue": 78052,
     "historical": 80000
   },
   {
@@ -3758,12 +4172,12 @@
   {
     "itemId": 9088,
     "minBuyout": 179993,
-    "marketValue": 182450,
+    "marketValue": 182360,
     "historical": 178784
   },
   {
     "itemId": 9154,
-    "minBuyout": 31667,
+    "minBuyout": 31666,
     "marketValue": 24343,
     "historical": 9490
   },
@@ -3776,7 +4190,7 @@
   {
     "itemId": 9172,
     "minBuyout": 0,
-    "marketValue": 85776,
+    "marketValue": 85815,
     "historical": 66230
   },
   {
@@ -3800,13 +4214,13 @@
   {
     "itemId": 9224,
     "minBuyout": 92462,
-    "marketValue": 93142,
+    "marketValue": 92815,
     "historical": 68669
   },
   {
     "itemId": 9233,
-    "minBuyout": 0,
-    "marketValue": 35300,
+    "minBuyout": 9900,
+    "marketValue": 24378,
     "historical": 697325
   },
   {
@@ -3836,7 +4250,7 @@
   {
     "itemId": 9254,
     "minBuyout": 0,
-    "marketValue": 38038,
+    "marketValue": 36947,
     "historical": 49950
   },
   {
@@ -3848,13 +4262,13 @@
   {
     "itemId": 9262,
     "minBuyout": 9015,
-    "marketValue": 10335,
+    "marketValue": 10421,
     "historical": 30000
   },
   {
     "itemId": 9264,
     "minBuyout": 97498,
-    "marketValue": 76562,
+    "marketValue": 76721,
     "historical": 67498
   },
   {
@@ -3878,7 +4292,7 @@
   {
     "itemId": 9296,
     "minBuyout": 29999578,
-    "marketValue": 38427096,
+    "marketValue": 38100441,
     "historical": 29999578
   },
   {
@@ -3980,7 +4394,7 @@
   {
     "itemId": 9482,
     "minBuyout": 0,
-    "marketValue": 129475,
+    "marketValue": 127854,
     "historical": 200000
   },
   {
@@ -3997,8 +4411,8 @@
   },
   {
     "itemId": 9765,
-    "minBuyout": 150000,
-    "marketValue": 103544,
+    "minBuyout": 0,
+    "marketValue": 113344,
     "historical": 1500
   },
   {
@@ -4021,7 +4435,7 @@
   },
   {
     "itemId": 9781,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 150000,
     "historical": 19900
   },
@@ -4033,7 +4447,7 @@
   },
   {
     "itemId": 9795,
-    "minBuyout": 150000,
+    "minBuyout": 200000,
     "marketValue": 144090,
     "historical": 23200
   },
@@ -4057,19 +4471,19 @@
   },
   {
     "itemId": 9820,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 33400
   },
   {
     "itemId": 9822,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 100000,
     "historical": 65000
   },
   {
     "itemId": 9823,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 10000
   },
@@ -4081,7 +4495,7 @@
   },
   {
     "itemId": 9827,
-    "minBuyout": 150000,
+    "minBuyout": 0,
     "marketValue": 150000,
     "historical": 13024
   },
@@ -4136,7 +4550,7 @@
   {
     "itemId": 9924,
     "minBuyout": 12525,
-    "marketValue": 14620,
+    "marketValue": 14251,
     "historical": 15555
   },
   {
@@ -4160,7 +4574,7 @@
   {
     "itemId": 9953,
     "minBuyout": 0,
-    "marketValue": 7838,
+    "marketValue": 7644,
     "historical": 11212
   },
   {
@@ -4184,7 +4598,7 @@
   {
     "itemId": 9973,
     "minBuyout": 10000,
-    "marketValue": 11746,
+    "marketValue": 11357,
     "historical": 11263
   },
   {
@@ -4202,7 +4616,7 @@
   {
     "itemId": 10035,
     "minBuyout": 0,
-    "marketValue": 155221,
+    "marketValue": 155258,
     "historical": 155493
   },
   {
@@ -4256,7 +4670,7 @@
   {
     "itemId": 10073,
     "minBuyout": 0,
-    "marketValue": 12525,
+    "marketValue": 12482,
     "historical": 12525
   },
   {
@@ -4268,7 +4682,7 @@
   {
     "itemId": 10076,
     "minBuyout": 10000,
-    "marketValue": 9700,
+    "marketValue": 9734,
     "historical": 10000
   },
   {
@@ -4292,13 +4706,13 @@
   {
     "itemId": 10174,
     "minBuyout": 12525,
-    "marketValue": 11826,
+    "marketValue": 11981,
     "historical": 12525
   },
   {
     "itemId": 10185,
     "minBuyout": 0,
-    "marketValue": 11729,
+    "marketValue": 11671,
     "historical": 49995
   },
   {
@@ -4316,7 +4730,7 @@
   {
     "itemId": 10194,
     "minBuyout": 10000,
-    "marketValue": 11021,
+    "marketValue": 10817,
     "historical": 12525
   },
   {
@@ -4346,13 +4760,13 @@
   {
     "itemId": 10231,
     "minBuyout": 12525,
-    "marketValue": 14290,
+    "marketValue": 13868,
     "historical": 15555
   },
   {
     "itemId": 10234,
     "minBuyout": 15555,
-    "marketValue": 21864,
+    "marketValue": 20758,
     "historical": 60000
   },
   {
@@ -4364,7 +4778,7 @@
   {
     "itemId": 10242,
     "minBuyout": 12525,
-    "marketValue": 14942,
+    "marketValue": 14560,
     "historical": 15555
   },
   {
@@ -4376,13 +4790,13 @@
   {
     "itemId": 10285,
     "minBuyout": 9996,
-    "marketValue": 7108,
+    "marketValue": 7215,
     "historical": 7763
   },
   {
     "itemId": 10286,
     "minBuyout": 15000,
-    "marketValue": 21648,
+    "marketValue": 21239,
     "historical": 19773
   },
   {
@@ -4398,6 +4812,12 @@
     "historical": 74571
   },
   {
+    "itemId": 10290,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 108444
+  },
+  {
     "itemId": 10301,
     "minBuyout": 0,
     "marketValue": 2880000,
@@ -4406,13 +4826,13 @@
   {
     "itemId": 10305,
     "minBuyout": 0,
-    "marketValue": 109075,
+    "marketValue": 104873,
     "historical": 49998
   },
   {
     "itemId": 10306,
     "minBuyout": 59971,
-    "marketValue": 59382,
+    "marketValue": 59381,
     "historical": 29993
   },
   {
@@ -4424,19 +4844,19 @@
   {
     "itemId": 10308,
     "minBuyout": 10016993,
-    "marketValue": 4030796,
+    "marketValue": 3932644,
     "historical": 29996
   },
   {
     "itemId": 10309,
     "minBuyout": 0,
-    "marketValue": 180235,
+    "marketValue": 180228,
     "historical": 249988
   },
   {
     "itemId": 10310,
     "minBuyout": 99957,
-    "marketValue": 136137,
+    "marketValue": 134697,
     "historical": 133416
   },
   {
@@ -4453,7 +4873,7 @@
   },
   {
     "itemId": 10316,
-    "minBuyout": 200000,
+    "minBuyout": 300000,
     "marketValue": 200000,
     "historical": 200000
   },
@@ -4495,26 +4915,26 @@
   },
   {
     "itemId": 10405,
-    "minBuyout": 0,
-    "marketValue": 161015,
+    "minBuyout": 200000,
+    "marketValue": 169870,
     "historical": 150000
   },
   {
     "itemId": 10407,
-    "minBuyout": 0,
-    "marketValue": 162294,
+    "minBuyout": 200000,
+    "marketValue": 164207,
     "historical": 100000
   },
   {
     "itemId": 10413,
-    "minBuyout": 0,
-    "marketValue": 465424,
+    "minBuyout": 600000,
+    "marketValue": 500910,
     "historical": 459989
   },
   {
     "itemId": 10505,
     "minBuyout": 0,
-    "marketValue": 19104,
+    "marketValue": 19318,
     "historical": 51495
   },
   {
@@ -4526,13 +4946,13 @@
   {
     "itemId": 10513,
     "minBuyout": 0,
-    "marketValue": 86,
+    "marketValue": 88,
     "historical": 100
   },
   {
     "itemId": 10514,
     "minBuyout": 0,
-    "marketValue": 9647,
+    "marketValue": 9702,
     "historical": 12817
   },
   {
@@ -4562,13 +4982,13 @@
   {
     "itemId": 10559,
     "minBuyout": 10000,
-    "marketValue": 18753,
+    "marketValue": 19037,
     "historical": 44996
   },
   {
     "itemId": 10560,
     "minBuyout": 354188,
-    "marketValue": 343077,
+    "marketValue": 343512,
     "historical": 359163
   },
   {
@@ -4580,7 +5000,7 @@
   {
     "itemId": 10562,
     "minBuyout": 2500,
-    "marketValue": 5372,
+    "marketValue": 5277,
     "historical": 974998
   },
   {
@@ -4598,7 +5018,7 @@
   {
     "itemId": 10593,
     "minBuyout": 0,
-    "marketValue": 114664,
+    "marketValue": 113075,
     "historical": 18999
   },
   {
@@ -4610,13 +5030,13 @@
   {
     "itemId": 10620,
     "minBuyout": 19990,
-    "marketValue": 26993,
+    "marketValue": 27197,
     "historical": 35983
   },
   {
     "itemId": 10646,
     "minBuyout": 0,
-    "marketValue": 605724,
+    "marketValue": 626427,
     "historical": 399975
   },
   {
@@ -4634,31 +5054,31 @@
   {
     "itemId": 10938,
     "minBuyout": 2083,
-    "marketValue": 4923,
+    "marketValue": 4785,
     "historical": 11918
   },
   {
     "itemId": 10939,
     "minBuyout": 2090,
-    "marketValue": 5359,
+    "marketValue": 5281,
     "historical": 9009
   },
   {
     "itemId": 10940,
     "minBuyout": 488,
-    "marketValue": 3597,
+    "marketValue": 3590,
     "historical": 3320
   },
   {
     "itemId": 10978,
     "minBuyout": 903,
-    "marketValue": 10993,
+    "marketValue": 11062,
     "historical": 14825
   },
   {
     "itemId": 10998,
     "minBuyout": 2003,
-    "marketValue": 11256,
+    "marketValue": 10854,
     "historical": 32498
   },
   {
@@ -4688,19 +5108,19 @@
   {
     "itemId": 11039,
     "minBuyout": 100000,
-    "marketValue": 145499,
+    "marketValue": 145380,
     "historical": 105292
   },
   {
     "itemId": 11040,
     "minBuyout": 0,
-    "marketValue": 8212,
+    "marketValue": 8231,
     "historical": 9994
   },
   {
     "itemId": 11078,
     "minBuyout": 0,
-    "marketValue": 592,
+    "marketValue": 594,
     "historical": 658
   },
   {
@@ -4712,19 +5132,19 @@
   {
     "itemId": 11082,
     "minBuyout": 5634,
-    "marketValue": 22933,
+    "marketValue": 20068,
     "historical": 49999
   },
   {
     "itemId": 11083,
-    "minBuyout": 1372,
-    "marketValue": 6056,
+    "minBuyout": 10000,
+    "marketValue": 5988,
     "historical": 9994
   },
   {
     "itemId": 11084,
     "minBuyout": 1551,
-    "marketValue": 16242,
+    "marketValue": 16741,
     "historical": 9993
   },
   {
@@ -4736,55 +5156,55 @@
   {
     "itemId": 11101,
     "minBuyout": 10105,
-    "marketValue": 154114,
+    "marketValue": 147801,
     "historical": 159998
   },
   {
     "itemId": 11128,
     "minBuyout": 0,
-    "marketValue": 52326,
+    "marketValue": 43818,
     "historical": 496666
   },
   {
     "itemId": 11134,
     "minBuyout": 17990,
-    "marketValue": 18173,
+    "marketValue": 18098,
     "historical": 18796
   },
   {
     "itemId": 11135,
     "minBuyout": 4090,
-    "marketValue": 8686,
+    "marketValue": 8522,
     "historical": 19998
   },
   {
     "itemId": 11137,
     "minBuyout": 8097,
-    "marketValue": 9239,
+    "marketValue": 9209,
     "historical": 9067
   },
   {
     "itemId": 11138,
     "minBuyout": 83,
-    "marketValue": 294640,
+    "marketValue": 274558,
     "historical": 29996
   },
   {
     "itemId": 11139,
     "minBuyout": 2080,
-    "marketValue": 50560,
+    "marketValue": 47511,
     "historical": 49996
   },
   {
     "itemId": 11144,
-    "minBuyout": 110000,
+    "minBuyout": 0,
     "marketValue": 110000,
     "historical": 110000
   },
   {
     "itemId": 11152,
     "minBuyout": 1500000,
-    "marketValue": 1530968,
+    "marketValue": 1533270,
     "historical": 9999999
   },
   {
@@ -4802,61 +5222,61 @@
   {
     "itemId": 11167,
     "minBuyout": 1120000,
-    "marketValue": 1186548,
+    "marketValue": 1167633,
     "historical": 880000
   },
   {
     "itemId": 11174,
     "minBuyout": 64999,
-    "marketValue": 56602,
+    "marketValue": 57903,
     "historical": 49500
   },
   {
     "itemId": 11175,
     "minBuyout": 500000,
-    "marketValue": 80161,
+    "marketValue": 77001,
     "historical": 125000
   },
   {
     "itemId": 11176,
     "minBuyout": 11993,
-    "marketValue": 11390,
+    "marketValue": 11263,
     "historical": 6486
   },
   {
     "itemId": 11177,
     "minBuyout": 0,
-    "marketValue": 273097,
+    "marketValue": 273393,
     "historical": 294499
   },
   {
     "itemId": 11178,
     "minBuyout": 198999,
-    "marketValue": 101419,
+    "marketValue": 104637,
     "historical": 180624
   },
   {
     "itemId": 11184,
     "minBuyout": 4995,
-    "marketValue": 6204,
+    "marketValue": 6195,
     "historical": 13789
   },
   {
     "itemId": 11185,
     "minBuyout": 4742,
-    "marketValue": 4826,
+    "marketValue": 4851,
     "historical": 4999
   },
   {
     "itemId": 11186,
     "minBuyout": 5857,
-    "marketValue": 6311,
+    "marketValue": 6320,
     "historical": 12956
   },
   {
     "itemId": 11188,
     "minBuyout": 4509,
-    "marketValue": 5080,
+    "marketValue": 5077,
     "historical": 4511
   },
   {
@@ -4886,7 +5306,7 @@
   {
     "itemId": 11225,
     "minBuyout": 49999,
-    "marketValue": 67410,
+    "marketValue": 68696,
     "historical": 99999
   },
   {
@@ -4894,6 +5314,12 @@
     "minBuyout": 0,
     "marketValue": 9889992,
     "historical": 9999992
+  },
+  {
+    "itemId": 11284,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
   },
   {
     "itemId": 11287,
@@ -4928,13 +5354,13 @@
   {
     "itemId": 11370,
     "minBuyout": 9999,
-    "marketValue": 9518,
+    "marketValue": 9469,
     "historical": 99999
   },
   {
     "itemId": 11382,
     "minBuyout": 0,
-    "marketValue": 7509001,
+    "marketValue": 6435896,
     "historical": 1200000
   },
   {
@@ -4982,7 +5408,7 @@
   {
     "itemId": 11754,
     "minBuyout": 191106,
-    "marketValue": 145991,
+    "marketValue": 148827,
     "historical": 80518
   },
   {
@@ -5012,13 +5438,13 @@
   {
     "itemId": 11981,
     "minBuyout": 0,
-    "marketValue": 165573,
+    "marketValue": 165339,
     "historical": 150000
   },
   {
     "itemId": 11991,
     "minBuyout": 0,
-    "marketValue": 7407,
+    "marketValue": 6686,
     "historical": 60000
   },
   {
@@ -5054,55 +5480,55 @@
   {
     "itemId": 12037,
     "minBuyout": 1939,
-    "marketValue": 2137,
+    "marketValue": 2130,
     "historical": 4998
   },
   {
     "itemId": 12053,
-    "minBuyout": 151500,
-    "marketValue": 163959,
+    "minBuyout": 200000,
+    "marketValue": 161272,
     "historical": 150000
   },
   {
     "itemId": 12164,
     "minBuyout": 0,
-    "marketValue": 6756,
+    "marketValue": 6461,
     "historical": 9999
   },
   {
     "itemId": 12184,
     "minBuyout": 3998,
-    "marketValue": 12456,
+    "marketValue": 12186,
     "historical": 9999
   },
   {
     "itemId": 12202,
     "minBuyout": 1424,
-    "marketValue": 7784,
+    "marketValue": 7604,
     "historical": 8570
   },
   {
     "itemId": 12203,
     "minBuyout": 2429,
-    "marketValue": 2236,
+    "marketValue": 2239,
     "historical": 4053
   },
   {
     "itemId": 12205,
     "minBuyout": 1894,
-    "marketValue": 3293,
+    "marketValue": 3285,
     "historical": 9894
   },
   {
     "itemId": 12207,
     "minBuyout": 5704,
-    "marketValue": 90165,
+    "marketValue": 89883,
     "historical": 29998
   },
   {
     "itemId": 12208,
     "minBuyout": 1668,
-    "marketValue": 6564,
+    "marketValue": 6483,
     "historical": 2297
   },
   {
@@ -5114,13 +5540,13 @@
   {
     "itemId": 12219,
     "minBuyout": 0,
-    "marketValue": 17593,
+    "marketValue": 16799,
     "historical": 9982
   },
   {
     "itemId": 12223,
     "minBuyout": 0,
-    "marketValue": 889,
+    "marketValue": 883,
     "historical": 950367
   },
   {
@@ -5168,37 +5594,37 @@
   {
     "itemId": 12359,
     "minBuyout": 15000,
-    "marketValue": 31405,
+    "marketValue": 30260,
     "historical": 21411
   },
   {
     "itemId": 12360,
     "minBuyout": 540000,
-    "marketValue": 531594,
+    "marketValue": 531836,
     "historical": 520500
   },
   {
     "itemId": 12361,
     "minBuyout": 50000,
-    "marketValue": 74699,
+    "marketValue": 73852,
     "historical": 69999
   },
   {
     "itemId": 12363,
     "minBuyout": 75000,
-    "marketValue": 106459,
+    "marketValue": 103719,
     "historical": 194368
   },
   {
     "itemId": 12364,
     "minBuyout": 129999,
-    "marketValue": 136171,
+    "marketValue": 134624,
     "historical": 146211
   },
   {
     "itemId": 12365,
-    "minBuyout": 4498,
-    "marketValue": 3947,
+    "minBuyout": 4499,
+    "marketValue": 3962,
     "historical": 8000
   },
   {
@@ -5239,7 +5665,7 @@
   },
   {
     "itemId": 12655,
-    "minBuyout": 9999,
+    "minBuyout": 0,
     "marketValue": 23980,
     "historical": 66154
   },
@@ -5258,7 +5684,7 @@
   {
     "itemId": 12694,
     "minBuyout": 0,
-    "marketValue": 14028,
+    "marketValue": 14468,
     "historical": 80000
   },
   {
@@ -5276,31 +5702,31 @@
   {
     "itemId": 12799,
     "minBuyout": 209000,
-    "marketValue": 110254,
+    "marketValue": 107008,
     "historical": 82262
   },
   {
     "itemId": 12800,
     "minBuyout": 0,
-    "marketValue": 288547,
+    "marketValue": 306788,
     "historical": 197373
   },
   {
     "itemId": 12803,
     "minBuyout": 19000,
-    "marketValue": 67578,
+    "marketValue": 61420,
     "historical": 89498
   },
   {
     "itemId": 12804,
     "minBuyout": 0,
-    "marketValue": 57342,
+    "marketValue": 57502,
     "historical": 41487
   },
   {
     "itemId": 12808,
     "minBuyout": 24999,
-    "marketValue": 40462,
+    "marketValue": 40005,
     "historical": 39990
   },
   {
@@ -5312,37 +5738,37 @@
   {
     "itemId": 12810,
     "minBuyout": 42055,
-    "marketValue": 40552,
+    "marketValue": 40407,
     "historical": 42000
   },
   {
     "itemId": 12811,
     "minBuyout": 0,
-    "marketValue": 496174,
+    "marketValue": 496154,
     "historical": 419788
   },
   {
     "itemId": 12820,
-    "minBuyout": 24995,
-    "marketValue": 19075,
+    "minBuyout": 24994,
+    "marketValue": 19129,
     "historical": 30079
   },
   {
     "itemId": 12828,
     "minBuyout": 24858,
-    "marketValue": 22830,
+    "marketValue": 23216,
     "historical": 24858
   },
   {
     "itemId": 12833,
-    "minBuyout": 0,
-    "marketValue": 769467,
+    "minBuyout": 800000,
+    "marketValue": 765731,
     "historical": 775000
   },
   {
     "itemId": 12836,
     "minBuyout": 0,
-    "marketValue": 64213,
+    "marketValue": 65938,
     "historical": 289074
   },
   {
@@ -5384,7 +5810,7 @@
   {
     "itemId": 12990,
     "minBuyout": 0,
-    "marketValue": 222333,
+    "marketValue": 231133,
     "historical": 404998
   },
   {
@@ -5408,7 +5834,7 @@
   {
     "itemId": 13011,
     "minBuyout": 369998,
-    "marketValue": 1442440,
+    "marketValue": 1401928,
     "historical": 1999999
   },
   {
@@ -5450,7 +5876,7 @@
   {
     "itemId": 13036,
     "minBuyout": 0,
-    "marketValue": 669996,
+    "marketValue": 660865,
     "historical": 997892
   },
   {
@@ -5467,8 +5893,8 @@
   },
   {
     "itemId": 13040,
-    "minBuyout": 151308,
-    "marketValue": 305058,
+    "minBuyout": 0,
+    "marketValue": 274728,
     "historical": 700000
   },
   {
@@ -5516,7 +5942,7 @@
   {
     "itemId": 13074,
     "minBuyout": 279989,
-    "marketValue": 249887,
+    "marketValue": 266478,
     "historical": 279989
   },
   {
@@ -5666,7 +6092,7 @@
   {
     "itemId": 13422,
     "minBuyout": 21666,
-    "marketValue": 20224,
+    "marketValue": 20170,
     "historical": 13243
   },
   {
@@ -5678,19 +6104,19 @@
   {
     "itemId": 13442,
     "minBuyout": 0,
-    "marketValue": 34914,
+    "marketValue": 34264,
     "historical": 95932
   },
   {
     "itemId": 13443,
     "minBuyout": 4763,
-    "marketValue": 4965,
+    "marketValue": 4957,
     "historical": 6968
   },
   {
     "itemId": 13444,
     "minBuyout": 9998,
-    "marketValue": 19085,
+    "marketValue": 19062,
     "historical": 15091
   },
   {
@@ -5702,25 +6128,25 @@
   {
     "itemId": 13446,
     "minBuyout": 399,
-    "marketValue": 3202,
+    "marketValue": 3097,
     "historical": 5292
   },
   {
     "itemId": 13452,
     "minBuyout": 0,
-    "marketValue": 538126,
+    "marketValue": 534856,
     "historical": 149998
   },
   {
     "itemId": 13454,
     "minBuyout": 209989,
-    "marketValue": 175527,
+    "marketValue": 175128,
     "historical": 159991
   },
   {
     "itemId": 13455,
     "minBuyout": 0,
-    "marketValue": 87833,
+    "marketValue": 87213,
     "historical": 49616
   },
   {
@@ -5732,37 +6158,37 @@
   {
     "itemId": 13463,
     "minBuyout": 29989,
-    "marketValue": 52105,
+    "marketValue": 50998,
     "historical": 44697
   },
   {
     "itemId": 13464,
     "minBuyout": 27726,
-    "marketValue": 57598,
+    "marketValue": 53099,
     "historical": 26663
   },
   {
     "itemId": 13465,
     "minBuyout": 67979,
-    "marketValue": 60459,
+    "marketValue": 61052,
     "historical": 34981
   },
   {
     "itemId": 13466,
     "minBuyout": 25000,
-    "marketValue": 40399,
+    "marketValue": 40279,
     "historical": 39979
   },
   {
     "itemId": 13467,
     "minBuyout": 19997,
-    "marketValue": 33690,
+    "marketValue": 33537,
     "historical": 18888
   },
   {
     "itemId": 13468,
     "minBuyout": 338993,
-    "marketValue": 416932,
+    "marketValue": 415571,
     "historical": 509990
   },
   {
@@ -5774,7 +6200,7 @@
   {
     "itemId": 13490,
     "minBuyout": 1999999,
-    "marketValue": 916186,
+    "marketValue": 898782,
     "historical": 2000000
   },
   {
@@ -5816,7 +6242,7 @@
   {
     "itemId": 13511,
     "minBuyout": 2200000,
-    "marketValue": 2130439,
+    "marketValue": 2136133,
     "historical": 1731523
   },
   {
@@ -5828,7 +6254,7 @@
   {
     "itemId": 13520,
     "minBuyout": 5076093,
-    "marketValue": 5188541,
+    "marketValue": 5186912,
     "historical": 5070459
   },
   {
@@ -5840,13 +6266,13 @@
   {
     "itemId": 13754,
     "minBuyout": 1572,
-    "marketValue": 4605,
+    "marketValue": 4920,
     "historical": 8500
   },
   {
     "itemId": 13755,
     "minBuyout": 0,
-    "marketValue": 7410,
+    "marketValue": 6202,
     "historical": 109997
   },
   {
@@ -5858,13 +6284,13 @@
   {
     "itemId": 13757,
     "minBuyout": 44215,
-    "marketValue": 49450,
+    "marketValue": 49238,
     "historical": 50290
   },
   {
     "itemId": 13758,
     "minBuyout": 2371,
-    "marketValue": 3019,
+    "marketValue": 3038,
     "historical": 11250
   },
   {
@@ -5876,7 +6302,7 @@
   {
     "itemId": 13760,
     "minBuyout": 9994,
-    "marketValue": 9941,
+    "marketValue": 9920,
     "historical": 17549
   },
   {
@@ -5888,31 +6314,31 @@
   {
     "itemId": 13882,
     "minBuyout": 9025,
-    "marketValue": 9267,
+    "marketValue": 9257,
     "historical": 10000
   },
   {
     "itemId": 13885,
     "minBuyout": 19999,
-    "marketValue": 17310,
+    "marketValue": 17812,
     "historical": 19999
   },
   {
     "itemId": 13888,
-    "minBuyout": 50000,
-    "marketValue": 46151,
+    "minBuyout": 45000,
+    "marketValue": 46055,
     "historical": 50000
   },
   {
     "itemId": 13889,
     "minBuyout": 9021,
-    "marketValue": 9753,
+    "marketValue": 9728,
     "historical": 9999
   },
   {
     "itemId": 13890,
     "minBuyout": 8574,
-    "marketValue": 7721,
+    "marketValue": 7789,
     "historical": 290
   },
   {
@@ -5924,13 +6350,13 @@
   {
     "itemId": 13926,
     "minBuyout": 399999,
-    "marketValue": 616951,
+    "marketValue": 609330,
     "historical": 727492
   },
   {
     "itemId": 13928,
     "minBuyout": 0,
-    "marketValue": 10954,
+    "marketValue": 10948,
     "historical": 960000
   },
   {
@@ -5942,19 +6368,19 @@
   {
     "itemId": 13931,
     "minBuyout": 5000,
-    "marketValue": 2437,
+    "marketValue": 2434,
     "historical": 10989
   },
   {
     "itemId": 13932,
     "minBuyout": 0,
-    "marketValue": 6938,
+    "marketValue": 7058,
     "historical": 1900000
   },
   {
     "itemId": 13934,
     "minBuyout": 0,
-    "marketValue": 31112,
+    "marketValue": 31214,
     "historical": 24182
   },
   {
@@ -5972,7 +6398,7 @@
   {
     "itemId": 13947,
     "minBuyout": 400000,
-    "marketValue": 411091,
+    "marketValue": 407633,
     "historical": 200000
   },
   {
@@ -5990,19 +6416,19 @@
   {
     "itemId": 14046,
     "minBuyout": 0,
-    "marketValue": 116866,
+    "marketValue": 116954,
     "historical": 53800
   },
   {
     "itemId": 14047,
     "minBuyout": 569,
-    "marketValue": 1288,
+    "marketValue": 1252,
     "historical": 1196
   },
   {
     "itemId": 14048,
     "minBuyout": 0,
-    "marketValue": 17522,
+    "marketValue": 17094,
     "historical": 19997
   },
   {
@@ -6044,13 +6470,13 @@
   {
     "itemId": 14155,
     "minBuyout": 0,
-    "marketValue": 179914,
+    "marketValue": 179920,
     "historical": 119996
   },
   {
     "itemId": 14170,
     "minBuyout": 200000,
-    "marketValue": 168059,
+    "marketValue": 169902,
     "historical": 100000
   },
   {
@@ -6068,13 +6494,13 @@
   {
     "itemId": 14227,
     "minBuyout": 149999,
-    "marketValue": 113940,
+    "marketValue": 118276,
     "historical": 115831
   },
   {
     "itemId": 14230,
     "minBuyout": 0,
-    "marketValue": 6495,
+    "marketValue": 6132,
     "historical": 7575
   },
   {
@@ -6092,13 +6518,13 @@
   {
     "itemId": 14256,
     "minBuyout": 0,
-    "marketValue": 23399,
+    "marketValue": 23955,
     "historical": 27499
   },
   {
     "itemId": 14257,
     "minBuyout": 10000,
-    "marketValue": 8238,
+    "marketValue": 8560,
     "historical": 9999
   },
   {
@@ -6115,8 +6541,8 @@
   },
   {
     "itemId": 14341,
-    "minBuyout": 0,
-    "marketValue": 5232075,
+    "minBuyout": 9900,
+    "marketValue": 1925426,
     "historical": 1900000
   },
   {
@@ -6128,13 +6554,13 @@
   {
     "itemId": 14343,
     "minBuyout": 64997,
-    "marketValue": 66891,
+    "marketValue": 66896,
     "historical": 45995
   },
   {
     "itemId": 14344,
     "minBuyout": 174998,
-    "marketValue": 164820,
+    "marketValue": 166078,
     "historical": 142492
   },
   {
@@ -6188,13 +6614,13 @@
   {
     "itemId": 14482,
     "minBuyout": 0,
-    "marketValue": 11539,
+    "marketValue": 10156,
     "historical": 25000
   },
   {
     "itemId": 14499,
     "minBuyout": 0,
-    "marketValue": 708142,
+    "marketValue": 740924,
     "historical": 604981
   },
   {
@@ -6212,7 +6638,7 @@
   {
     "itemId": 14526,
     "minBuyout": 0,
-    "marketValue": 28717,
+    "marketValue": 28885,
     "historical": 74999
   },
   {
@@ -6242,7 +6668,7 @@
   {
     "itemId": 14606,
     "minBuyout": 0,
-    "marketValue": 6495,
+    "marketValue": 6132,
     "historical": 5555
   },
   {
@@ -6260,7 +6686,7 @@
   {
     "itemId": 14656,
     "minBuyout": 0,
-    "marketValue": 6319,
+    "marketValue": 6051,
     "historical": 12525
   },
   {
@@ -6278,7 +6704,7 @@
   {
     "itemId": 14725,
     "minBuyout": 800,
-    "marketValue": 15933,
+    "marketValue": 14635,
     "historical": 3999
   },
   {
@@ -6422,13 +6848,13 @@
   {
     "itemId": 15215,
     "minBuyout": 22525,
-    "marketValue": 23719,
+    "marketValue": 23789,
     "historical": 25555
   },
   {
     "itemId": 15217,
     "minBuyout": 45555,
-    "marketValue": 43995,
+    "marketValue": 44204,
     "historical": 45555
   },
   {
@@ -6457,13 +6883,13 @@
   },
   {
     "itemId": 15241,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 100000,
     "historical": 40000
   },
   {
     "itemId": 15242,
-    "minBuyout": 150100,
+    "minBuyout": 0,
     "marketValue": 150100,
     "historical": 220000
   },
@@ -6488,7 +6914,7 @@
   {
     "itemId": 15255,
     "minBuyout": 0,
-    "marketValue": 70316,
+    "marketValue": 69426,
     "historical": 80000
   },
   {
@@ -6506,12 +6932,12 @@
   {
     "itemId": 15263,
     "minBuyout": 45555,
-    "marketValue": 97858,
+    "marketValue": 93824,
     "historical": 72778
   },
   {
     "itemId": 15269,
-    "minBuyout": 200000,
+    "minBuyout": 0,
     "marketValue": 200000,
     "historical": 20000
   },
@@ -6524,7 +6950,7 @@
   {
     "itemId": 15271,
     "minBuyout": 55555,
-    "marketValue": 58374,
+    "marketValue": 58028,
     "historical": 65555
   },
   {
@@ -6632,7 +7058,7 @@
   {
     "itemId": 15370,
     "minBuyout": 0,
-    "marketValue": 6830,
+    "marketValue": 6643,
     "historical": 7575
   },
   {
@@ -6757,7 +7183,7 @@
   },
   {
     "itemId": 15537,
-    "minBuyout": 0,
+    "minBuyout": 150000,
     "marketValue": 150000,
     "historical": 150000
   },
@@ -6835,7 +7261,7 @@
   },
   {
     "itemId": 15972,
-    "minBuyout": 200000,
+    "minBuyout": 0,
     "marketValue": 200000,
     "historical": 30000
   },
@@ -6848,13 +7274,13 @@
   {
     "itemId": 15992,
     "minBuyout": 0,
-    "marketValue": 3141023,
+    "marketValue": 2089324,
     "historical": 19999
   },
   {
     "itemId": 15994,
     "minBuyout": 26340,
-    "marketValue": 10154,
+    "marketValue": 10014,
     "historical": 19999
   },
   {
@@ -6866,7 +7292,7 @@
   {
     "itemId": 16000,
     "minBuyout": 0,
-    "marketValue": 3012422,
+    "marketValue": 2906246,
     "historical": 116594
   },
   {
@@ -6890,19 +7316,19 @@
   {
     "itemId": 16040,
     "minBuyout": 234031,
-    "marketValue": 239967,
+    "marketValue": 239744,
     "historical": 244862
   },
   {
     "itemId": 16046,
     "minBuyout": 0,
-    "marketValue": 30190,
+    "marketValue": 30271,
     "historical": 49162
   },
   {
     "itemId": 16050,
     "minBuyout": 0,
-    "marketValue": 22053,
+    "marketValue": 22031,
     "historical": 86995
   },
   {
@@ -6920,7 +7346,7 @@
   {
     "itemId": 16072,
     "minBuyout": 0,
-    "marketValue": 251111,
+    "marketValue": 251103,
     "historical": 59994
   },
   {
@@ -6932,7 +7358,7 @@
   {
     "itemId": 16084,
     "minBuyout": 0,
-    "marketValue": 135157,
+    "marketValue": 135522,
     "historical": 41580
   },
   {
@@ -6962,25 +7388,25 @@
   {
     "itemId": 16202,
     "minBuyout": 18998,
-    "marketValue": 24170,
+    "marketValue": 23495,
     "historical": 37937
   },
   {
     "itemId": 16203,
     "minBuyout": 41979,
-    "marketValue": 42310,
+    "marketValue": 42436,
     "historical": 69996
   },
   {
     "itemId": 16204,
     "minBuyout": 9991,
-    "marketValue": 15708,
+    "marketValue": 15287,
     "historical": 10000
   },
   {
     "itemId": 16218,
-    "minBuyout": 0,
-    "marketValue": 1169424,
+    "minBuyout": 1200000,
+    "marketValue": 1167149,
     "historical": 900000
   },
   {
@@ -7004,13 +7430,13 @@
   {
     "itemId": 16249,
     "minBuyout": 0,
-    "marketValue": 331738,
+    "marketValue": 332965,
     "historical": 775000
   },
   {
     "itemId": 16251,
     "minBuyout": 149999,
-    "marketValue": 190707,
+    "marketValue": 198666,
     "historical": 125792
   },
   {
@@ -7022,13 +7448,13 @@
   {
     "itemId": 16254,
     "minBuyout": 1499999,
-    "marketValue": 900140,
+    "marketValue": 911839,
     "historical": 1000000
   },
   {
     "itemId": 16255,
-    "minBuyout": 799999,
-    "marketValue": 841110,
+    "minBuyout": 731250,
+    "marketValue": 836283,
     "historical": 158484
   },
   {
@@ -7046,7 +7472,7 @@
   {
     "itemId": 16649,
     "minBuyout": 1500,
-    "marketValue": 1557,
+    "marketValue": 1500,
     "historical": 9090
   },
   {
@@ -7064,13 +7490,13 @@
   {
     "itemId": 16652,
     "minBuyout": 1500,
-    "marketValue": 1557,
+    "marketValue": 1500,
     "historical": 2000
   },
   {
     "itemId": 16653,
     "minBuyout": 651,
-    "marketValue": 804,
+    "marketValue": 651,
     "historical": 10998
   },
   {
@@ -7088,7 +7514,7 @@
   {
     "itemId": 16683,
     "minBuyout": 0,
-    "marketValue": 86766,
+    "marketValue": 86594,
     "historical": 87778
   },
   {
@@ -7100,19 +7526,19 @@
   {
     "itemId": 16685,
     "minBuyout": 180000,
-    "marketValue": 277066,
+    "marketValue": 282184,
     "historical": 250000
   },
   {
     "itemId": 16692,
     "minBuyout": 0,
-    "marketValue": 80964,
+    "marketValue": 80167,
     "historical": 100000
   },
   {
     "itemId": 16697,
     "minBuyout": 409989,
-    "marketValue": 161646,
+    "marketValue": 159417,
     "historical": 230000
   },
   {
@@ -7129,32 +7555,32 @@
   },
   {
     "itemId": 16710,
-    "minBuyout": 0,
-    "marketValue": 342038,
+    "minBuyout": 300000,
+    "marketValue": 347584,
     "historical": 300000
   },
   {
     "itemId": 16712,
     "minBuyout": 0,
-    "marketValue": 110792,
+    "marketValue": 110283,
     "historical": 350000
   },
   {
     "itemId": 16714,
-    "minBuyout": 0,
-    "marketValue": 330751,
+    "minBuyout": 300000,
+    "marketValue": 331830,
     "historical": 300000
   },
   {
     "itemId": 16716,
-    "minBuyout": 0,
-    "marketValue": 328054,
+    "minBuyout": 300000,
+    "marketValue": 327330,
     "historical": 300000
   },
   {
     "itemId": 16717,
-    "minBuyout": 0,
-    "marketValue": 328054,
+    "minBuyout": 250000,
+    "marketValue": 326224,
     "historical": 300000
   },
   {
@@ -7165,7 +7591,7 @@
   },
   {
     "itemId": 16723,
-    "minBuyout": 0,
+    "minBuyout": 350000,
     "marketValue": 337670,
     "historical": 300000
   },
@@ -7177,8 +7603,8 @@
   },
   {
     "itemId": 16736,
-    "minBuyout": 0,
-    "marketValue": 305515,
+    "minBuyout": 350000,
+    "marketValue": 303830,
     "historical": 299998
   },
   {
@@ -7190,7 +7616,7 @@
   {
     "itemId": 16971,
     "minBuyout": 0,
-    "marketValue": 6629,
+    "marketValue": 7123,
     "historical": 739
   },
   {
@@ -7207,27 +7633,105 @@
   },
   {
     "itemId": 17020,
-    "minBuyout": 0,
-    "marketValue": 2872,
+    "minBuyout": 9899,
+    "marketValue": 7285,
     "historical": 70217
+  },
+  {
+    "itemId": 17021,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 5236
+  },
+  {
+    "itemId": 17026,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 5131
+  },
+  {
+    "itemId": 17028,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9183
+  },
+  {
+    "itemId": 17029,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9405
+  },
+  {
+    "itemId": 17030,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 8914
+  },
+  {
+    "itemId": 17031,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4293
+  },
+  {
+    "itemId": 17032,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 8708
+  },
+  {
+    "itemId": 17034,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3762
+  },
+  {
+    "itemId": 17035,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3762
+  },
+  {
+    "itemId": 17036,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4001
+  },
+  {
+    "itemId": 17037,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 4659
+  },
+  {
+    "itemId": 17038,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 7646
   },
   {
     "itemId": 17056,
     "minBuyout": 8749,
-    "marketValue": 4562,
+    "marketValue": 4601,
     "historical": 1736
   },
   {
     "itemId": 17057,
-    "minBuyout": 14499,
-    "marketValue": 14854,
+    "minBuyout": 12500,
+    "marketValue": 14850,
     "historical": 7910
   },
   {
     "itemId": 17058,
     "minBuyout": 5498,
-    "marketValue": 10519,
+    "marketValue": 10410,
     "historical": 6500
+  },
+  {
+    "itemId": 17187,
+    "minBuyout": 50000,
+    "marketValue": 50000,
+    "historical": 0
   },
   {
     "itemId": 17194,
@@ -7238,13 +7742,13 @@
   {
     "itemId": 17197,
     "minBuyout": 16969,
-    "marketValue": 7859,
+    "marketValue": 8424,
     "historical": 5999
   },
   {
     "itemId": 17202,
     "minBuyout": 541,
-    "marketValue": 639,
+    "marketValue": 633,
     "historical": 3048
   },
   {
@@ -7262,13 +7766,13 @@
   {
     "itemId": 17709,
     "minBuyout": 349997,
-    "marketValue": 393920,
+    "marketValue": 381484,
     "historical": 350000
   },
   {
     "itemId": 17720,
     "minBuyout": 0,
-    "marketValue": 14222921,
+    "marketValue": 12075341,
     "historical": 24009999
   },
   {
@@ -7286,13 +7790,13 @@
   {
     "itemId": 17724,
     "minBuyout": 100000,
-    "marketValue": 392620,
+    "marketValue": 382320,
     "historical": 155554
   },
   {
     "itemId": 17725,
     "minBuyout": 0,
-    "marketValue": 3114764,
+    "marketValue": 3098836,
     "historical": 3298887
   },
   {
@@ -7316,19 +7820,19 @@
   {
     "itemId": 18239,
     "minBuyout": 140000,
-    "marketValue": 150339,
+    "marketValue": 150131,
     "historical": 140000
   },
   {
     "itemId": 18255,
     "minBuyout": 0,
-    "marketValue": 989604,
+    "marketValue": 891183,
     "historical": 1899999
   },
   {
     "itemId": 18256,
-    "minBuyout": 0,
-    "marketValue": 15242,
+    "minBuyout": 13136,
+    "marketValue": 14374,
     "historical": 99998
   },
   {
@@ -7346,13 +7850,13 @@
   {
     "itemId": 18335,
     "minBuyout": 97498,
-    "marketValue": 84161,
+    "marketValue": 88333,
     "historical": 87498
   },
   {
     "itemId": 18361,
     "minBuyout": 0,
-    "marketValue": 137372,
+    "marketValue": 137032,
     "historical": 378428
   },
   {
@@ -7376,13 +7880,13 @@
   {
     "itemId": 18587,
     "minBuyout": 1301992,
-    "marketValue": 1229774,
+    "marketValue": 1247992,
     "historical": 881997
   },
   {
     "itemId": 18588,
     "minBuyout": 0,
-    "marketValue": 22956,
+    "marketValue": 14519,
     "historical": 56099
   },
   {
@@ -7393,8 +7897,8 @@
   },
   {
     "itemId": 18631,
-    "minBuyout": 489602,
-    "marketValue": 483736,
+    "minBuyout": 0,
+    "marketValue": 484231,
     "historical": 351786
   },
   {
@@ -7406,7 +7910,7 @@
   {
     "itemId": 18641,
     "minBuyout": 0,
-    "marketValue": 56321,
+    "marketValue": 56838,
     "historical": 57282
   },
   {
@@ -7430,13 +7934,13 @@
   {
     "itemId": 18662,
     "minBuyout": 0,
-    "marketValue": 6948843,
+    "marketValue": 5426647,
     "historical": 1899999
   },
   {
     "itemId": 18673,
     "minBuyout": 0,
-    "marketValue": 187629,
+    "marketValue": 189058,
     "historical": 350000
   },
   {
@@ -7460,19 +7964,19 @@
   {
     "itemId": 18711,
     "minBuyout": 250000,
-    "marketValue": 288235,
+    "marketValue": 285714,
     "historical": 340688
   },
   {
     "itemId": 18712,
     "minBuyout": 250000,
-    "marketValue": 364881,
+    "marketValue": 360629,
     "historical": 450000
   },
   {
     "itemId": 18945,
     "minBuyout": 3149,
-    "marketValue": 2991,
+    "marketValue": 2995,
     "historical": 5502
   },
   {
@@ -7502,7 +8006,7 @@
   {
     "itemId": 19231,
     "minBuyout": 1999994,
-    "marketValue": 1905859,
+    "marketValue": 1916128,
     "historical": 490000
   },
   {
@@ -7532,7 +8036,7 @@
   {
     "itemId": 19261,
     "minBuyout": 42499,
-    "marketValue": 70170,
+    "marketValue": 71433,
     "historical": 66250
   },
   {
@@ -7604,7 +8108,7 @@
   {
     "itemId": 19284,
     "minBuyout": 0,
-    "marketValue": 4938377,
+    "marketValue": 4939957,
     "historical": 4500000
   },
   {
@@ -7616,7 +8120,7 @@
   {
     "itemId": 19441,
     "minBuyout": 8121,
-    "marketValue": 8244,
+    "marketValue": 8294,
     "historical": 9997
   },
   {
@@ -7633,13 +8137,13 @@
   },
   {
     "itemId": 19700,
-    "minBuyout": 49974,
-    "marketValue": 40501,
+    "minBuyout": 29973,
+    "marketValue": 41500,
     "historical": 49972
   },
   {
     "itemId": 19701,
-    "minBuyout": 43020,
+    "minBuyout": 23019,
     "marketValue": 43020,
     "historical": 43023
   },
@@ -7651,13 +8155,13 @@
   },
   {
     "itemId": 19703,
-    "minBuyout": 53539,
-    "marketValue": 50824,
+    "minBuyout": 23538,
+    "marketValue": 50679,
     "historical": 40647
   },
   {
     "itemId": 19704,
-    "minBuyout": 54995,
+    "minBuyout": 24994,
     "marketValue": 48744,
     "historical": 42468
   },
@@ -7670,7 +8174,7 @@
   {
     "itemId": 19706,
     "minBuyout": 0,
-    "marketValue": 49645,
+    "marketValue": 49628,
     "historical": 47886
   },
   {
@@ -7748,7 +8252,7 @@
   {
     "itemId": 20008,
     "minBuyout": 0,
-    "marketValue": 138425,
+    "marketValue": 138174,
     "historical": 140000
   },
   {
@@ -7760,13 +8264,13 @@
   {
     "itemId": 20384,
     "minBuyout": 54951,
-    "marketValue": 52654,
+    "marketValue": 55086,
     "historical": 14970
   },
   {
     "itemId": 20404,
     "minBuyout": 54292,
-    "marketValue": 49650,
+    "marketValue": 51610,
     "historical": 44296
   },
   {
@@ -7784,13 +8288,13 @@
   {
     "itemId": 20475,
     "minBuyout": 0,
-    "marketValue": 147481,
+    "marketValue": 146671,
     "historical": 95998
   },
   {
     "itemId": 20520,
     "minBuyout": 249993,
-    "marketValue": 314178,
+    "marketValue": 312930,
     "historical": 388408
   },
   {
@@ -7802,7 +8306,7 @@
   {
     "itemId": 20725,
     "minBuyout": 209998,
-    "marketValue": 265331,
+    "marketValue": 255329,
     "historical": 289788
   },
   {
@@ -7820,19 +8324,19 @@
   {
     "itemId": 20747,
     "minBuyout": 60000,
-    "marketValue": 87396,
+    "marketValue": 86289,
     "historical": 1900000
   },
   {
     "itemId": 20748,
     "minBuyout": 499998,
-    "marketValue": 535153,
+    "marketValue": 535467,
     "historical": 560000
   },
   {
     "itemId": 20749,
     "minBuyout": 1095237,
-    "marketValue": 476722,
+    "marketValue": 474878,
     "historical": 750000
   },
   {
@@ -7862,19 +8366,19 @@
   {
     "itemId": 20769,
     "minBuyout": 0,
-    "marketValue": 21751309,
+    "marketValue": 21518009,
     "historical": 30000000
   },
   {
     "itemId": 20816,
     "minBuyout": 0,
-    "marketValue": 3559607,
+    "marketValue": 2485896,
     "historical": 39995
   },
   {
     "itemId": 20817,
     "minBuyout": 0,
-    "marketValue": 8449733,
+    "marketValue": 7654510,
     "historical": 1500000
   },
   {
@@ -7886,7 +8390,7 @@
   {
     "itemId": 20820,
     "minBuyout": 0,
-    "marketValue": 193053,
+    "marketValue": 194326,
     "historical": 76357
   },
   {
@@ -7898,19 +8402,19 @@
   {
     "itemId": 20826,
     "minBuyout": 80000,
-    "marketValue": 89877,
+    "marketValue": 89895,
     "historical": 96557
   },
   {
     "itemId": 20827,
     "minBuyout": 3500,
-    "marketValue": 6522,
+    "marketValue": 6432,
     "historical": 9997
   },
   {
     "itemId": 20828,
     "minBuyout": 3500,
-    "marketValue": 2574,
+    "marketValue": 2608,
     "historical": 9139
   },
   {
@@ -7922,13 +8426,13 @@
   {
     "itemId": 20832,
     "minBuyout": 0,
-    "marketValue": 333161,
+    "marketValue": 335951,
     "historical": 770000
   },
   {
     "itemId": 20854,
     "minBuyout": 15000,
-    "marketValue": 225483,
+    "marketValue": 259012,
     "historical": 80000
   },
   {
@@ -7958,7 +8462,7 @@
   {
     "itemId": 20955,
     "minBuyout": 4000,
-    "marketValue": 16712,
+    "marketValue": 15480,
     "historical": 20000
   },
   {
@@ -7970,7 +8474,7 @@
   {
     "itemId": 20960,
     "minBuyout": 4500,
-    "marketValue": 6521,
+    "marketValue": 6313,
     "historical": 6900
   },
   {
@@ -7982,13 +8486,13 @@
   {
     "itemId": 20963,
     "minBuyout": 0,
-    "marketValue": 106435,
+    "marketValue": 106331,
     "historical": 109956
   },
   {
     "itemId": 20964,
     "minBuyout": 0,
-    "marketValue": 627984,
+    "marketValue": 635419,
     "historical": 452789
   },
   {
@@ -8006,31 +8510,31 @@
   {
     "itemId": 21213,
     "minBuyout": 71412,
-    "marketValue": 76703,
+    "marketValue": 76421,
     "historical": 106135
   },
   {
     "itemId": 21219,
-    "minBuyout": 0,
-    "marketValue": 500000,
+    "minBuyout": 200000,
+    "marketValue": 363448,
     "historical": 6033
   },
   {
     "itemId": 21301,
-    "minBuyout": 100000,
-    "marketValue": 101508,
+    "minBuyout": 99999,
+    "marketValue": 100732,
     "historical": 300000
   },
   {
     "itemId": 21305,
     "minBuyout": 399996,
-    "marketValue": 399007,
+    "marketValue": 396985,
     "historical": 999997
   },
   {
     "itemId": 21308,
     "minBuyout": 1504153,
-    "marketValue": 1195047,
+    "marketValue": 1162193,
     "historical": 199923
   },
   {
@@ -8042,13 +8546,13 @@
   {
     "itemId": 21340,
     "minBuyout": 0,
-    "marketValue": 4387965,
+    "marketValue": 3235851,
     "historical": 319768
   },
   {
     "itemId": 21358,
     "minBuyout": 0,
-    "marketValue": 46296,
+    "marketValue": 38147,
     "historical": 79996
   },
   {
@@ -8056,6 +8560,12 @@
     "minBuyout": 27142,
     "marketValue": 27142,
     "historical": 27142
+  },
+  {
+    "itemId": 21548,
+    "minBuyout": 1600000,
+    "marketValue": 1600000,
+    "historical": 279999
   },
   {
     "itemId": 21721,
@@ -8066,7 +8576,7 @@
   {
     "itemId": 21752,
     "minBuyout": 0,
-    "marketValue": 3382654,
+    "marketValue": 2675815,
     "historical": 340160
   },
   {
@@ -8120,85 +8630,85 @@
   {
     "itemId": 21840,
     "minBuyout": 39815,
-    "marketValue": 44405,
+    "marketValue": 44277,
     "historical": 42306
   },
   {
     "itemId": 21841,
     "minBuyout": 0,
-    "marketValue": 465530,
+    "marketValue": 485755,
     "historical": 157584
   },
   {
     "itemId": 21842,
     "minBuyout": 0,
-    "marketValue": 230221,
+    "marketValue": 225795,
     "historical": 190000
   },
   {
     "itemId": 21843,
     "minBuyout": 999999,
-    "marketValue": 1058322,
+    "marketValue": 1052859,
     "historical": 831597
   },
   {
     "itemId": 21844,
     "minBuyout": 559999,
-    "marketValue": 619678,
+    "marketValue": 602474,
     "historical": 529999
   },
   {
     "itemId": 21845,
     "minBuyout": 449995,
-    "marketValue": 473949,
+    "marketValue": 474068,
     "historical": 449999
   },
   {
     "itemId": 21876,
     "minBuyout": 0,
-    "marketValue": 5399869,
+    "marketValue": 5399206,
     "historical": 4999999
   },
   {
     "itemId": 21877,
-    "minBuyout": 2749,
-    "marketValue": 3621,
+    "minBuyout": 2747,
+    "marketValue": 3556,
     "historical": 3091
   },
   {
     "itemId": 21881,
     "minBuyout": 17498,
-    "marketValue": 69281,
+    "marketValue": 68873,
     "historical": 70000
   },
   {
     "itemId": 21882,
-    "minBuyout": 0,
-    "marketValue": 31538,
+    "minBuyout": 48987,
+    "marketValue": 30326,
     "historical": 49488
   },
   {
     "itemId": 21884,
     "minBuyout": 379999,
-    "marketValue": 271145,
+    "marketValue": 273094,
     "historical": 299998
   },
   {
     "itemId": 21885,
     "minBuyout": 259999,
-    "marketValue": 183518,
+    "marketValue": 186143,
     "historical": 195991
   },
   {
     "itemId": 21886,
-    "minBuyout": 109996,
-    "marketValue": 94300,
+    "minBuyout": 89999,
+    "marketValue": 93818,
     "historical": 96598
   },
   {
     "itemId": 21887,
-    "minBuyout": 54999,
-    "marketValue": 62448,
+    "minBuyout": 54998,
+    "marketValue": 61708,
     "historical": 30497
   },
   {
@@ -8216,7 +8726,7 @@
   {
     "itemId": 21894,
     "minBuyout": 1990891,
-    "marketValue": 4720025,
+    "marketValue": 3828214,
     "historical": 89999
   },
   {
@@ -8234,19 +8744,19 @@
   {
     "itemId": 21897,
     "minBuyout": 0,
-    "marketValue": 8339792,
+    "marketValue": 7486357,
     "historical": 86660
   },
   {
     "itemId": 21898,
     "minBuyout": 0,
-    "marketValue": 8351693,
+    "marketValue": 7496541,
     "historical": 101996
   },
   {
     "itemId": 21899,
     "minBuyout": 0,
-    "marketValue": 8393461,
+    "marketValue": 7534017,
     "historical": 110708
   },
   {
@@ -8264,7 +8774,7 @@
   {
     "itemId": 21929,
     "minBuyout": 5553,
-    "marketValue": 11787,
+    "marketValue": 11707,
     "historical": 11999
   },
   {
@@ -8288,7 +8798,7 @@
   {
     "itemId": 21948,
     "minBuyout": 53332,
-    "marketValue": 25002,
+    "marketValue": 27389,
     "historical": 19980
   },
   {
@@ -8312,7 +8822,7 @@
   {
     "itemId": 21957,
     "minBuyout": 30000,
-    "marketValue": 32336,
+    "marketValue": 31780,
     "historical": 54170
   },
   {
@@ -8324,13 +8834,13 @@
   {
     "itemId": 21991,
     "minBuyout": 10000,
-    "marketValue": 1184696,
+    "marketValue": 248367,
     "historical": 62999
   },
   {
     "itemId": 21992,
     "minBuyout": 0,
-    "marketValue": 508638,
+    "marketValue": 509544,
     "historical": 99995
   },
   {
@@ -8350,6 +8860,18 @@
     "minBuyout": 0,
     "marketValue": 349999,
     "historical": 150000
+  },
+  {
+    "itemId": 22147,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 13612
+  },
+  {
+    "itemId": 22148,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 12199
   },
   {
     "itemId": 22153,
@@ -8389,68 +8911,68 @@
   },
   {
     "itemId": 22445,
-    "minBuyout": 27496,
-    "marketValue": 27556,
+    "minBuyout": 27495,
+    "marketValue": 27421,
     "historical": 24863
   },
   {
     "itemId": 22446,
-    "minBuyout": 149983,
-    "marketValue": 77942,
+    "minBuyout": 149981,
+    "marketValue": 81880,
     "historical": 72913
   },
   {
     "itemId": 22447,
     "minBuyout": 24993,
-    "marketValue": 28959,
+    "marketValue": 28807,
     "historical": 34298
   },
   {
     "itemId": 22448,
     "minBuyout": 0,
-    "marketValue": 213897,
+    "marketValue": 215205,
     "historical": 214896
   },
   {
     "itemId": 22449,
     "minBuyout": 469996,
-    "marketValue": 542217,
+    "marketValue": 541095,
     "historical": 519983
   },
   {
     "itemId": 22450,
-    "minBuyout": 299996,
-    "marketValue": 142076,
+    "minBuyout": 299995,
+    "marketValue": 141397,
     "historical": 145571
   },
   {
     "itemId": 22451,
     "minBuyout": 159995,
-    "marketValue": 153405,
+    "marketValue": 153964,
     "historical": 194395
   },
   {
     "itemId": 22452,
     "minBuyout": 32140,
-    "marketValue": 39490,
+    "marketValue": 38868,
     "historical": 44997
   },
   {
     "itemId": 22456,
     "minBuyout": 199995,
-    "marketValue": 159724,
+    "marketValue": 160241,
     "historical": 179999
   },
   {
     "itemId": 22457,
-    "minBuyout": 289997,
-    "marketValue": 257309,
+    "minBuyout": 289996,
+    "marketValue": 259100,
     "historical": 269998
   },
   {
     "itemId": 22459,
     "minBuyout": 197498,
-    "marketValue": 166042,
+    "marketValue": 167127,
     "historical": 120034
   },
   {
@@ -8461,44 +8983,44 @@
   },
   {
     "itemId": 22521,
-    "minBuyout": 212318,
-    "marketValue": 204521,
+    "minBuyout": 212319,
+    "marketValue": 203824,
     "historical": 240635
   },
   {
     "itemId": 22522,
-    "minBuyout": 0,
-    "marketValue": 222157,
+    "minBuyout": 300000,
+    "marketValue": 223965,
     "historical": 222400
   },
   {
     "itemId": 22525,
     "minBuyout": 37995,
-    "marketValue": 35196,
+    "marketValue": 34882,
     "historical": 7402
   },
   {
     "itemId": 22526,
     "minBuyout": 2594,
-    "marketValue": 3620,
+    "marketValue": 3563,
     "historical": 6499
   },
   {
     "itemId": 22527,
     "minBuyout": 4193,
-    "marketValue": 5568,
+    "marketValue": 5345,
     "historical": 12975
   },
   {
     "itemId": 22528,
     "minBuyout": 14998,
-    "marketValue": 2180,
+    "marketValue": 1936,
     "historical": 9994
   },
   {
     "itemId": 22529,
     "minBuyout": 21312,
-    "marketValue": 19653,
+    "marketValue": 20032,
     "historical": 31925
   },
   {
@@ -8522,7 +9044,7 @@
   {
     "itemId": 22557,
     "minBuyout": 0,
-    "marketValue": 4020436,
+    "marketValue": 3738185,
     "historical": 9999968
   },
   {
@@ -8534,79 +9056,79 @@
   {
     "itemId": 22562,
     "minBuyout": 0,
-    "marketValue": 8374618,
+    "marketValue": 7517749,
     "historical": 108355
   },
   {
     "itemId": 22563,
     "minBuyout": 0,
-    "marketValue": 4583731,
+    "marketValue": 3366438,
     "historical": 99996
   },
   {
     "itemId": 22565,
     "minBuyout": 90000,
-    "marketValue": 2449470,
+    "marketValue": 1659506,
     "historical": 109998
   },
   {
     "itemId": 22572,
     "minBuyout": 199997,
-    "marketValue": 16569,
+    "marketValue": 16114,
     "historical": 28519
   },
   {
     "itemId": 22573,
-    "minBuyout": 4282,
-    "marketValue": 16897,
+    "minBuyout": 4280,
+    "marketValue": 16379,
     "historical": 9048
   },
   {
     "itemId": 22574,
-    "minBuyout": 25478,
-    "marketValue": 32019,
+    "minBuyout": 225483,
+    "marketValue": 32436,
     "historical": 33937
   },
   {
     "itemId": 22575,
     "minBuyout": 213988,
-    "marketValue": 14926,
+    "marketValue": 14790,
     "historical": 8873
   },
   {
     "itemId": 22576,
     "minBuyout": 20171,
-    "marketValue": 21269,
+    "marketValue": 21215,
     "historical": 26589
   },
   {
     "itemId": 22577,
     "minBuyout": 0,
-    "marketValue": 12205,
+    "marketValue": 12225,
     "historical": 18013
   },
   {
     "itemId": 22578,
-    "minBuyout": 215543,
-    "marketValue": 98654,
+    "minBuyout": 22584,
+    "marketValue": 86690,
     "historical": 19995
   },
   {
     "itemId": 22641,
     "minBuyout": 129987,
-    "marketValue": 78701,
+    "marketValue": 78726,
     "historical": 79986
   },
   {
     "itemId": 22642,
     "minBuyout": 99998,
-    "marketValue": 73111,
+    "marketValue": 73015,
     "historical": 44998
   },
   {
     "itemId": 22644,
     "minBuyout": 1451,
-    "marketValue": 1526,
+    "marketValue": 1508,
     "historical": 8000
   },
   {
@@ -8623,20 +9145,20 @@
   },
   {
     "itemId": 22682,
-    "minBuyout": 975000,
-    "marketValue": 1813021,
+    "minBuyout": 999999,
+    "marketValue": 2066513,
     "historical": 999082
   },
   {
     "itemId": 22710,
     "minBuyout": 49999,
-    "marketValue": 48114,
+    "marketValue": 48718,
     "historical": 49999
   },
   {
     "itemId": 22728,
     "minBuyout": 129998,
-    "marketValue": 620334,
+    "marketValue": 622270,
     "historical": 147471
   },
   {
@@ -8648,109 +9170,109 @@
   {
     "itemId": 22785,
     "minBuyout": 8610,
-    "marketValue": 19325,
+    "marketValue": 19028,
     "historical": 19984
   },
   {
     "itemId": 22786,
     "minBuyout": 4992,
-    "marketValue": 7187,
+    "marketValue": 7348,
     "historical": 11970
   },
   {
     "itemId": 22787,
     "minBuyout": 39992,
-    "marketValue": 38645,
+    "marketValue": 38869,
     "historical": 19421
   },
   {
     "itemId": 22788,
     "minBuyout": 109997,
-    "marketValue": 180792,
+    "marketValue": 180517,
     "historical": 178097
   },
   {
     "itemId": 22789,
     "minBuyout": 19998,
-    "marketValue": 12031,
+    "marketValue": 12125,
     "historical": 14971
   },
   {
     "itemId": 22790,
     "minBuyout": 74591,
-    "marketValue": 48566,
+    "marketValue": 48801,
     "historical": 19638
   },
   {
     "itemId": 22791,
-    "minBuyout": 19946,
-    "marketValue": 15242,
+    "minBuyout": 19945,
+    "marketValue": 15305,
     "historical": 19964
   },
   {
     "itemId": 22792,
     "minBuyout": 14969,
-    "marketValue": 16463,
+    "marketValue": 16464,
     "historical": 19973
   },
   {
     "itemId": 22793,
-    "minBuyout": 49995,
-    "marketValue": 59064,
+    "minBuyout": 49994,
+    "marketValue": 58863,
     "historical": 59978
   },
   {
     "itemId": 22794,
-    "minBuyout": 107489,
-    "marketValue": 122628,
+    "minBuyout": 99999,
+    "marketValue": 121171,
     "historical": 99966
   },
   {
     "itemId": 22795,
     "minBuyout": 49999,
-    "marketValue": 68932,
+    "marketValue": 67925,
     "historical": 12221
   },
   {
     "itemId": 22797,
     "minBuyout": 439997,
-    "marketValue": 463852,
+    "marketValue": 463218,
     "historical": 359996
   },
   {
     "itemId": 22824,
     "minBuyout": 94898,
-    "marketValue": 66768,
+    "marketValue": 68314,
     "historical": 92084
   },
   {
     "itemId": 22825,
     "minBuyout": 44996,
-    "marketValue": 60182,
+    "marketValue": 59453,
     "historical": 69849
   },
   {
     "itemId": 22826,
     "minBuyout": 0,
-    "marketValue": 9244761,
+    "marketValue": 8802598,
     "historical": 113256
   },
   {
     "itemId": 22827,
     "minBuyout": 0,
-    "marketValue": 151635,
+    "marketValue": 153342,
     "historical": 199999
   },
   {
     "itemId": 22828,
     "minBuyout": 0,
-    "marketValue": 77610,
+    "marketValue": 79203,
     "historical": 61598
   },
   {
     "itemId": 22829,
     "minBuyout": 11153,
-    "marketValue": 12373,
+    "marketValue": 12136,
     "historical": 9992
   },
   {
@@ -8762,13 +9284,13 @@
   {
     "itemId": 22831,
     "minBuyout": 129995,
-    "marketValue": 103164,
+    "marketValue": 104762,
     "historical": 119797
   },
   {
     "itemId": 22832,
-    "minBuyout": 52468,
-    "marketValue": 51300,
+    "minBuyout": 62468,
+    "marketValue": 51305,
     "historical": 55945
   },
   {
@@ -8779,14 +9301,14 @@
   },
   {
     "itemId": 22834,
-    "minBuyout": 100000,
-    "marketValue": 106228,
+    "minBuyout": 49999,
+    "marketValue": 104199,
     "historical": 89998
   },
   {
     "itemId": 22835,
     "minBuyout": 136894,
-    "marketValue": 125911,
+    "marketValue": 126289,
     "historical": 119498
   },
   {
@@ -8798,25 +9320,25 @@
   {
     "itemId": 22837,
     "minBuyout": 0,
-    "marketValue": 77612,
+    "marketValue": 79205,
     "historical": 79999
   },
   {
     "itemId": 22838,
     "minBuyout": 39999,
-    "marketValue": 41602,
+    "marketValue": 42289,
     "historical": 69995
   },
   {
     "itemId": 22839,
     "minBuyout": 0,
-    "marketValue": 44402,
+    "marketValue": 44249,
     "historical": 76629
   },
   {
     "itemId": 22840,
     "minBuyout": 119499,
-    "marketValue": 107036,
+    "marketValue": 108002,
     "historical": 129749
   },
   {
@@ -8834,61 +9356,61 @@
   {
     "itemId": 22845,
     "minBuyout": 0,
-    "marketValue": 85852,
+    "marketValue": 88949,
     "historical": 99990
   },
   {
     "itemId": 22846,
-    "minBuyout": 169998,
-    "marketValue": 164376,
+    "minBuyout": 169996,
+    "marketValue": 164849,
     "historical": 134994
   },
   {
     "itemId": 22848,
     "minBuyout": 0,
-    "marketValue": 112371,
+    "marketValue": 114568,
     "historical": 63333
   },
   {
     "itemId": 22849,
     "minBuyout": 169491,
-    "marketValue": 176421,
+    "marketValue": 176167,
     "historical": 189565
   },
   {
     "itemId": 22850,
     "minBuyout": 0,
-    "marketValue": 86828,
+    "marketValue": 85064,
     "historical": 79998
   },
   {
     "itemId": 22851,
     "minBuyout": 939985,
-    "marketValue": 838270,
+    "marketValue": 844653,
     "historical": 939987
   },
   {
     "itemId": 22853,
     "minBuyout": 899997,
-    "marketValue": 943923,
+    "marketValue": 942239,
     "historical": 979977
   },
   {
     "itemId": 22854,
     "minBuyout": 824886,
-    "marketValue": 801451,
+    "marketValue": 808345,
     "historical": 805999
   },
   {
     "itemId": 22861,
     "minBuyout": 766580,
-    "marketValue": 813674,
+    "marketValue": 809780,
     "historical": 799994
   },
   {
     "itemId": 22866,
     "minBuyout": 799993,
-    "marketValue": 584559,
+    "marketValue": 582706,
     "historical": 739991
   },
   {
@@ -8900,13 +9422,13 @@
   {
     "itemId": 22901,
     "minBuyout": 0,
-    "marketValue": 8333048,
+    "marketValue": 7480472,
     "historical": 87874
   },
   {
     "itemId": 22902,
     "minBuyout": 0,
-    "marketValue": 8367978,
+    "marketValue": 7511968,
     "historical": 84976
   },
   {
@@ -8924,7 +9446,7 @@
   {
     "itemId": 22913,
     "minBuyout": 29999999,
-    "marketValue": 38680312,
+    "marketValue": 38353657,
     "historical": 27495000
   },
   {
@@ -8936,7 +9458,7 @@
   {
     "itemId": 22919,
     "minBuyout": 0,
-    "marketValue": 54050200,
+    "marketValue": 53808283,
     "historical": 49990000
   },
   {
@@ -8948,13 +9470,13 @@
   {
     "itemId": 23077,
     "minBuyout": 19939,
-    "marketValue": 19989,
+    "marketValue": 21071,
     "historical": 41997
   },
   {
     "itemId": 23079,
-    "minBuyout": 18198,
-    "marketValue": 15597,
+    "minBuyout": 18197,
+    "marketValue": 15877,
     "historical": 26081
   },
   {
@@ -8966,121 +9488,121 @@
   {
     "itemId": 23095,
     "minBuyout": 139999,
-    "marketValue": 106602,
+    "marketValue": 105944,
     "historical": 104908
   },
   {
     "itemId": 23096,
     "minBuyout": 0,
-    "marketValue": 5047418,
+    "marketValue": 3780297,
     "historical": 252607
   },
   {
     "itemId": 23097,
     "minBuyout": 0,
-    "marketValue": 112111,
+    "marketValue": 111519,
     "historical": 109953
   },
   {
     "itemId": 23098,
     "minBuyout": 29997,
-    "marketValue": 30543,
+    "marketValue": 30643,
     "historical": 49359
   },
   {
     "itemId": 23099,
     "minBuyout": 0,
-    "marketValue": 5630999,
+    "marketValue": 4160414,
     "historical": 59011
   },
   {
     "itemId": 23100,
     "minBuyout": 29999,
-    "marketValue": 32125,
+    "marketValue": 32285,
     "historical": 49991
   },
   {
     "itemId": 23101,
     "minBuyout": 0,
-    "marketValue": 4541132,
+    "marketValue": 3326445,
     "historical": 52448
   },
   {
     "itemId": 23103,
     "minBuyout": 60000,
-    "marketValue": 109576,
+    "marketValue": 109620,
     "historical": 49998
   },
   {
     "itemId": 23104,
     "minBuyout": 29999,
-    "marketValue": 43761,
+    "marketValue": 43649,
     "historical": 42584
   },
   {
     "itemId": 23105,
     "minBuyout": 0,
-    "marketValue": 8309820,
+    "marketValue": 7459105,
     "historical": 49793
   },
   {
     "itemId": 23106,
     "minBuyout": 0,
-    "marketValue": 3846878,
+    "marketValue": 2728079,
     "historical": 5082517
   },
   {
     "itemId": 23107,
     "minBuyout": 5998,
-    "marketValue": 10529,
+    "marketValue": 10524,
     "historical": 13959
   },
   {
     "itemId": 23108,
     "minBuyout": 0,
-    "marketValue": 5849033,
+    "marketValue": 4471449,
     "historical": 63018
   },
   {
     "itemId": 23109,
     "minBuyout": 0,
-    "marketValue": 93603,
+    "marketValue": 93534,
     "historical": 89997
   },
   {
     "itemId": 23110,
     "minBuyout": 0,
-    "marketValue": 8308584,
+    "marketValue": 7456261,
     "historical": 49999
   },
   {
     "itemId": 23111,
     "minBuyout": 29999,
-    "marketValue": 40687,
+    "marketValue": 40767,
     "historical": 49999
   },
   {
     "itemId": 23112,
     "minBuyout": 19997,
-    "marketValue": 25778,
+    "marketValue": 25445,
     "historical": 34897
   },
   {
     "itemId": 23113,
     "minBuyout": 0,
-    "marketValue": 7224012,
+    "marketValue": 7038441,
     "historical": 59999
   },
   {
     "itemId": 23114,
     "minBuyout": 0,
-    "marketValue": 5868480,
+    "marketValue": 4494600,
     "historical": 60000
   },
   {
     "itemId": 23115,
     "minBuyout": 0,
-    "marketValue": 8344635,
+    "marketValue": 7495808,
     "historical": 87119
   },
   {
@@ -9092,31 +9614,31 @@
   {
     "itemId": 23117,
     "minBuyout": 36419,
-    "marketValue": 36259,
+    "marketValue": 35390,
     "historical": 31299
   },
   {
     "itemId": 23118,
     "minBuyout": 29999,
-    "marketValue": 15276,
+    "marketValue": 15226,
     "historical": 52134
   },
   {
     "itemId": 23119,
     "minBuyout": 0,
-    "marketValue": 3346507,
+    "marketValue": 2971246,
     "historical": 49993
   },
   {
     "itemId": 23120,
     "minBuyout": 0,
-    "marketValue": 2351938,
+    "marketValue": 1566993,
     "historical": 49995
   },
   {
     "itemId": 23121,
     "minBuyout": 0,
-    "marketValue": 14931,
+    "marketValue": 14812,
     "historical": 23210
   },
   {
@@ -9140,61 +9662,61 @@
   {
     "itemId": 23424,
     "minBuyout": 6244,
-    "marketValue": 13603,
+    "marketValue": 13530,
     "historical": 8560
   },
   {
     "itemId": 23425,
     "minBuyout": 49997,
-    "marketValue": 14849,
+    "marketValue": 14773,
     "historical": 18500
   },
   {
     "itemId": 23426,
     "minBuyout": 336967,
-    "marketValue": 155936,
+    "marketValue": 154159,
     "historical": 65773
   },
   {
     "itemId": 23427,
     "minBuyout": 9998,
-    "marketValue": 9561,
+    "marketValue": 9627,
     "historical": 6312
   },
   {
     "itemId": 23436,
     "minBuyout": 679997,
-    "marketValue": 707029,
+    "marketValue": 704128,
     "historical": 899995
   },
   {
     "itemId": 23437,
     "minBuyout": 31689,
-    "marketValue": 37052,
+    "marketValue": 36186,
     "historical": 49980
   },
   {
     "itemId": 23438,
     "minBuyout": 99998,
-    "marketValue": 39684,
+    "marketValue": 40592,
     "historical": 49438
   },
   {
     "itemId": 23439,
     "minBuyout": 99998,
-    "marketValue": 170356,
+    "marketValue": 170673,
     "historical": 289992
   },
   {
     "itemId": 23440,
     "minBuyout": 119978,
-    "marketValue": 136138,
+    "marketValue": 135823,
     "historical": 104998
   },
   {
     "itemId": 23441,
     "minBuyout": 59985,
-    "marketValue": 101634,
+    "marketValue": 101691,
     "historical": 79998
   },
   {
@@ -9206,31 +9728,31 @@
   {
     "itemId": 23445,
     "minBuyout": 12000,
-    "marketValue": 21799,
+    "marketValue": 21702,
     "historical": 21997
   },
   {
     "itemId": 23446,
     "minBuyout": 34500,
-    "marketValue": 79559,
+    "marketValue": 80339,
     "historical": 37176
   },
   {
     "itemId": 23447,
     "minBuyout": 0,
-    "marketValue": 19664,
+    "marketValue": 19423,
     "historical": 22499
   },
   {
     "itemId": 23448,
     "minBuyout": 160000,
-    "marketValue": 167942,
+    "marketValue": 165121,
     "historical": 177572
   },
   {
     "itemId": 23449,
-    "minBuyout": 449994,
-    "marketValue": 362454,
+    "minBuyout": 0,
+    "marketValue": 364058,
     "historical": 200999
   },
   {
@@ -9242,43 +9764,43 @@
   {
     "itemId": 23528,
     "minBuyout": 30000,
-    "marketValue": 30260,
+    "marketValue": 30245,
     "historical": 32500
   },
   {
     "itemId": 23529,
     "minBuyout": 55000,
-    "marketValue": 54978,
+    "marketValue": 55199,
     "historical": 65000
   },
   {
     "itemId": 23530,
     "minBuyout": 1350000,
-    "marketValue": 1499783,
+    "marketValue": 1493967,
     "historical": 1600000
   },
   {
     "itemId": 23559,
     "minBuyout": 0,
-    "marketValue": 7702553,
+    "marketValue": 6073925,
     "historical": 1900000
   },
   {
     "itemId": 23571,
     "minBuyout": 1809175,
-    "marketValue": 1460283,
+    "marketValue": 1483381,
     "historical": 1199900
   },
   {
     "itemId": 23572,
     "minBuyout": 999974,
-    "marketValue": 554133,
+    "marketValue": 548741,
     "historical": 299998
   },
   {
     "itemId": 23573,
     "minBuyout": 789999,
-    "marketValue": 595047,
+    "marketValue": 595739,
     "historical": 499998
   },
   {
@@ -9290,13 +9812,13 @@
   {
     "itemId": 23576,
     "minBuyout": 105000,
-    "marketValue": 109896,
+    "marketValue": 109771,
     "historical": 109999
   },
   {
     "itemId": 23590,
     "minBuyout": 0,
-    "marketValue": 8320397,
+    "marketValue": 7470397,
     "historical": 82087
   },
   {
@@ -9308,7 +9830,7 @@
   {
     "itemId": 23592,
     "minBuyout": 0,
-    "marketValue": 8344411,
+    "marketValue": 7490118,
     "historical": 82997
   },
   {
@@ -9320,13 +9842,13 @@
   {
     "itemId": 23594,
     "minBuyout": 0,
-    "marketValue": 8343275,
+    "marketValue": 7491558,
     "historical": 126709
   },
   {
     "itemId": 23595,
     "minBuyout": 0,
-    "marketValue": 8351608,
+    "marketValue": 7499032,
     "historical": 126811
   },
   {
@@ -9338,7 +9860,7 @@
   {
     "itemId": 23621,
     "minBuyout": 0,
-    "marketValue": 761582,
+    "marketValue": 757234,
     "historical": 2007597
   },
   {
@@ -9350,7 +9872,7 @@
   {
     "itemId": 23635,
     "minBuyout": 0,
-    "marketValue": 1237525,
+    "marketValue": 1123887,
     "historical": 2509998
   },
   {
@@ -9362,13 +9884,13 @@
   {
     "itemId": 23736,
     "minBuyout": 23851,
-    "marketValue": 39599,
+    "marketValue": 39191,
     "historical": 49994
   },
   {
     "itemId": 23737,
     "minBuyout": 64991,
-    "marketValue": 71600,
+    "marketValue": 71384,
     "historical": 74977
   },
   {
@@ -9386,19 +9908,19 @@
   {
     "itemId": 23765,
     "minBuyout": 0,
-    "marketValue": 1262744,
+    "marketValue": 1314908,
     "historical": 1500000
   },
   {
     "itemId": 23766,
     "minBuyout": 3499994,
-    "marketValue": 3576796,
+    "marketValue": 3575558,
     "historical": 4999997
   },
   {
     "itemId": 23768,
     "minBuyout": 14999,
-    "marketValue": 13285,
+    "marketValue": 13498,
     "historical": 9984
   },
   {
@@ -9422,49 +9944,49 @@
   {
     "itemId": 23781,
     "minBuyout": 29090,
-    "marketValue": 33954,
+    "marketValue": 33865,
     "historical": 33891
   },
   {
     "itemId": 23782,
     "minBuyout": 87705,
-    "marketValue": 86589,
+    "marketValue": 86588,
     "historical": 79668
   },
   {
     "itemId": 23783,
     "minBuyout": 27777,
-    "marketValue": 28152,
+    "marketValue": 28780,
     "historical": 29997
   },
   {
     "itemId": 23784,
     "minBuyout": 49976,
-    "marketValue": 52257,
+    "marketValue": 51973,
     "historical": 59991
   },
   {
     "itemId": 23785,
-    "minBuyout": 1289999,
-    "marketValue": 1261964,
+    "minBuyout": 1290000,
+    "marketValue": 1262543,
     "historical": 1549998
   },
   {
     "itemId": 23786,
     "minBuyout": 1879896,
-    "marketValue": 2930845,
+    "marketValue": 2569738,
     "historical": 1100000
   },
   {
     "itemId": 23787,
     "minBuyout": 369692,
-    "marketValue": 248121,
+    "marketValue": 250493,
     "historical": 377455
   },
   {
     "itemId": 23793,
     "minBuyout": 249998,
-    "marketValue": 260569,
+    "marketValue": 259749,
     "historical": 199999
   },
   {
@@ -9482,13 +10004,13 @@
   {
     "itemId": 23804,
     "minBuyout": 0,
-    "marketValue": 19290030,
+    "marketValue": 19383123,
     "historical": 3812210
   },
   {
     "itemId": 23805,
     "minBuyout": 0,
-    "marketValue": 8412978,
+    "marketValue": 7556968,
     "historical": 124246
   },
   {
@@ -9512,7 +10034,7 @@
   {
     "itemId": 23815,
     "minBuyout": 0,
-    "marketValue": 7277447,
+    "marketValue": 6139565,
     "historical": 89893
   },
   {
@@ -9524,43 +10046,43 @@
   {
     "itemId": 23819,
     "minBuyout": 0,
-    "marketValue": 30352,
+    "marketValue": 28665,
     "historical": 98000
   },
   {
     "itemId": 23821,
     "minBuyout": 0,
-    "marketValue": 2176416,
+    "marketValue": 2189930,
     "historical": 2149995
   },
   {
     "itemId": 23824,
     "minBuyout": 0,
-    "marketValue": 9016170,
+    "marketValue": 9113233,
     "historical": 5998800
   },
   {
     "itemId": 23826,
     "minBuyout": 0,
-    "marketValue": 8365848,
+    "marketValue": 7513272,
     "historical": 129999
   },
   {
     "itemId": 23827,
     "minBuyout": 399894,
-    "marketValue": 392925,
+    "marketValue": 393324,
     "historical": 379992
   },
   {
     "itemId": 23841,
     "minBuyout": 50000,
-    "marketValue": 1920453,
+    "marketValue": 1259902,
     "historical": 60000
   },
   {
     "itemId": 23868,
     "minBuyout": 0,
-    "marketValue": 16848,
+    "marketValue": 16907,
     "historical": 9389
   },
   {
@@ -9578,49 +10100,49 @@
   {
     "itemId": 24027,
     "minBuyout": 1259999,
-    "marketValue": 1022595,
+    "marketValue": 1045701,
     "historical": 1059993
   },
   {
     "itemId": 24028,
     "minBuyout": 1499964,
-    "marketValue": 1366395,
+    "marketValue": 1370930,
     "historical": 1119888
   },
   {
     "itemId": 24029,
     "minBuyout": 1499991,
-    "marketValue": 1419707,
+    "marketValue": 1420162,
     "historical": 1259991
   },
   {
     "itemId": 24030,
     "minBuyout": 1009680,
-    "marketValue": 1429713,
+    "marketValue": 1413428,
     "historical": 1499646
   },
   {
     "itemId": 24031,
     "minBuyout": 1240995,
-    "marketValue": 996320,
+    "marketValue": 997292,
     "historical": 999998
   },
   {
     "itemId": 24032,
     "minBuyout": 0,
-    "marketValue": 841523,
+    "marketValue": 850211,
     "historical": 1249999
   },
   {
     "itemId": 24033,
     "minBuyout": 259998,
-    "marketValue": 223817,
+    "marketValue": 222746,
     "historical": 145060
   },
   {
     "itemId": 24035,
     "minBuyout": 0,
-    "marketValue": 130164,
+    "marketValue": 131221,
     "historical": 120000
   },
   {
@@ -9632,121 +10154,121 @@
   {
     "itemId": 24037,
     "minBuyout": 0,
-    "marketValue": 380112,
+    "marketValue": 449801,
     "historical": 159698
   },
   {
     "itemId": 24039,
     "minBuyout": 259990,
-    "marketValue": 60012,
+    "marketValue": 61604,
     "historical": 99871
   },
   {
     "itemId": 24047,
     "minBuyout": 0,
-    "marketValue": 345817,
+    "marketValue": 339894,
     "historical": 274996
   },
   {
     "itemId": 24048,
     "minBuyout": 0,
-    "marketValue": 210794,
+    "marketValue": 208000,
     "historical": 219998
   },
   {
     "itemId": 24050,
     "minBuyout": 0,
-    "marketValue": 3640889,
+    "marketValue": 2502621,
     "historical": 299999
   },
   {
     "itemId": 24051,
     "minBuyout": 696965,
-    "marketValue": 583219,
+    "marketValue": 583102,
     "historical": 389916
   },
   {
     "itemId": 24052,
     "minBuyout": 0,
-    "marketValue": 273343,
+    "marketValue": 270389,
     "historical": 224999
   },
   {
     "itemId": 24053,
     "minBuyout": 149997,
-    "marketValue": 243900,
+    "marketValue": 240486,
     "historical": 339840
   },
   {
     "itemId": 24054,
     "minBuyout": 299999,
-    "marketValue": 350458,
+    "marketValue": 347882,
     "historical": 297978
   },
   {
     "itemId": 24055,
     "minBuyout": 409997,
-    "marketValue": 435388,
+    "marketValue": 435038,
     "historical": 422489
   },
   {
     "itemId": 24056,
     "minBuyout": 500000,
-    "marketValue": 447050,
+    "marketValue": 441849,
     "historical": 309981
   },
   {
     "itemId": 24057,
     "minBuyout": 0,
-    "marketValue": 467510,
+    "marketValue": 480578,
     "historical": 399965
   },
   {
     "itemId": 24058,
     "minBuyout": 589998,
-    "marketValue": 468597,
+    "marketValue": 475976,
     "historical": 529996
   },
   {
     "itemId": 24059,
     "minBuyout": 499993,
-    "marketValue": 535453,
+    "marketValue": 531456,
     "historical": 650273
   },
   {
     "itemId": 24060,
     "minBuyout": 499995,
-    "marketValue": 507007,
+    "marketValue": 506204,
     "historical": 595478
   },
   {
     "itemId": 24061,
     "minBuyout": 655214,
-    "marketValue": 499906,
+    "marketValue": 508274,
     "historical": 509995
   },
   {
     "itemId": 24062,
     "minBuyout": 0,
-    "marketValue": 303604,
+    "marketValue": 300053,
     "historical": 196031
   },
   {
     "itemId": 24065,
     "minBuyout": 0,
-    "marketValue": 9273074,
+    "marketValue": 9339071,
     "historical": 106663
   },
   {
     "itemId": 24066,
     "minBuyout": 69999,
-    "marketValue": 73952,
+    "marketValue": 73798,
     "historical": 89990
   },
   {
     "itemId": 24067,
     "minBuyout": 299995,
-    "marketValue": 313419,
+    "marketValue": 312661,
     "historical": 81894
   },
   {
@@ -9764,7 +10286,7 @@
   {
     "itemId": 24078,
     "minBuyout": 0,
-    "marketValue": 667759,
+    "marketValue": 648202,
     "historical": 382608
   },
   {
@@ -9776,7 +10298,7 @@
   {
     "itemId": 24088,
     "minBuyout": 0,
-    "marketValue": 1269085,
+    "marketValue": 1262025,
     "historical": 1789615
   },
   {
@@ -9788,19 +10310,19 @@
   {
     "itemId": 24114,
     "minBuyout": 2997483,
-    "marketValue": 3136205,
+    "marketValue": 3134816,
     "historical": 1259949
   },
   {
     "itemId": 24116,
     "minBuyout": 0,
-    "marketValue": 7456039,
+    "marketValue": 6051138,
     "historical": 2889997
   },
   {
     "itemId": 24121,
     "minBuyout": 0,
-    "marketValue": 1735073,
+    "marketValue": 1731467,
     "historical": 2449953
   },
   {
@@ -9818,7 +10340,7 @@
   {
     "itemId": 24192,
     "minBuyout": 0,
-    "marketValue": 4380733,
+    "marketValue": 4153060,
     "historical": 4999999
   },
   {
@@ -9842,7 +10364,7 @@
   {
     "itemId": 24198,
     "minBuyout": 0,
-    "marketValue": 1841234,
+    "marketValue": 1875741,
     "historical": 1998522
   },
   {
@@ -9902,7 +10424,7 @@
   {
     "itemId": 24213,
     "minBuyout": 2000000,
-    "marketValue": 2158630,
+    "marketValue": 2187040,
     "historical": 3509999
   },
   {
@@ -9914,7 +10436,7 @@
   {
     "itemId": 24218,
     "minBuyout": 0,
-    "marketValue": 1474469,
+    "marketValue": 1366550,
     "historical": 1989999
   },
   {
@@ -9938,19 +10460,19 @@
   {
     "itemId": 24243,
     "minBuyout": 227259,
-    "marketValue": 95110,
+    "marketValue": 95847,
     "historical": 37311
   },
   {
     "itemId": 24245,
     "minBuyout": 10000,
-    "marketValue": 11148,
+    "marketValue": 11098,
     "historical": 11528
   },
   {
     "itemId": 24246,
     "minBuyout": 7775,
-    "marketValue": 12886,
+    "marketValue": 13005,
     "historical": 12886
   },
   {
@@ -9962,7 +10484,7 @@
   {
     "itemId": 24259,
     "minBuyout": 13990000,
-    "marketValue": 13953236,
+    "marketValue": 13958811,
     "historical": 13950000
   },
   {
@@ -9974,13 +10496,13 @@
   {
     "itemId": 24271,
     "minBuyout": 1514476,
-    "marketValue": 1325703,
+    "marketValue": 1313279,
     "historical": 686065
   },
   {
     "itemId": 24272,
     "minBuyout": 1224915,
-    "marketValue": 1088099,
+    "marketValue": 1092069,
     "historical": 999999
   },
   {
@@ -9992,31 +10514,31 @@
   {
     "itemId": 24274,
     "minBuyout": 4600000,
-    "marketValue": 4738198,
+    "marketValue": 4740061,
     "historical": 6490000
   },
   {
     "itemId": 24275,
     "minBuyout": 0,
-    "marketValue": 1495751,
+    "marketValue": 1566591,
     "historical": 1228674
   },
   {
     "itemId": 24276,
     "minBuyout": 3108874,
-    "marketValue": 3224143,
+    "marketValue": 3222799,
     "historical": 3309377
   },
   {
     "itemId": 24290,
     "minBuyout": 39997,
-    "marketValue": 9733,
+    "marketValue": 9779,
     "historical": 6544
   },
   {
     "itemId": 24291,
     "minBuyout": 13913,
-    "marketValue": 15476,
+    "marketValue": 15401,
     "historical": 4710
   },
   {
@@ -10028,7 +10550,7 @@
   {
     "itemId": 24300,
     "minBuyout": 0,
-    "marketValue": 3124777,
+    "marketValue": 2209894,
     "historical": 1489997
   },
   {
@@ -10064,13 +10586,13 @@
   {
     "itemId": 24368,
     "minBuyout": 50000,
-    "marketValue": 117213,
+    "marketValue": 115649,
     "historical": 114994
   },
   {
     "itemId": 24401,
     "minBuyout": 0,
-    "marketValue": 11645,
+    "marketValue": 11258,
     "historical": 2490
   },
   {
@@ -10088,25 +10610,25 @@
   {
     "itemId": 24449,
     "minBuyout": 67687,
-    "marketValue": 61171,
+    "marketValue": 61484,
     "historical": 49290
   },
   {
     "itemId": 24477,
     "minBuyout": 1714,
-    "marketValue": 1657,
+    "marketValue": 1658,
     "historical": 1399
   },
   {
     "itemId": 24478,
-    "minBuyout": 29999,
-    "marketValue": 38539,
+    "minBuyout": 29998,
+    "marketValue": 38632,
     "historical": 19593
   },
   {
     "itemId": 24479,
     "minBuyout": 899998,
-    "marketValue": 501462,
+    "marketValue": 499392,
     "historical": 699993
   },
   {
@@ -10268,7 +10790,7 @@
   {
     "itemId": 24655,
     "minBuyout": 0,
-    "marketValue": 9477544,
+    "marketValue": 9560037,
     "historical": 220812
   },
   {
@@ -10298,7 +10820,7 @@
   {
     "itemId": 24673,
     "minBuyout": 0,
-    "marketValue": 1536126,
+    "marketValue": 1572122,
     "historical": 151444
   },
   {
@@ -10358,7 +10880,7 @@
   {
     "itemId": 24705,
     "minBuyout": 30000,
-    "marketValue": 32687,
+    "marketValue": 32376,
     "historical": 159999
   },
   {
@@ -10580,13 +11102,13 @@
   {
     "itemId": 24906,
     "minBuyout": 0,
-    "marketValue": 1869372,
+    "marketValue": 1806585,
     "historical": 862334
   },
   {
     "itemId": 24911,
     "minBuyout": 750000,
-    "marketValue": 592827,
+    "marketValue": 575125,
     "historical": 267445
   },
   {
@@ -10724,7 +11246,7 @@
   {
     "itemId": 25043,
     "minBuyout": 3353158,
-    "marketValue": 2809156,
+    "marketValue": 2831112,
     "historical": 245801
   },
   {
@@ -10736,7 +11258,7 @@
   {
     "itemId": 25051,
     "minBuyout": 250000,
-    "marketValue": 255682,
+    "marketValue": 253383,
     "historical": 200000
   },
   {
@@ -10802,7 +11324,7 @@
   {
     "itemId": 25127,
     "minBuyout": 0,
-    "marketValue": 1112902,
+    "marketValue": 1119843,
     "historical": 726545
   },
   {
@@ -10958,7 +11480,7 @@
   {
     "itemId": 25438,
     "minBuyout": 0,
-    "marketValue": 286291,
+    "marketValue": 288179,
     "historical": 130317
   },
   {
@@ -10970,31 +11492,31 @@
   {
     "itemId": 25463,
     "minBuyout": 39996,
-    "marketValue": 57886,
+    "marketValue": 55377,
     "historical": 20509
   },
   {
     "itemId": 25521,
     "minBuyout": 0,
-    "marketValue": 184851,
+    "marketValue": 188775,
     "historical": 199000
   },
   {
     "itemId": 25649,
     "minBuyout": 7692,
-    "marketValue": 9049,
+    "marketValue": 9074,
     "historical": 4560
   },
   {
     "itemId": 25650,
     "minBuyout": 0,
-    "marketValue": 5987342,
+    "marketValue": 4536503,
     "historical": 50000
   },
   {
     "itemId": 25651,
     "minBuyout": 0,
-    "marketValue": 2374722,
+    "marketValue": 2161522,
     "historical": 486165
   },
   {
@@ -11048,31 +11570,31 @@
   {
     "itemId": 25699,
     "minBuyout": 52500,
-    "marketValue": 84926,
+    "marketValue": 76990,
     "historical": 24000
   },
   {
     "itemId": 25700,
     "minBuyout": 0,
-    "marketValue": 108001,
+    "marketValue": 98868,
     "historical": 23999
   },
   {
     "itemId": 25707,
     "minBuyout": 199997,
-    "marketValue": 214560,
+    "marketValue": 213878,
     "historical": 33123
   },
   {
     "itemId": 25708,
     "minBuyout": 59749,
-    "marketValue": 70351,
+    "marketValue": 69064,
     "historical": 69593
   },
   {
     "itemId": 25719,
     "minBuyout": 12000,
-    "marketValue": 11060,
+    "marketValue": 11091,
     "historical": 10249
   },
   {
@@ -11090,31 +11612,31 @@
   {
     "itemId": 25744,
     "minBuyout": 4087,
-    "marketValue": 12374,
+    "marketValue": 11962,
     "historical": 10965
   },
   {
     "itemId": 25802,
     "minBuyout": 20255,
-    "marketValue": 10922,
+    "marketValue": 11249,
     "historical": 8572
   },
   {
     "itemId": 25843,
     "minBuyout": 190000,
-    "marketValue": 189142,
+    "marketValue": 188444,
     "historical": 300000
   },
   {
     "itemId": 25844,
     "minBuyout": 500000,
-    "marketValue": 497035,
+    "marketValue": 497011,
     "historical": 599799
   },
   {
     "itemId": 25845,
     "minBuyout": 190000,
-    "marketValue": 190760,
+    "marketValue": 189823,
     "historical": 351555
   },
   {
@@ -11136,39 +11658,69 @@
     "historical": 259987
   },
   {
+    "itemId": 25861,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 18167
+  },
+  {
     "itemId": 25867,
     "minBuyout": 1199946,
-    "marketValue": 1215397,
+    "marketValue": 1215300,
     "historical": 1052331
   },
   {
     "itemId": 25868,
     "minBuyout": 1199999,
-    "marketValue": 1277779,
+    "marketValue": 1283666,
     "historical": 1850000
+  },
+  {
+    "itemId": 25872,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 25873,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 13493
+  },
+  {
+    "itemId": 25875,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 10504
+  },
+  {
+    "itemId": 25876,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
   },
   {
     "itemId": 25890,
     "minBuyout": 0,
-    "marketValue": 9216340,
+    "marketValue": 8193061,
     "historical": 1689973
   },
   {
     "itemId": 25893,
     "minBuyout": 0,
-    "marketValue": 3164143,
+    "marketValue": 3212105,
     "historical": 1785469
   },
   {
     "itemId": 25894,
     "minBuyout": 0,
-    "marketValue": 3566153,
+    "marketValue": 3602949,
     "historical": 2191165
   },
   {
     "itemId": 25895,
     "minBuyout": 0,
-    "marketValue": 9102613,
+    "marketValue": 8077793,
     "historical": 1861162
   },
   {
@@ -11180,7 +11732,7 @@
   {
     "itemId": 25897,
     "minBuyout": 2782960,
-    "marketValue": 2801320,
+    "marketValue": 2794978,
     "historical": 1890848
   },
   {
@@ -11192,19 +11744,19 @@
   {
     "itemId": 25899,
     "minBuyout": 0,
-    "marketValue": 1012911,
+    "marketValue": 1006683,
     "historical": 1009727
   },
   {
     "itemId": 25901,
     "minBuyout": 2499994,
-    "marketValue": 1994792,
+    "marketValue": 2012865,
     "historical": 1555509
   },
   {
     "itemId": 25907,
     "minBuyout": 0,
-    "marketValue": 6992574,
+    "marketValue": 6992418,
     "historical": 4496968
   },
   {
@@ -11216,25 +11768,25 @@
   {
     "itemId": 27422,
     "minBuyout": 1950,
-    "marketValue": 2236,
+    "marketValue": 2231,
     "historical": 2055
   },
   {
     "itemId": 27425,
     "minBuyout": 4064,
-    "marketValue": 3923,
+    "marketValue": 3925,
     "historical": 2497
   },
   {
     "itemId": 27429,
     "minBuyout": 0,
-    "marketValue": 5594641,
+    "marketValue": 4193865,
     "historical": 7264
   },
   {
     "itemId": 27435,
     "minBuyout": 39998,
-    "marketValue": 44821,
+    "marketValue": 44939,
     "historical": 39999
   },
   {
@@ -11246,61 +11798,61 @@
   {
     "itemId": 27438,
     "minBuyout": 22584,
-    "marketValue": 46176,
+    "marketValue": 45321,
     "historical": 54166
   },
   {
     "itemId": 27439,
     "minBuyout": 3319,
-    "marketValue": 21865,
+    "marketValue": 18316,
     "historical": 39998
   },
   {
     "itemId": 27498,
     "minBuyout": 242298,
-    "marketValue": 256170,
+    "marketValue": 255577,
     "historical": 299892
   },
   {
     "itemId": 27499,
     "minBuyout": 1996,
-    "marketValue": 3751,
+    "marketValue": 3715,
     "historical": 2300
   },
   {
     "itemId": 27500,
     "minBuyout": 194997,
-    "marketValue": 271225,
+    "marketValue": 269012,
     "historical": 177743
   },
   {
     "itemId": 27501,
     "minBuyout": 79971,
-    "marketValue": 85501,
+    "marketValue": 86722,
     "historical": 98888
   },
   {
     "itemId": 27502,
     "minBuyout": 8897,
-    "marketValue": 20868,
+    "marketValue": 20018,
     "historical": 2999
   },
   {
     "itemId": 27503,
     "minBuyout": 214497,
-    "marketValue": 212865,
+    "marketValue": 212582,
     "historical": 218794
   },
   {
     "itemId": 27515,
     "minBuyout": 0,
-    "marketValue": 13413,
+    "marketValue": 13487,
     "historical": 7545
   },
   {
     "itemId": 27516,
     "minBuyout": 7999,
-    "marketValue": 18359,
+    "marketValue": 9742,
     "historical": 7467
   },
   {
@@ -11312,97 +11864,97 @@
   {
     "itemId": 27651,
     "minBuyout": 27496,
-    "marketValue": 27363,
+    "marketValue": 27502,
     "historical": 39972
   },
   {
     "itemId": 27655,
     "minBuyout": 26663,
-    "marketValue": 20569,
+    "marketValue": 21063,
     "historical": 21999
   },
   {
     "itemId": 27656,
     "minBuyout": 20000,
-    "marketValue": 1859965,
+    "marketValue": 1208052,
     "historical": 15000
   },
   {
     "itemId": 27657,
     "minBuyout": 59999,
-    "marketValue": 35979,
+    "marketValue": 35829,
     "historical": 31994
   },
   {
     "itemId": 27658,
     "minBuyout": 48795,
-    "marketValue": 54190,
+    "marketValue": 53906,
     "historical": 48895
   },
   {
     "itemId": 27659,
-    "minBuyout": 44997,
-    "marketValue": 46192,
+    "minBuyout": 44996,
+    "marketValue": 46445,
     "historical": 39996
   },
   {
     "itemId": 27660,
     "minBuyout": 27497,
-    "marketValue": 23478,
+    "marketValue": 23714,
     "historical": 28749
   },
   {
     "itemId": 27661,
     "minBuyout": 9500,
-    "marketValue": 3634,
+    "marketValue": 3580,
     "historical": 9998
   },
   {
     "itemId": 27662,
     "minBuyout": 2000,
-    "marketValue": 6578,
+    "marketValue": 6183,
     "historical": 8015
   },
   {
     "itemId": 27663,
     "minBuyout": 0,
-    "marketValue": 47073,
+    "marketValue": 47108,
     "historical": 19613
   },
   {
     "itemId": 27664,
     "minBuyout": 31666,
-    "marketValue": 46300,
+    "marketValue": 47040,
     "historical": 42238
   },
   {
     "itemId": 27665,
     "minBuyout": 39896,
-    "marketValue": 50089,
+    "marketValue": 49875,
     "historical": 37997
   },
   {
     "itemId": 27666,
-    "minBuyout": 64898,
-    "marketValue": 55446,
+    "minBuyout": 64897,
+    "marketValue": 55699,
     "historical": 49967
   },
   {
     "itemId": 27667,
     "minBuyout": 32218,
-    "marketValue": 22550,
+    "marketValue": 22933,
     "historical": 20832
   },
   {
     "itemId": 27668,
     "minBuyout": 848,
-    "marketValue": 1529,
+    "marketValue": 1474,
     "historical": 1429999
   },
   {
     "itemId": 27669,
     "minBuyout": 0,
-    "marketValue": 5603,
+    "marketValue": 5547,
     "historical": 1900000
   },
   {
@@ -11414,7 +11966,7 @@
   {
     "itemId": 27674,
     "minBuyout": 0,
-    "marketValue": 8740,
+    "marketValue": 8730,
     "historical": 6995
   },
   {
@@ -11426,25 +11978,25 @@
   {
     "itemId": 27677,
     "minBuyout": 47490,
-    "marketValue": 47056,
+    "marketValue": 47471,
     "historical": 13393
   },
   {
     "itemId": 27678,
-    "minBuyout": 19999,
-    "marketValue": 39856,
+    "minBuyout": 19998,
+    "marketValue": 39118,
     "historical": 50000
   },
   {
     "itemId": 27681,
     "minBuyout": 0,
-    "marketValue": 20761,
+    "marketValue": 19078,
     "historical": 19998
   },
   {
     "itemId": 27682,
     "minBuyout": 19905,
-    "marketValue": 17864,
+    "marketValue": 17852,
     "historical": 6949
   },
   {
@@ -11455,8 +12007,8 @@
   },
   {
     "itemId": 27689,
-    "minBuyout": 200000,
-    "marketValue": 277165,
+    "minBuyout": 0,
+    "marketValue": 277280,
     "historical": 300000
   },
   {
@@ -11528,37 +12080,37 @@
   {
     "itemId": 27736,
     "minBuyout": 0,
-    "marketValue": 102994,
+    "marketValue": 103101,
     "historical": 84230
   },
   {
     "itemId": 27854,
     "minBuyout": 971,
-    "marketValue": 1028,
+    "marketValue": 1021,
     "historical": 2500
   },
   {
     "itemId": 27856,
     "minBuyout": 0,
-    "marketValue": 2205,
+    "marketValue": 2228,
     "historical": 1900000
   },
   {
     "itemId": 27857,
     "minBuyout": 0,
-    "marketValue": 2260,
+    "marketValue": 2290,
     "historical": 9999
   },
   {
     "itemId": 27858,
     "minBuyout": 532,
-    "marketValue": 549,
+    "marketValue": 547,
     "historical": 1900000
   },
   {
     "itemId": 27859,
     "minBuyout": 0,
-    "marketValue": 2188,
+    "marketValue": 2205,
     "historical": 1558286
   },
   {
@@ -11575,44 +12127,44 @@
   },
   {
     "itemId": 28056,
-    "minBuyout": 0,
-    "marketValue": 44998,
+    "minBuyout": 9900,
+    "marketValue": 17745,
     "historical": 44997
   },
   {
     "itemId": 28061,
-    "minBuyout": 0,
-    "marketValue": 20000,
+    "minBuyout": 9900,
+    "marketValue": 12157,
     "historical": 20000
   },
   {
     "itemId": 28100,
     "minBuyout": 0,
-    "marketValue": 14794,
+    "marketValue": 14507,
     "historical": 19379
   },
   {
     "itemId": 28101,
     "minBuyout": 0,
-    "marketValue": 30390,
+    "marketValue": 26210,
     "historical": 51999
   },
   {
     "itemId": 28102,
     "minBuyout": 0,
-    "marketValue": 139179,
+    "marketValue": 151237,
     "historical": 59992
   },
   {
     "itemId": 28103,
     "minBuyout": 84997,
-    "marketValue": 73056,
+    "marketValue": 74080,
     "historical": 80000
   },
   {
     "itemId": 28104,
     "minBuyout": 0,
-    "marketValue": 48282,
+    "marketValue": 47424,
     "historical": 39997
   },
   {
@@ -11624,25 +12176,25 @@
   {
     "itemId": 28290,
     "minBuyout": 29999,
-    "marketValue": 2610954,
+    "marketValue": 1752538,
     "historical": 78095
   },
   {
     "itemId": 28399,
     "minBuyout": 0,
-    "marketValue": 928,
+    "marketValue": 931,
     "historical": 2500
   },
   {
     "itemId": 28420,
     "minBuyout": 30000,
-    "marketValue": 30260,
+    "marketValue": 30245,
     "historical": 34500
   },
   {
     "itemId": 28421,
     "minBuyout": 55000,
-    "marketValue": 56888,
+    "marketValue": 56798,
     "historical": 74999
   },
   {
@@ -11678,7 +12230,7 @@
   {
     "itemId": 28497,
     "minBuyout": 150000,
-    "marketValue": 84241,
+    "marketValue": 92801,
     "historical": 50000
   },
   {
@@ -11690,19 +12242,61 @@
   {
     "itemId": 28501,
     "minBuyout": 0,
-    "marketValue": 2163,
+    "marketValue": 2184,
     "historical": 2575
   },
   {
     "itemId": 28595,
     "minBuyout": 0,
-    "marketValue": 2240471,
+    "marketValue": 844416,
     "historical": 139986
+  },
+  {
+    "itemId": 28979,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 29007,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9899
+  },
+  {
+    "itemId": 29008,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9900
+  },
+  {
+    "itemId": 29009,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9898
+  },
+  {
+    "itemId": 29010,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 13931
+  },
+  {
+    "itemId": 29013,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9888
+  },
+  {
+    "itemId": 29014,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 9885
   },
   {
     "itemId": 29158,
     "minBuyout": 0,
-    "marketValue": 86397,
+    "marketValue": 85358,
     "historical": 196200
   },
   {
@@ -11720,7 +12314,7 @@
   {
     "itemId": 29292,
     "minBuyout": 74998,
-    "marketValue": 72305,
+    "marketValue": 72541,
     "historical": 35495
   },
   {
@@ -11738,13 +12332,13 @@
   {
     "itemId": 29425,
     "minBuyout": 8928,
-    "marketValue": 12517,
+    "marketValue": 12360,
     "historical": 4520
   },
   {
     "itemId": 29426,
     "minBuyout": 3846,
-    "marketValue": 11170,
+    "marketValue": 10994,
     "historical": 10487
   },
   {
@@ -11762,7 +12356,7 @@
   {
     "itemId": 29460,
     "minBuyout": 0,
-    "marketValue": 235491,
+    "marketValue": 229737,
     "historical": 199997
   },
   {
@@ -11774,13 +12368,13 @@
   {
     "itemId": 29529,
     "minBuyout": 99993,
-    "marketValue": 341747,
+    "marketValue": 336424,
     "historical": 242687
   },
   {
     "itemId": 29532,
     "minBuyout": 0,
-    "marketValue": 4081900,
+    "marketValue": 2948016,
     "historical": 87629
   },
   {
@@ -11792,37 +12386,37 @@
   {
     "itemId": 29534,
     "minBuyout": 0,
-    "marketValue": 1870003,
+    "marketValue": 1841460,
     "historical": 1749989
   },
   {
     "itemId": 29535,
     "minBuyout": 4439999,
-    "marketValue": 4459324,
+    "marketValue": 4459278,
     "historical": 4509992
   },
   {
     "itemId": 29536,
     "minBuyout": 0,
-    "marketValue": 4944936,
+    "marketValue": 5102898,
     "historical": 3699999
   },
   {
     "itemId": 29539,
-    "minBuyout": 499998,
-    "marketValue": 812944,
+    "minBuyout": 450000,
+    "marketValue": 768449,
     "historical": 299998
   },
   {
     "itemId": 29547,
     "minBuyout": 0,
-    "marketValue": 1592402,
+    "marketValue": 872070,
     "historical": 171997
   },
   {
     "itemId": 29548,
     "minBuyout": 0,
-    "marketValue": 208415,
+    "marketValue": 206697,
     "historical": 159999
   },
   {
@@ -11834,19 +12428,19 @@
   {
     "itemId": 29550,
     "minBuyout": 0,
-    "marketValue": 681288,
+    "marketValue": 683272,
     "historical": 696965
   },
   {
     "itemId": 29739,
     "minBuyout": 239999,
-    "marketValue": 133595,
+    "marketValue": 131917,
     "historical": 152493
   },
   {
     "itemId": 29740,
     "minBuyout": 199897,
-    "marketValue": 302484,
+    "marketValue": 304535,
     "historical": 173244
   },
   {
@@ -11882,31 +12476,31 @@
   {
     "itemId": 30040,
     "minBuyout": 0,
-    "marketValue": 14063056,
+    "marketValue": 14181732,
     "historical": 11999998
   },
   {
     "itemId": 30155,
     "minBuyout": 0,
-    "marketValue": 29183,
+    "marketValue": 29400,
     "historical": 32235
   },
   {
     "itemId": 30156,
     "minBuyout": 0,
-    "marketValue": 544299,
+    "marketValue": 544575,
     "historical": 350000
   },
   {
     "itemId": 30183,
     "minBuyout": 0,
-    "marketValue": 559110,
+    "marketValue": 564642,
     "historical": 520000
   },
   {
     "itemId": 30282,
     "minBuyout": 2509320,
-    "marketValue": 2158939,
+    "marketValue": 2171246,
     "historical": 2409922
   },
   {
@@ -11918,7 +12512,7 @@
   {
     "itemId": 30420,
     "minBuyout": 0,
-    "marketValue": 2075,
+    "marketValue": 2114,
     "historical": 8799
   },
   {
@@ -11954,31 +12548,43 @@
   {
     "itemId": 30809,
     "minBuyout": 3874,
-    "marketValue": 5911,
+    "marketValue": 5839,
     "historical": 3999
   },
   {
     "itemId": 30810,
     "minBuyout": 8887,
-    "marketValue": 7409,
+    "marketValue": 7537,
     "historical": 4766
+  },
+  {
+    "itemId": 30816,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 3800
+  },
+  {
+    "itemId": 30817,
+    "minBuyout": 9900,
+    "marketValue": 9900,
+    "historical": 1888726
   },
   {
     "itemId": 31079,
     "minBuyout": 0,
-    "marketValue": 259116,
+    "marketValue": 255338,
     "historical": 195524
   },
   {
     "itemId": 31080,
     "minBuyout": 623542,
-    "marketValue": 647518,
+    "marketValue": 643546,
     "historical": 672750
   },
   {
     "itemId": 31125,
     "minBuyout": 0,
-    "marketValue": 1551244,
+    "marketValue": 1514603,
     "historical": 1690000
   },
   {
@@ -11989,7 +12595,7 @@
   },
   {
     "itemId": 31133,
-    "minBuyout": 400000,
+    "minBuyout": 0,
     "marketValue": 400000,
     "historical": 2449999
   },
@@ -12002,13 +12608,13 @@
   {
     "itemId": 31152,
     "minBuyout": 0,
-    "marketValue": 1129357,
+    "marketValue": 1116455,
     "historical": 990000
   },
   {
     "itemId": 31155,
     "minBuyout": 0,
-    "marketValue": 1768447,
+    "marketValue": 1730917,
     "historical": 1790000
   },
   {
@@ -12020,25 +12626,25 @@
   {
     "itemId": 31157,
     "minBuyout": 1750000,
-    "marketValue": 2045778,
+    "marketValue": 2049960,
     "historical": 1367497
   },
   {
     "itemId": 31158,
     "minBuyout": 0,
-    "marketValue": 1782099,
+    "marketValue": 1747340,
     "historical": 1890000
   },
   {
     "itemId": 31159,
     "minBuyout": 0,
-    "marketValue": 1795405,
+    "marketValue": 1727789,
     "historical": 1590000
   },
   {
     "itemId": 31160,
     "minBuyout": 0,
-    "marketValue": 1529949,
+    "marketValue": 1521579,
     "historical": 1113055
   },
   {
@@ -12050,7 +12656,7 @@
   {
     "itemId": 31163,
     "minBuyout": 0,
-    "marketValue": 1533762,
+    "marketValue": 1444841,
     "historical": 2496998
   },
   {
@@ -12062,73 +12668,73 @@
   {
     "itemId": 31165,
     "minBuyout": 1755300,
-    "marketValue": 2184092,
+    "marketValue": 2142131,
     "historical": 1831411
   },
   {
     "itemId": 31166,
     "minBuyout": 1750000,
-    "marketValue": 1935797,
+    "marketValue": 1919747,
     "historical": 2000000
   },
   {
     "itemId": 31168,
     "minBuyout": 0,
-    "marketValue": 1392316,
+    "marketValue": 1326419,
     "historical": 2499999
   },
   {
     "itemId": 31170,
     "minBuyout": 0,
-    "marketValue": 1072530,
+    "marketValue": 1051111,
     "historical": 1432484
   },
   {
     "itemId": 31172,
     "minBuyout": 0,
-    "marketValue": 998387,
+    "marketValue": 945890,
     "historical": 1690000
   },
   {
     "itemId": 31174,
     "minBuyout": 0,
-    "marketValue": 954705,
+    "marketValue": 857721,
     "historical": 1190000
   },
   {
     "itemId": 31176,
     "minBuyout": 0,
-    "marketValue": 957524,
+    "marketValue": 970069,
     "historical": 990000
   },
   {
     "itemId": 31179,
     "minBuyout": 0,
-    "marketValue": 1068378,
+    "marketValue": 1044570,
     "historical": 1190000
   },
   {
     "itemId": 31182,
     "minBuyout": 0,
-    "marketValue": 1068378,
+    "marketValue": 1055038,
     "historical": 940000
   },
   {
     "itemId": 31183,
     "minBuyout": 0,
-    "marketValue": 1065702,
+    "marketValue": 1042116,
     "historical": 1190000
   },
   {
     "itemId": 31188,
-    "minBuyout": 100000,
-    "marketValue": 390171,
+    "minBuyout": 0,
+    "marketValue": 411789,
     "historical": 1200000
   },
   {
     "itemId": 31189,
     "minBuyout": 0,
-    "marketValue": 834285,
+    "marketValue": 751165,
     "historical": 1250000
   },
   {
@@ -12140,13 +12746,13 @@
   {
     "itemId": 31192,
     "minBuyout": 0,
-    "marketValue": 452093,
+    "marketValue": 439977,
     "historical": 481100
   },
   {
     "itemId": 31194,
     "minBuyout": 100000,
-    "marketValue": 601932,
+    "marketValue": 559383,
     "historical": 1000000
   },
   {
@@ -12158,7 +12764,7 @@
   {
     "itemId": 31197,
     "minBuyout": 0,
-    "marketValue": 646545,
+    "marketValue": 793796,
     "historical": 999995
   },
   {
@@ -12176,7 +12782,7 @@
   {
     "itemId": 31201,
     "minBuyout": 1758500,
-    "marketValue": 1551130,
+    "marketValue": 1547120,
     "historical": 1595000
   },
   {
@@ -12187,8 +12793,8 @@
   },
   {
     "itemId": 31203,
-    "minBuyout": 457699,
-    "marketValue": 501526,
+    "minBuyout": 0,
+    "marketValue": 496050,
     "historical": 1749999
   },
   {
@@ -12206,7 +12812,7 @@
   {
     "itemId": 31211,
     "minBuyout": 0,
-    "marketValue": 1026315,
+    "marketValue": 988034,
     "historical": 1300000
   },
   {
@@ -12230,7 +12836,7 @@
   {
     "itemId": 31218,
     "minBuyout": 0,
-    "marketValue": 1765539,
+    "marketValue": 1731095,
     "historical": 1990000
   },
   {
@@ -12266,7 +12872,7 @@
   {
     "itemId": 31233,
     "minBuyout": 696900,
-    "marketValue": 685131,
+    "marketValue": 679602,
     "historical": 999900
   },
   {
@@ -12278,7 +12884,7 @@
   {
     "itemId": 31237,
     "minBuyout": 0,
-    "marketValue": 1731967,
+    "marketValue": 1689206,
     "historical": 943485
   },
   {
@@ -12296,7 +12902,7 @@
   {
     "itemId": 31243,
     "minBuyout": 2003000,
-    "marketValue": 2132252,
+    "marketValue": 2140889,
     "historical": 1855443
   },
   {
@@ -12308,7 +12914,7 @@
   {
     "itemId": 31248,
     "minBuyout": 0,
-    "marketValue": 1042173,
+    "marketValue": 910833,
     "historical": 1990000
   },
   {
@@ -12320,13 +12926,13 @@
   {
     "itemId": 31254,
     "minBuyout": 1000100,
-    "marketValue": 1020961,
+    "marketValue": 1004915,
     "historical": 770050
   },
   {
     "itemId": 31255,
     "minBuyout": 0,
-    "marketValue": 834744,
+    "marketValue": 826938,
     "historical": 995298
   },
   {
@@ -12338,7 +12944,7 @@
   {
     "itemId": 31280,
     "minBuyout": 0,
-    "marketValue": 1576879,
+    "marketValue": 1518862,
     "historical": 1690000
   },
   {
@@ -12350,7 +12956,7 @@
   {
     "itemId": 31288,
     "minBuyout": 0,
-    "marketValue": 576810,
+    "marketValue": 579878,
     "historical": 1809987
   },
   {
@@ -12362,37 +12968,37 @@
   {
     "itemId": 31292,
     "minBuyout": 0,
-    "marketValue": 803081,
+    "marketValue": 788433,
     "historical": 999975
   },
   {
     "itemId": 31293,
     "minBuyout": 0,
-    "marketValue": 378046,
+    "marketValue": 365744,
     "historical": 697475
   },
   {
     "itemId": 31294,
     "minBuyout": 0,
-    "marketValue": 324498,
+    "marketValue": 306660,
     "historical": 696500
   },
   {
     "itemId": 31295,
     "minBuyout": 0,
-    "marketValue": 831280,
+    "marketValue": 781477,
     "historical": 687198
   },
   {
     "itemId": 31297,
     "minBuyout": 0,
-    "marketValue": 366802,
+    "marketValue": 368351,
     "historical": 599999
   },
   {
     "itemId": 31298,
     "minBuyout": 0,
-    "marketValue": 379020,
+    "marketValue": 365641,
     "historical": 700000
   },
   {
@@ -12404,31 +13010,31 @@
   {
     "itemId": 31303,
     "minBuyout": 0,
-    "marketValue": 426413,
+    "marketValue": 406108,
     "historical": 649995
   },
   {
     "itemId": 31304,
     "minBuyout": 509984,
-    "marketValue": 543017,
+    "marketValue": 545759,
     "historical": 734984
   },
   {
     "itemId": 31305,
     "minBuyout": 409997,
-    "marketValue": 594337,
+    "marketValue": 590759,
     "historical": 719999
   },
   {
     "itemId": 31306,
     "minBuyout": 604047,
-    "marketValue": 509711,
+    "marketValue": 496199,
     "historical": 694055
   },
   {
     "itemId": 31308,
     "minBuyout": 0,
-    "marketValue": 750084,
+    "marketValue": 639428,
     "historical": 992349
   },
   {
@@ -12440,13 +13046,13 @@
   {
     "itemId": 31326,
     "minBuyout": 0,
-    "marketValue": 1061361,
+    "marketValue": 1039084,
     "historical": 2996964
   },
   {
     "itemId": 31328,
     "minBuyout": 0,
-    "marketValue": 1156685,
+    "marketValue": 1118546,
     "historical": 2000000
   },
   {
@@ -12458,7 +13064,7 @@
   {
     "itemId": 31332,
     "minBuyout": 0,
-    "marketValue": 38289902,
+    "marketValue": 39255475,
     "historical": 25004999
   },
   {
@@ -12476,7 +13082,7 @@
   {
     "itemId": 31343,
     "minBuyout": 16000000,
-    "marketValue": 15682889,
+    "marketValue": 15705942,
     "historical": 3759771
   },
   {
@@ -12488,31 +13094,31 @@
   {
     "itemId": 31670,
     "minBuyout": 0,
-    "marketValue": 1145914,
+    "marketValue": 425377,
     "historical": 9994
   },
   {
     "itemId": 31671,
     "minBuyout": 59997,
-    "marketValue": 65911,
+    "marketValue": 65950,
     "historical": 31110
   },
   {
     "itemId": 31672,
     "minBuyout": 8546,
-    "marketValue": 9272,
+    "marketValue": 9427,
     "historical": 4449
   },
   {
     "itemId": 31673,
-    "minBuyout": 49000,
-    "marketValue": 50600,
+    "minBuyout": 48999,
+    "marketValue": 50331,
     "historical": 38749
   },
   {
     "itemId": 31677,
     "minBuyout": 0,
-    "marketValue": 630801,
+    "marketValue": 639117,
     "historical": 260000
   },
   {
@@ -12524,7 +13130,7 @@
   {
     "itemId": 31837,
     "minBuyout": 509987,
-    "marketValue": 463694,
+    "marketValue": 460607,
     "historical": 209980
   },
   {
@@ -12536,49 +13142,49 @@
   {
     "itemId": 31861,
     "minBuyout": 0,
-    "marketValue": 409678,
+    "marketValue": 409753,
     "historical": 280471
   },
   {
     "itemId": 31862,
     "minBuyout": 0,
-    "marketValue": 5840111,
+    "marketValue": 4463470,
     "historical": 26324
   },
   {
     "itemId": 31863,
     "minBuyout": 399998,
-    "marketValue": 373283,
+    "marketValue": 374136,
     "historical": 359999
   },
   {
     "itemId": 31864,
     "minBuyout": 0,
-    "marketValue": 13725,
+    "marketValue": 13586,
     "historical": 29611
   },
   {
     "itemId": 31865,
     "minBuyout": 353097,
-    "marketValue": 344938,
+    "marketValue": 345072,
     "historical": 336297
   },
   {
     "itemId": 31866,
     "minBuyout": 0,
-    "marketValue": 3465327,
+    "marketValue": 2419293,
     "historical": 76754
   },
   {
     "itemId": 31867,
     "minBuyout": 0,
-    "marketValue": 289531,
+    "marketValue": 299620,
     "historical": 499999
   },
   {
     "itemId": 31868,
     "minBuyout": 599997,
-    "marketValue": 266677,
+    "marketValue": 265134,
     "historical": 409998
   },
   {
@@ -12620,7 +13226,7 @@
   {
     "itemId": 31882,
     "minBuyout": 0,
-    "marketValue": 1830154,
+    "marketValue": 1793454,
     "historical": 499999
   },
   {
@@ -12638,7 +13244,7 @@
   {
     "itemId": 31885,
     "minBuyout": 0,
-    "marketValue": 449476,
+    "marketValue": 448993,
     "historical": 440000
   },
   {
@@ -12662,7 +13268,7 @@
   {
     "itemId": 31889,
     "minBuyout": 0,
-    "marketValue": 19453,
+    "marketValue": 18403,
     "historical": 199899
   },
   {
@@ -12674,13 +13280,13 @@
   {
     "itemId": 31892,
     "minBuyout": 4999999,
-    "marketValue": 3978720,
+    "marketValue": 3995075,
     "historical": 2999989
   },
   {
     "itemId": 31893,
     "minBuyout": 0,
-    "marketValue": 4539005,
+    "marketValue": 4526312,
     "historical": 4000000
   },
   {
@@ -12692,7 +13298,7 @@
   {
     "itemId": 31895,
     "minBuyout": 180000,
-    "marketValue": 266225,
+    "marketValue": 255431,
     "historical": 608123
   },
   {
@@ -12704,13 +13310,13 @@
   {
     "itemId": 31899,
     "minBuyout": 1250998,
-    "marketValue": 438178,
+    "marketValue": 435693,
     "historical": 1259998
   },
   {
     "itemId": 31900,
     "minBuyout": 1989999,
-    "marketValue": 1829389,
+    "marketValue": 1825050,
     "historical": 462000
   },
   {
@@ -12752,7 +13358,7 @@
   {
     "itemId": 31908,
     "minBuyout": 14998992,
-    "marketValue": 17533253,
+    "marketValue": 17585547,
     "historical": 20008362
   },
   {
@@ -12764,7 +13370,7 @@
   {
     "itemId": 31910,
     "minBuyout": 0,
-    "marketValue": 5806802,
+    "marketValue": 5732908,
     "historical": 4749999
   },
   {
@@ -12776,13 +13382,13 @@
   {
     "itemId": 31912,
     "minBuyout": 0,
-    "marketValue": 4756057,
+    "marketValue": 4758367,
     "historical": 4499999
   },
   {
     "itemId": 31913,
     "minBuyout": 150000,
-    "marketValue": 279338,
+    "marketValue": 263147,
     "historical": 485000
   },
   {
@@ -12806,7 +13412,7 @@
   {
     "itemId": 31917,
     "minBuyout": 159996,
-    "marketValue": 675697,
+    "marketValue": 568479,
     "historical": 1950571
   },
   {
@@ -12830,19 +13436,19 @@
   {
     "itemId": 32062,
     "minBuyout": 119986,
-    "marketValue": 110022,
+    "marketValue": 109640,
     "historical": 119992
   },
   {
     "itemId": 32063,
     "minBuyout": 136897,
-    "marketValue": 89090,
+    "marketValue": 87901,
     "historical": 96924
   },
   {
     "itemId": 32067,
     "minBuyout": 79999,
-    "marketValue": 71765,
+    "marketValue": 71701,
     "historical": 68995
   },
   {
@@ -12865,8 +13471,8 @@
   },
   {
     "itemId": 32194,
-    "minBuyout": 5499999,
-    "marketValue": 7317636,
+    "minBuyout": 5009997,
+    "marketValue": 7276990,
     "historical": 11999938
   },
   {
@@ -12877,8 +13483,8 @@
   },
   {
     "itemId": 32196,
-    "minBuyout": 5499999,
-    "marketValue": 8212228,
+    "minBuyout": 5009997,
+    "marketValue": 8121040,
     "historical": 11624947
   },
   {
@@ -12896,7 +13502,7 @@
   {
     "itemId": 32202,
     "minBuyout": 2499997,
-    "marketValue": 249997,
+    "marketValue": 1149997,
     "historical": 1749897
   },
   {
@@ -12920,7 +13526,7 @@
   {
     "itemId": 32206,
     "minBuyout": 3999993,
-    "marketValue": 3797647,
+    "marketValue": 3802971,
     "historical": 3494934
   },
   {
@@ -12956,7 +13562,7 @@
   {
     "itemId": 32213,
     "minBuyout": 3499983,
-    "marketValue": 3482737,
+    "marketValue": 3483924,
     "historical": 3848814
   },
   {
@@ -12968,7 +13574,7 @@
   {
     "itemId": 32215,
     "minBuyout": 3499885,
-    "marketValue": 3358213,
+    "marketValue": 3360735,
     "historical": 3499915
   },
   {
@@ -12980,7 +13586,7 @@
   {
     "itemId": 32217,
     "minBuyout": 4989997,
-    "marketValue": 4993081,
+    "marketValue": 4992922,
     "historical": 5999899
   },
   {
@@ -12998,13 +13604,13 @@
   {
     "itemId": 32220,
     "minBuyout": 4992308,
-    "marketValue": 4965280,
+    "marketValue": 4965279,
     "historical": 5002322
   },
   {
     "itemId": 32221,
-    "minBuyout": 2499999,
-    "marketValue": 2930457,
+    "minBuyout": 2009997,
+    "marketValue": 2908737,
     "historical": 5999955
   },
   {
@@ -13016,19 +13622,19 @@
   {
     "itemId": 32223,
     "minBuyout": 1496381,
-    "marketValue": 1496343,
+    "marketValue": 1496344,
     "historical": 980171
   },
   {
     "itemId": 32224,
     "minBuyout": 1496078,
-    "marketValue": 1471503,
+    "marketValue": 1472918,
     "historical": 1240114
   },
   {
     "itemId": 32225,
     "minBuyout": 1457147,
-    "marketValue": 1505892,
+    "marketValue": 1504898,
     "historical": 1246820
   },
   {
@@ -13039,50 +13645,50 @@
   },
   {
     "itemId": 32227,
-    "minBuyout": 7749998,
-    "marketValue": 7829252,
+    "minBuyout": 7749997,
+    "marketValue": 7830387,
     "historical": 8799995
   },
   {
     "itemId": 32228,
     "minBuyout": 979985,
-    "marketValue": 1147029,
+    "marketValue": 1097797,
     "historical": 1159994
   },
   {
     "itemId": 32229,
-    "minBuyout": 1099991,
-    "marketValue": 1846484,
+    "minBuyout": 1099990,
+    "marketValue": 1806276,
     "historical": 2339995
   },
   {
     "itemId": 32230,
-    "minBuyout": 4999992,
-    "marketValue": 2186517,
+    "minBuyout": 4999991,
+    "marketValue": 2141933,
     "historical": 2554976
   },
   {
     "itemId": 32231,
-    "minBuyout": 1779999,
-    "marketValue": 2603501,
+    "minBuyout": 1779998,
+    "marketValue": 2564030,
     "historical": 3749965
   },
   {
     "itemId": 32249,
-    "minBuyout": 659593,
-    "marketValue": 705361,
+    "minBuyout": 659592,
+    "marketValue": 691191,
     "historical": 459993
   },
   {
     "itemId": 32381,
     "minBuyout": 0,
-    "marketValue": 28317,
+    "marketValue": 28352,
     "historical": 83748
   },
   {
     "itemId": 32388,
     "minBuyout": 16591,
-    "marketValue": 34126,
+    "marketValue": 33844,
     "historical": 36982
   },
   {
@@ -13100,37 +13706,37 @@
   {
     "itemId": 32409,
     "minBuyout": 2900763,
-    "marketValue": 3036232,
+    "marketValue": 3031709,
     "historical": 2569983
   },
   {
     "itemId": 32410,
     "minBuyout": 0,
-    "marketValue": 9198869,
+    "marketValue": 8293801,
     "historical": 1800000
   },
   {
     "itemId": 32413,
     "minBuyout": 85425,
-    "marketValue": 81858,
+    "marketValue": 82009,
     "historical": 81376
   },
   {
     "itemId": 32420,
     "minBuyout": 4011569,
-    "marketValue": 3820007,
+    "marketValue": 3832957,
     "historical": 4084597
   },
   {
     "itemId": 32423,
     "minBuyout": 82780,
-    "marketValue": 80590,
+    "marketValue": 80317,
     "historical": 179998
   },
   {
     "itemId": 32428,
-    "minBuyout": 559980,
-    "marketValue": 518246,
+    "minBuyout": 559979,
+    "marketValue": 533268,
     "historical": 199996
   },
   {
@@ -13160,13 +13766,13 @@
   {
     "itemId": 32586,
     "minBuyout": 11990025,
-    "marketValue": 11978118,
+    "marketValue": 11978969,
     "historical": 11956924
   },
   {
     "itemId": 32620,
     "minBuyout": 0,
-    "marketValue": 81615,
+    "marketValue": 84220,
     "historical": 53333
   },
   {
@@ -13184,7 +13790,7 @@
   {
     "itemId": 32658,
     "minBuyout": 5500000,
-    "marketValue": 5585858,
+    "marketValue": 5582011,
     "historical": 7499956
   },
   {
@@ -13208,7 +13814,7 @@
   {
     "itemId": 32665,
     "minBuyout": 0,
-    "marketValue": 1615186,
+    "marketValue": 1587686,
     "historical": 1200000
   },
   {
@@ -13226,13 +13832,13 @@
   {
     "itemId": 32737,
     "minBuyout": 1000000,
-    "marketValue": 937744,
+    "marketValue": 932156,
     "historical": 1000000
   },
   {
     "itemId": 32739,
     "minBuyout": 1000000,
-    "marketValue": 3215106,
+    "marketValue": 2466409,
     "historical": 299999
   },
   {
@@ -13244,13 +13850,13 @@
   {
     "itemId": 32747,
     "minBuyout": 1000000,
-    "marketValue": 873949,
+    "marketValue": 878472,
     "historical": 999997
   },
   {
     "itemId": 32749,
     "minBuyout": 0,
-    "marketValue": 610000,
+    "marketValue": 643750,
     "historical": 404973
   },
   {
@@ -13274,36 +13880,36 @@
   {
     "itemId": 32833,
     "minBuyout": 0,
-    "marketValue": 7254799,
+    "marketValue": 6114045,
     "historical": 10008043
   },
   {
     "itemId": 32836,
     "minBuyout": 0,
-    "marketValue": 4051158,
+    "marketValue": 2865427,
     "historical": 849991
   },
   {
     "itemId": 32852,
     "minBuyout": 0,
-    "marketValue": 2422680,
+    "marketValue": 2382812,
     "historical": 1931460
   },
   {
     "itemId": 32897,
     "minBuyout": 1049999,
-    "marketValue": 1172762,
+    "marketValue": 1171843,
     "historical": 889897
   },
   {
     "itemId": 32902,
-    "minBuyout": 9991,
-    "marketValue": 24722,
+    "minBuyout": 9990,
+    "marketValue": 24142,
     "historical": 9999
   },
   {
     "itemId": 32905,
-    "minBuyout": 34215,
+    "minBuyout": 34216,
     "marketValue": 118824,
     "historical": 3333
   },
@@ -13322,7 +13928,7 @@
   {
     "itemId": 33052,
     "minBuyout": 32498,
-    "marketValue": 24302,
+    "marketValue": 25065,
     "historical": 19998
   },
   {
@@ -13340,13 +13946,13 @@
   {
     "itemId": 33092,
     "minBuyout": 0,
-    "marketValue": 3964750,
+    "marketValue": 2861310,
     "historical": 29943
   },
   {
     "itemId": 33093,
     "minBuyout": 79994,
-    "marketValue": 96541,
+    "marketValue": 97275,
     "historical": 119983
   },
   {
@@ -13364,7 +13970,7 @@
   {
     "itemId": 33185,
     "minBuyout": 1400000,
-    "marketValue": 1366800,
+    "marketValue": 1368677,
     "historical": 1400000
   },
   {
@@ -13376,7 +13982,7 @@
   {
     "itemId": 33782,
     "minBuyout": 0,
-    "marketValue": 285995,
+    "marketValue": 254734,
     "historical": 180998
   },
   {
@@ -13394,37 +14000,37 @@
   {
     "itemId": 33824,
     "minBuyout": 0,
-    "marketValue": 4109702,
+    "marketValue": 2943905,
     "historical": 56998
   },
   {
     "itemId": 33825,
     "minBuyout": 45415,
-    "marketValue": 67995,
+    "marketValue": 68207,
     "historical": 102207
   },
   {
     "itemId": 33866,
     "minBuyout": 45515,
-    "marketValue": 37355,
+    "marketValue": 37345,
     "historical": 100000
   },
   {
     "itemId": 33867,
     "minBuyout": 10000,
-    "marketValue": 1376287,
+    "marketValue": 1086564,
     "historical": 7997
   },
   {
     "itemId": 33872,
-    "minBuyout": 47499,
-    "marketValue": 47693,
+    "minBuyout": 47498,
+    "marketValue": 47677,
     "historical": 43996
   },
   {
     "itemId": 33874,
     "minBuyout": 23878,
-    "marketValue": 32303,
+    "marketValue": 32068,
     "historical": 46996
   },
   {
@@ -13436,13 +14042,13 @@
   {
     "itemId": 34061,
     "minBuyout": 0,
-    "marketValue": 16540887,
+    "marketValue": 16465337,
     "historical": 17898030
   },
   {
     "itemId": 34068,
     "minBuyout": 0,
-    "marketValue": 49256,
+    "marketValue": 47112,
     "historical": 54874
   },
   {
@@ -13454,7 +14060,7 @@
   {
     "itemId": 34113,
     "minBuyout": 589997,
-    "marketValue": 478637,
+    "marketValue": 491726,
     "historical": 399895
   },
   {
@@ -13466,19 +14072,19 @@
   {
     "itemId": 34220,
     "minBuyout": 2749999,
-    "marketValue": 3306588,
+    "marketValue": 3296311,
     "historical": 3450000
   },
   {
     "itemId": 34330,
     "minBuyout": 0,
-    "marketValue": 5711175,
+    "marketValue": 4233453,
     "historical": 122864
   },
   {
     "itemId": 34411,
     "minBuyout": 7500,
-    "marketValue": 8536,
+    "marketValue": 8542,
     "historical": 7500
   },
   {
@@ -13490,7 +14096,7 @@
   {
     "itemId": 34504,
     "minBuyout": 0,
-    "marketValue": 95130,
+    "marketValue": 94539,
     "historical": 184995
   },
   {
@@ -13502,13 +14108,13 @@
   {
     "itemId": 34831,
     "minBuyout": 1999999,
-    "marketValue": 1959174,
+    "marketValue": 1945218,
     "historical": 1999999
   },
   {
     "itemId": 34832,
     "minBuyout": 0,
-    "marketValue": 10780561,
+    "marketValue": 10238750,
     "historical": 1900000
   },
   {
@@ -13519,8 +14125,8 @@
   },
   {
     "itemId": 34861,
-    "minBuyout": 0,
-    "marketValue": 4586,
+    "minBuyout": 4998,
+    "marketValue": 4679,
     "historical": 3499
   },
   {
@@ -13556,13 +14162,13 @@
   {
     "itemId": 35581,
     "minBuyout": 0,
-    "marketValue": 5957381,
+    "marketValue": 5953539,
     "historical": 5399999
   },
   {
     "itemId": 38466,
     "minBuyout": 0,
-    "marketValue": 10871,
+    "marketValue": 10896,
     "historical": 8999
   },
   {
@@ -13574,7 +14180,7 @@
   {
     "itemId": 185848,
     "minBuyout": 1400000,
-    "marketValue": 1479925,
+    "marketValue": 1476705,
     "historical": 1099961
   }
 ]
